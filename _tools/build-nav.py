@@ -28,7 +28,7 @@ GROUPS = [
     ]),
     ("Learn", [
         ("academy.html", "The Advocate's Academy"),
-        ("webinar.html", "Free Self-Paced Webinar"),
+        ("webinar.html", "The Cold Window · Free Webinar"),
         ("gatekeeper-files.html", "The Gatekeeper Files"),
         ("test-your-knowledge.html", "Test Your Knowledge"),
         ("living-donor-guide.html", "Free Donor Guide (PDF)"),

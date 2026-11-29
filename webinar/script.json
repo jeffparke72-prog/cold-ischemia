@@ -166,6 +166,27 @@
      }
     },
     {
+     "id": "p1",
+     "kicker": "Live pulse",
+     "title": "Quick pulse",
+     "v": {
+      "t": "title",
+      "h": "Live pulse",
+      "sub": "Your answer goes to the Foundation"
+     },
+     "src": "",
+     "say": "Let me ask you something, and be honest, because your answer shapes what this foundation fights for next. Has your transplant team ever told you which kinds of offers it screens out for you automatically?",
+     "poll": {
+      "p": "Has a transplant team ever told you which offers it screens out for you?",
+      "o": [
+       "Yes, clearly",
+       "Vaguely",
+       "Never",
+       "I'm not on a list, or I'm a care partner"
+      ]
+     }
+    },
+    {
      "id": "k1s4",
      "kicker": "Checkpoint",
      "title": "Quick question",
@@ -903,6 +924,27 @@
      }
     },
     {
+     "id": "p2",
+     "kicker": "Live pulse",
+     "title": "Quick pulse",
+     "v": {
+      "t": "title",
+      "h": "Live pulse",
+      "sub": "Your answer goes to the Foundation"
+     },
+     "src": "",
+     "say": "Another quick one. Right now, today, do you know for certain whether you, or the person you care for, is active on the waiting list?",
+     "poll": {
+      "p": "Do you know, today, whether you or your loved one is active on the list?",
+      "o": [
+       "Yes, confirmed in writing",
+       "I think so",
+       "No",
+       "Doesn't apply to me"
+      ]
+     }
+    },
+    {
      "id": "k7s3b",
      "kicker": "More than one door",
      "title": "Listing at a second program",
@@ -1039,6 +1081,290 @@
       ],
       "a": 2,
       "why": "Under the final rule, OPOs with only tier 3 service areas will be decertified, and higher-performing organizations can compete for those territories."
+     }
+    }
+   ]
+  },
+  {
+   "id": "k8b",
+   "title": "What nobody hands you: money and coverage",
+   "scenes": [
+    {
+     "id": "m0",
+     "kicker": "A change of pace",
+     "title": "The paperwork that decides your options",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "The 36-month coverage cliff",
+       "Hospital bills you may not owe",
+       "Disability rules that start earlier than you think",
+       "Free, unbiased counseling"
+      ]
+     },
+     "src": "",
+     "say": "We've spent a lot of time inside the system. Now let's turn to your kitchen table, because this is where many families get hurt without ever knowing a rule existed to protect them. Over the next few minutes, I'm going to walk you through four things almost nobody hands you in a brochure: a coverage cliff that arrives three years after a transplant, hospital bills that many people never actually have to pay, disability rules that can start earlier than you'd expect, and free, unbiased counselors most families have never heard of. None of this is glamorous. All of it can decide whether a household survives the next five years."
+    },
+    {
+     "id": "m1",
+     "kicker": "The 36-month cliff",
+     "title": "When Medicare ends, but the medicine can't",
+     "v": {
+      "t": "stat",
+      "n": 121.6,
+      "dec": 2,
+      "suf": " /mo",
+      "cap": "2026 premium for Medicare Part B-ID, which covers only anti-rejection drugs after the 36-month cutoff"
+     },
+     "src": "CMS 2026 Medicare Parts A & B fact sheet; SSA POMS HI 00805.400",
+     "say": "If someone qualified for Medicare only because of kidney failure, that coverage ends thirty-six months after a successful kidney transplant. The anti-rejection drugs, of course, can never stop. Since 2023, there's a lifeline: Medicare Part B-ID, which continues coverage of immunosuppressive drugs only, for people who don't have certain other insurance. In 2026, the premium is one hundred twenty-one dollars and sixty cents a month, and the usual Part B deductible and twenty percent share still apply. It covers nothing else: not labs, not visits, not other prescriptions. Mark the date thirty-six months after the transplant on the calendar now, and plan what comes next at least six months before it.",
+     "tip": {
+      "h": "Calendar the cliff",
+      "t": "Write down the month that is 36 months after the transplant. Six months before it, call Social Security or your State Health Insurance Assistance Program and ask how to enroll in Part B-ID or other coverage so there's no gap in anti-rejection drugs."
+     }
+    },
+    {
+     "id": "m2",
+     "kicker": "Hospital bills",
+     "title": "240 days to ask for help",
+     "v": {
+      "t": "timeline",
+      "ev": [
+       [
+        "Day 0",
+        "First bill after you leave the hospital"
+       ],
+       [
+        "Day 120",
+        "Earliest a nonprofit hospital may start serious collection actions"
+       ],
+       [
+        "Day 240",
+        "Minimum window to apply for financial assistance"
+       ]
+      ]
+     },
+     "src": "IRS, Section 501(r)(6); 26 CFR 1.501(r)-1",
+     "say": "Here's one that saves families thousands of dollars. Most American hospitals are nonprofits, and to keep their tax exemption, federal rules require them to have a written financial assistance policy, sometimes called charity care. They must accept and process your application for at least two hundred forty days from the first bill you get after leaving the hospital. And they generally can't start serious collection actions, like reporting you to a credit bureau, until at least one hundred twenty days after that first bill. Many people qualify for discounts or free care and never ask, because nobody told them. Ask the billing office for the financial assistance policy and the application, in writing.",
+     "tip": {
+      "h": "Ask for the FAP by name",
+      "t": "Call the hospital billing office and say: \"Please send me your financial assistance policy, the plain language summary, and the application.\" Nonprofit hospitals are required to have all three and to post them publicly."
+     }
+    },
+    {
+     "id": "m3",
+     "kicker": "Disability",
+     "title": "Rules that start earlier than you think",
+     "v": {
+      "t": "split",
+      "l": {
+       "h": "What Social Security's listings say",
+       "items": [
+        "After a kidney transplant: considered disabled for one year",
+        "Ongoing treatment expected to last 12 months can qualify",
+        "Disability may have started before treatment began"
+       ]
+      },
+      "r": {
+       "h": "What that means for you",
+       "items": [
+        "Don't wait to apply",
+        "Send records from before treatment started",
+        "After the first year, document what still limits you"
+       ]
+      }
+     },
+     "src": "SSA Blue Book 6.00; SSA POMS DI 34126.013",
+     "say": "Social Security's own rules contain two things many families miss. First, after a kidney transplant, its listing considers a person disabled for one year following the transplant, and after that it looks at how they're actually doing. Second, the agency says your kidney disease may have met its definition of disability before treatment even began, and it decides the onset date from the facts in your records. That matters, because an earlier onset date can mean earlier benefits. So don't wait for things to get worse to apply, and make sure the records you send go back far enough to show when your limits really started."
+    },
+    {
+     "id": "m4",
+     "kicker": "Free help",
+     "title": "The counselors nobody mentions",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "State Health Insurance Assistance Program (SHIP): free Medicare counseling",
+       "Your transplant financial coordinator",
+       "The hospital's financial counselor",
+       "Social Security, in writing, with dates"
+      ]
+     },
+     "src": "",
+     "say": "You don't have to decode any of this alone, and you don't have to pay anyone to help. Every state has a State Health Insurance Assistance Program, called SHIP, with trained counselors who give free, unbiased help with Medicare choices. They don't sell plans. Your transplant program also has a financial coordinator whose job is to map your coverage before surgery, and hospitals have financial counselors for bills. Use all of them, take notes, and get important answers in writing. One more rule of thumb: be careful with anyone who calls you offering to fix your coverage for a fee or a commission. Free, unbiased help exists. Start there."
+    },
+    {
+     "id": "m5",
+     "kicker": "Checkpoint",
+     "title": "Quick question",
+     "v": {
+      "t": "title",
+      "h": "Checkpoint",
+      "sub": "Money and coverage"
+     },
+     "src": "",
+     "say": "A quick check on that hospital bill rule.",
+     "q": {
+      "p": "How long must a nonprofit hospital accept your financial assistance application?",
+      "o": [
+       "30 days from discharge",
+       "At least 240 days from the first post-discharge bill",
+       "Only before you're admitted",
+       "There's no rule"
+      ],
+      "a": 1,
+      "why": "Federal 501(r) rules require nonprofit hospitals to accept and process financial assistance applications for at least 240 days from the first post-discharge billing statement."
+     }
+    }
+   ]
+  },
+  {
+   "id": "k8c",
+   "title": "Hidden doors for families",
+   "scenes": [
+    {
+     "id": "d1",
+     "kicker": "For care partners",
+     "title": "Medicare now pays to train you",
+     "v": {
+      "t": "stat",
+      "n": 2024,
+      "suf": "",
+      "cap": "the year Medicare began paying clinicians to train family caregivers, even without the patient present"
+     },
+     "src": "Rural Health Information Hub; CMS caregiver training services FAQ",
+     "say": "Care partners, this one is for you. Beginning January 1, 2024, Medicare started paying clinicians for something called caregiver training services. That means a doctor's office, or a physical, occupational, or speech therapist, can be paid to teach you the skills you need to care for your person, and the patient doesn't even need to be in the room. It's covered when it's part of the patient's care plan. Almost no one asks for it, so almost no one gets it. If you're managing medications, wound care, transfers, or a home treatment routine, ask the care team directly: can you schedule caregiver training for me?",
+     "tip": {
+      "h": "Ask for caregiver training",
+      "t": "Say to the care team: \"I'm the main caregiver. Can you schedule Medicare caregiver training services for me as part of the care plan?\" Ask what skills it will cover and how many sessions are possible."
+     }
+    },
+    {
+     "id": "d2",
+     "kicker": "Living donation's best-kept secret",
+     "title": "Donate now, protect your family later",
+     "v": {
+      "t": "flow",
+      "steps": [
+       "Donor gives a kidney now",
+       "Voucher issued",
+       "Family member needs a kidney later",
+       "Voucher prioritizes a living-donor kidney"
+      ],
+      "hi": 1
+     },
+     "src": "National Kidney Registry voucher program; UCSF Health",
+     "say": "Here's something that changes how families think about living donation. Through the National Kidney Registry's voucher program, a person can donate a kidney now, on their own schedule, and receive a voucher. With a standard voucher, someone who will need a transplant soon is prioritized for a living-donor kidney when they're ready. With a family voucher, a donor can name up to five family members, and if any of them ever needs a kidney, that person is prioritized to receive one from a living donor. It started in 2014 when a grandfather wanted to donate while he was still healthy enough, on behalf of his young grandson."
+    },
+    {
+     "id": "d3",
+     "kicker": "Not a match? Still a donor.",
+     "title": "Paired exchange",
+     "v": {
+      "t": "split",
+      "l": {
+       "h": "The old belief",
+       "items": [
+        "\"I'm not a match, so I can't help\"",
+        "Incompatible means the end of the road"
+       ]
+      },
+      "r": {
+       "h": "How it works now",
+       "items": [
+        "Incompatible pairs swap donors with other pairs",
+        "Chains link many transplants together",
+        "Your willing donor still counts"
+       ]
+      }
+     },
+     "src": "",
+     "say": "One of the most common heartbreaks I hear goes like this: my sister wanted to give me a kidney, but she wasn't a match. Here's what many families never learn. Being incompatible doesn't have to end the conversation. In paired kidney exchange, an incompatible donor gives to a stranger whose own donor gives to you. Registries link these swaps into chains that can include many transplants at once. So if someone you love was told they can't donate to you, ask your transplant program a different question: do you participate in paired exchange, and which registries do you work with?",
+     "tip": {
+      "h": "Ask about exchange",
+      "t": "Ask your program: \"Do you participate in paired kidney exchange or voucher donation? Which registries?\" If the answer is no, that's a reason to consider a second program."
+     }
+    },
+    {
+     "id": "d4",
+     "kicker": "Before the storm",
+     "title": "A disaster plan that actually works",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "KCER emergency hotline: 866-901-3773",
+       "Florida ESRD Network 7: 800-826-3773",
+       "Know a backup treatment facility",
+       "Keep a 3-day emergency diet plan",
+       "Leave early when told to evacuate"
+      ]
+     },
+     "src": "KCER Coalition via National Kidney Foundation; CDC",
+     "say": "For anyone who depends on regular treatment, a hurricane or power outage isn't an inconvenience. It's a medical emergency. There's a national program built for exactly this, called the Kidney Community Emergency Response program, or KCER. Its toll-free hotline is eight six six, nine zero one, three seven seven three. If you can't reach your facility during a disaster, call it. Here in Florida, ESRD Network 7 also runs a hotline at eight hundred, eight two six, three seven seven three. Before storm season, know which backup facility you'd use, keep an emergency diet plan, and leave early when officials say to evacuate. Waiting is where people get hurt.",
+     "tip": {
+      "h": "Save two numbers now",
+      "t": "Put the KCER hotline (866-901-3773) and your ESRD Network's hotline in your phone today, under \"Emergency kidney.\" Write them on paper too, in case your phone dies."
+     }
+    },
+    {
+     "id": "d5",
+     "kicker": "Time you may be owed",
+     "title": "Waiting time starts earlier than most people think",
+     "v": {
+      "t": "stat",
+      "n": 6103,
+      "suf": "",
+      "cap": "Black kidney candidates who had waiting time restored in six months, with a median of 1.7 years added back"
+     },
+     "src": "OPTN waiting time modification policy; HRSA monitoring report",
+     "say": "Let's end this chapter with time, because time is the currency of the waiting list. Waiting time doesn't only start when treatment begins. Under national policy, it can start earlier, once kidney function falls to a measured level of twenty or below, and many programs begin evaluations sooner, around stage four. Patients referred late lose that head start. There's a second correction many families have never heard of. For years, kidney function formulas included a race adjustment that made Black patients look healthier than they were. After it was removed, programs had to review their lists. In just six months, more than six thousand Black candidates had waiting time restored, a median of one point seven years each.",
+     "tip": {
+      "h": "Ask when your clock started",
+      "t": "Ask your program, in writing: \"What date does my waiting time start from, and what was it based on?\" If you're Black and were listed before July 2022, ask whether you were reviewed for a waiting time modification."
+     }
+    },
+    {
+     "id": "d6",
+     "kicker": "Checkpoint",
+     "title": "Quick question",
+     "v": {
+      "t": "title",
+      "h": "Checkpoint",
+      "sub": "Hidden doors"
+     },
+     "src": "",
+     "say": "One more checkpoint on these hidden doors.",
+     "q": {
+      "p": "Your sister wants to donate but isn't a match. What should you ask your program?",
+      "o": [
+       "Nothing; she can't help",
+       "Whether it participates in paired exchange or voucher donation",
+       "Whether she can donate blood instead",
+       "Whether to wait for a deceased donor only"
+      ],
+      "a": 1,
+      "why": "Through paired exchange, an incompatible donor gives to someone else whose donor gives to you. Voucher programs add more flexibility. Many families never hear about either."
+     }
+    },
+    {
+     "id": "p3",
+     "kicker": "Live pulse",
+     "title": "Quick pulse",
+     "v": {
+      "t": "title",
+      "h": "Live pulse",
+      "sub": "Your answer goes to the Foundation"
+     },
+     "src": "",
+     "say": "Last pulse question. Before today, had anyone told you about even one of the things in these two chapters?",
+     "poll": {
+      "p": "Before today, had anyone told you about any of these protections?",
+      "o": [
+       "Yes, most of them",
+       "One or two",
+       "None of them",
+       "I'm a professional and knew some"
+      ]
      }
     }
    ]
@@ -1249,9 +1575,14 @@
      "kicker": "Join us",
      "title": "Bring this to your community",
      "v": {
-      "t": "photo",
-      "src": "united_we_stand.jpg",
-      "cap": "Movements start with a few people who refuse to look away"
+      "t": "checklist",
+      "items": [
+       "Volunteer with the Foundation",
+       "Host a viewing at a library, church or support group",
+       "Bring it to your local paper",
+       "Invite your representative's staff",
+       "Share it with one family this week"
+      ]
      },
      "src": "",
      "say": "Finally, don't carry this alone. The Cold Ischemia Foundation exists to put this knowledge in the hands of the people the system was supposed to serve, with no industry money behind us. Join us as a volunteer. Host a viewing of this webinar at your library, your faith community, or your support group, and lead a conversation afterward. Bring it to your local paper. Invite your representative's staff. Every conversation about the cold window is one more family that will ask better questions on their hardest day. Thank you for spending this hour with me. The buttons on your screen will take you where you'd like to go next.",

@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Cold Window · Self-Paced Webinar | Cold Ischemia Foundation</title>
-<meta name="description" content="A self-paced, hour-long webinar from the Cold Ischemia Foundation: organ recovery, donation after brain and circulatory death, NRP, machine perfusion, BHOC oxygen-carrier research, offer declines, and the reforms reshaping the system.">
+<title>The Cold Window · Free Webinar | Cold Ischemia Foundation</title>
+<meta name="description" content="A free, hour-long webinar from the Cold Ischemia Foundation: organ recovery, donation after brain and circulatory death, NRP, machine perfusion, BHOC oxygen-carrier research, offer declines, and the reforms reshaping the system.">
 <meta property="og:title" content="The Cold Window · Cold Ischemia Foundation">
-<meta property="og:description" content="What really happens between a donor's last heartbeat and a patient's new beginning. Watch any time, at your own pace.">
+<meta property="og:description" content="What really happens between a donor's last heartbeat and a patient's new beginning. Six free sessions over three days, December 2 to 5, 2026.">
 <meta property="og:image" content="https://coldischemia.foundation/webinar/presenter.jpg">
 <link rel="icon" href="cold-ischemia-logo.png">
 <style>
@@ -26,7 +26,7 @@ a{color:var(--gold)}button{font:inherit;color:inherit}
 .btn.pri{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:600}.btn.pri:hover{background:#d8b95e;color:var(--navy)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 /* intro */
-.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:48px 0 34px;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:48px 20px 34px;border-bottom:1px solid var(--line)}
 .hero h1{font-family:var(--head);font-weight:900;font-size:clamp(40px,6.2vw,76px);line-height:1;margin:12px 0 16px;text-wrap:balance}
 .hero h1 em{font-family:"PFi",Georgia,serif;font-weight:400;color:var(--gold)}
 .lede{font-size:21px;color:var(--mut);max-width:36em;margin:0 0 22px}
@@ -177,202 +177,165 @@ body.playing #intro{display:none}body.playing #player{display:block}
  .end{padding:22px 16px}
 }
 @media print{body{background:#fff;color:#000}.cifnav,#intro,.stage,.bar,.chips,.foot,.drawer button{display:none!important}#player{display:block!important}.drawer{display:block!important;background:#fff;border:0;color:#000}}
+
+/* scheduled event */
+[hidden]{display:none!important}
+.livebar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(90deg,rgba(178,58,58,.25),rgba(178,58,58,.05));border:1px solid var(--blood);padding:16px 18px;margin:22px 0 0}
+.livebar b{font-family:var(--head);font-size:24px}.livebar .dot{width:12px;height:12px;border-radius:50%;background:var(--blood);animation:pl 1.3s infinite}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(178,58,58,.6)}100%{box-shadow:0 0 0 14px rgba(178,58,58,0)}}
+.cdw{margin:6px 0 22px}.cdw .k{margin-bottom:8px}
+.cd{display:flex;gap:10px}.cd div{border:1px solid var(--line2);padding:10px 12px;min-width:74px;text-align:center;background:rgba(255,255,255,.03)}
+.cd b{display:block;font-family:var(--head);font-size:36px;line-height:1}.cd span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.regbox{background:var(--ink2);border:1px solid var(--line2);padding:20px;margin-top:10px}
+.regbox h3{font-family:var(--head);font-size:24px;margin:0 0 4px}
+.regbox input[type=text],.regbox input[type=email],.regbox select,.askp textarea,.askp input,.volf input:not([type=checkbox]){width:100%;background:var(--ink);border:1px solid var(--line2);padding:12px;font-size:16px;color:var(--txt);font-family:var(--serif)}
+.regbox .row,.volf .row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.sessl{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin:10px 0}
+.sess{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);padding:10px;cursor:pointer;font-size:15px}
+.sess b{display:block;font-family:var(--head);font-size:17px}.sess.past{opacity:.4}.sess input{accent-color:var(--gold);margin-top:4px}
+.sess:has(input:checked){border-color:var(--gold);background:rgba(201,168,76,.08)}
+.chkl{display:flex;gap:10px;align-items:flex-start;font-size:16px;margin:8px 0}.chkl input{accent-color:var(--gold);width:20px;height:20px;margin-top:3px}
+.fine{font-size:13px;color:var(--mut)}.mut{color:var(--mut)}.big{font-size:20px}.warn{color:#f0a0a0}
+.whatyou{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;padding:26px 0 8px}
+.whatyou div{border-top:2px solid var(--gold);padding-top:10px;font-size:16px;color:var(--mut)}.whatyou b{display:block;color:var(--txt);font-family:var(--head);font-size:18px;margin-bottom:2px}
+.livebadge{display:none;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--blood);padding:6px 10px}
+body.live .livebadge{display:inline-flex}body.live .dm{display:none!important}
+body.demand .lv{display:none!important}
+body.finished .bar,body.finished .chips,body.finished .tipm{display:none!important}
+.overlay{position:absolute;inset:0;z-index:5;background:rgba(6,11,22,.9);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+.overlay h3{font-family:var(--head);font-size:30px;margin:6px 0}
+.overlay .cdl{font-family:var(--head);font-size:64px;color:var(--gold)}
+.askbtn{position:relative}
+.askbtn i{position:absolute;top:-6px;right:-6px;background:var(--gold);color:var(--navy);font-style:normal;font-size:10px;border-radius:10px;padding:1px 6px}
+.askp{position:fixed;right:18px;bottom:18px;width:min(440px,calc(100vw - 24px));max-height:calc(100vh - 36px);overflow:auto;background:#121e36;border:1px solid var(--gold);box-shadow:0 20px 60px rgba(0,0,0,.6);padding:18px;z-index:60;display:none}
+.askp.in{display:block}.askp h3{font-family:var(--head);font-size:22px;margin:0 0 6px}
+.askp .row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.askp textarea{min-height:90px;resize:vertical}
+.ans{background:#f4efe2;color:#1B2A4A;padding:12px 14px;border-left:5px solid var(--teal);margin-top:12px}.ans p{margin:4px 0 0;font-size:16px;line-height:1.45}
+.ans .tk{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);font-weight:600}
+.ans .ref{font-family:var(--mono);font-size:10px;color:#5b6577;margin-top:6px}
+.sent{color:var(--teal2);font-size:15px;margin:10px 0 4px}
+.addplan{margin-top:10px;border:1px solid #2E7D74;background:none;color:#2E7D74;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:7px 10px;cursor:pointer}
+.addplan.on{background:#2E7D74;color:#fff}
+.hint{margin-top:10px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--mut)}
+.planact{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.drawer label.nt{display:flex;gap:10px;align-items:flex-start;cursor:pointer}.drawer label.nt input{accent-color:var(--gold);width:20px;height:20px;margin-top:3px;flex:none}
+.volf{margin-top:26px;border:1px solid var(--line2);padding:18px;background:rgba(255,255,255,.03);max-width:720px}
+.volf h3{font-family:var(--head);font-size:24px;margin:0 0 4px}
+.volf .chk{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 14px;font-size:16px}.volf .chk input{accent-color:var(--gold)}
+.nowl{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.prevbar{background:var(--teal);color:#fff;text-align:center;padding:8px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+@media (max-width:980px){.regbox .row,.volf .row,.askp .row,.volf .chk{grid-template-columns:1fr}.cd div{min-width:0;flex:1}.cd b{font-size:28px}.askp{right:6px;bottom:6px}}
+
 </style>
 </head>
 <body>
-<!--CIFNAV--><link rel="stylesheet" href="cif-nav.css"><link rel="alternate" type="application/rss+xml" title="Cold Ischemia Foundation · This Week" href="https://coldischemia.foundation/feed.xml"><style id="cifnav-pos">nav.cifnav{--cn-pos:sticky}</style><nav class="cifnav" aria-label="Main"><a href="index.html" class="cn-l"><img src="cold-ischemia-logo.png" alt="Cold Ischemia Foundation" onerror="this.style.display='none'"><span class="cn-b">Cold Ischemia</span></a><button type="button" class="cn-burger" aria-label="Open menu" aria-expanded="false" aria-controls="cn-menu"><span></span><span></span><span></span></button><div class="cn-menu" id="cn-menu"><div class="cn-m"><div class="cn-g"><button type="button" class="cn-gb" aria-haspopup="true" aria-expanded="false">About</button><div class="cn-dd" role="menu"><a href="about.html" role="menuitem">Our Story</a><a href="independence.html" role="menuitem">What Independence Means</a><a href="cif-volunteer-page.html" role="menuitem">Volunteer</a><a href="volunteer-training.html" role="menuitem">Volunteer Training</a><a href="contact.html" role="menuitem">Contact</a></div></div><div class="cn-g"><button type="button" class="cn-gb" aria-haspopup="true" aria-expanded="false">Advocacy</button><div class="cn-dd" role="menu"><a href="command-center.html" role="menuitem">Command Center</a><a href="situation-room.html" role="menuitem">The Situation Room</a><a href="demand-letters.html" role="menuitem">Demand Letters</a><a href="congress-scorecard.html" role="menuitem">Congress Scorecard</a><a href="accountability.html" role="menuitem">Accountability Atlas</a><a href="watch-list.html" role="menuitem">The Watch List</a></div></div><div class="cn-g"><button type="button" class="cn-gb on" aria-haspopup="true" aria-expanded="false">Learn</button><div class="cn-dd" role="menu"><a href="academy.html" role="menuitem">The Advocate's Academy</a><a href="webinar.html" class="on" role="menuitem">Free Self-Paced Webinar</a><a href="gatekeeper-files.html" role="menuitem">The Gatekeeper Files</a><a href="test-your-knowledge.html" role="menuitem">Test Your Knowledge</a><a href="living-donor-guide.html" role="menuitem">Free Donor Guide (PDF)</a><a href="research-digest.html" role="menuitem">Research Digest</a><a href="inside-files.html" role="menuitem">The Inside Files</a><a href="research.html" role="menuitem">Research</a><a href="kidney-news.html" role="menuitem">Kidney News</a><a href="transplant-news-feed.html" role="menuitem">Transplant & Kidney Wire</a><a href="transplant-realities.html" role="menuitem">What Nobody Tells You</a><a href="transplant-line.html" role="menuitem">The Transplant Line</a><a href="donor-flow.html" role="menuitem">Project Donor-Flow</a><a href="living-donor-hub.html" role="menuitem">Living Donor Hub</a><a href="living-donor-journey.html" role="menuitem">Living Donor Journey</a><a href="kidney-transplant-centers.html" role="menuitem">Kidney Transplant Centers by State</a><a href="opo-directory.html" role="menuitem">U.S. OPO Directory</a></div></div><div class="cn-g"><button type="button" class="cn-gb" aria-haspopup="true" aria-expanded="false">Holidays</button><div class="cn-dd" role="menu"><a href="advocates-advent.html" role="menuitem">The Advocate's Advent Calendar</a><a href="holiday-night-watch.html" role="menuitem">The Night Watch</a><a href="holiday-long-table.html" role="menuitem">The Long Table</a><a href="holiday-north-star.html" role="menuitem">Find Your North Star</a></div></div><div class="cn-g"><button type="button" class="cn-gb" aria-haspopup="true" aria-expanded="false">BHOC</button><div class="cn-dd" role="menu"><a href="bhoc.html" role="menuitem">About BHOC</a><a href="field-notes.html" role="menuitem">BHOC Field Notes</a></div></div></div><div class="cn-r"><a href="this-week.html" class="cn-t cn-wk">This Week</a><a href="services.html" class="cn-t cn-s">Services We Offer</a><a href="projects.html" class="cn-t">Toolkit</a></div></div></nav><script src="cif-nav.js" defer></script><script src="cif-week.js" defer></script><script src="cif-help.js" defer></script><!--/CIFNAV-->
+<!--CIFNAV--><link rel="stylesheet" href="cif-nav.css"><link rel="alternate" type="application/rss+xml" title="Cold Ischemia Foundation · This Week" href="https://coldischemia.foundation/feed.xml"><style id="cifnav-pos">nav.cifnav{--cn-pos:sticky}</style><nav class="cifnav" aria-label="Main"><a href="index.html" class="cn-l"><img src="cold-ischemia-logo.png" alt="Cold Ischemia Foundation" onerror="this.style.display='none'"><span class="cn-b">Cold Ischemia</span></a><button type="button" class="cn-burger" aria-label="Open menu" aria-expanded="false" aria-controls="cn-menu"><span></span><span></span><span></span></button><div class="cn-menu" id="cn-menu"><div class="cn-m"><div class="cn-g"><button type="button" class="cn-gb" aria-haspopup="true" aria-expanded="false">About</button><div class="cn-dd" role="menu"><a href="about.html" role="menuitem">Our Story</a><a href="independence.html" role="menuitem">What Independence Means</a><a href="cif-volunteer-page.html" role="menuitem">Volunteer</a><a href="volunteer-training.html" role="menuitem">Volunteer Training</a><a href="contact.html" role="menuitem">Contact</a></div></div><div class="cn-g"><button type="button" class="cn-gb" aria-haspopup="true" aria-expanded="false">Advocacy</button><div class="cn-dd" role="menu"><a href="command-center.html" role="menuitem">Command Center</a><a href="situation-room.html" role="menuitem">The Situation Room</a><a href="demand-letters.html" role="menuitem">Demand Letters</a><a href="congress-scorecard.html" role="menuitem">Congress Scorecard</a><a href="accountability.html" role="menuitem">Accountability Atlas</a><a href="watch-list.html" role="menuitem">The Watch List</a></div></div><div class="cn-g"><button type="button" class="cn-gb on" aria-haspopup="true" aria-expanded="false">Learn</button><div class="cn-dd" role="menu"><a href="academy.html" role="menuitem">The Advocate's Academy</a><a href="webinar.html" class="on" role="menuitem">The Cold Window · Free Webinar</a><a href="gatekeeper-files.html" role="menuitem">The Gatekeeper Files</a><a href="test-your-knowledge.html" role="menuitem">Test Your Knowledge</a><a href="living-donor-guide.html" role="menuitem">Free Donor Guide (PDF)</a><a href="research-digest.html" role="menuitem">Research Digest</a><a href="inside-files.html" role="menuitem">The Inside Files</a><a href="research.html" role="menuitem">Research</a><a href="kidney-news.html" role="menuitem">Kidney News</a><a href="transplant-news-feed.html" role="menuitem">Transplant & Kidney Wire</a><a href="transplant-realities.html" role="menuitem">What Nobody Tells You</a><a href="transplant-line.html" role="menuitem">The Transplant Line</a><a href="donor-flow.html" role="menuitem">Project Donor-Flow</a><a href="living-donor-hub.html" role="menuitem">Living Donor Hub</a><a href="living-donor-journey.html" role="menuitem">Living Donor Journey</a><a href="kidney-transplant-centers.html" role="menuitem">Kidney Transplant Centers by State</a><a href="opo-directory.html" role="menuitem">U.S. OPO Directory</a></div></div><div class="cn-g"><button type="button" class="cn-gb" aria-haspopup="true" aria-expanded="false">Holidays</button><div class="cn-dd" role="menu"><a href="advocates-advent.html" role="menuitem">The Advocate's Advent Calendar</a><a href="holiday-night-watch.html" role="menuitem">The Night Watch</a><a href="holiday-long-table.html" role="menuitem">The Long Table</a><a href="holiday-north-star.html" role="menuitem">Find Your North Star</a></div></div><div class="cn-g"><button type="button" class="cn-gb" aria-haspopup="true" aria-expanded="false">BHOC</button><div class="cn-dd" role="menu"><a href="bhoc.html" role="menuitem">About BHOC</a><a href="field-notes.html" role="menuitem">BHOC Field Notes</a></div></div></div><div class="cn-r"><a href="this-week.html" class="cn-t cn-wk">This Week</a><a href="services.html" class="cn-t cn-s">Services We Offer</a><a href="projects.html" class="cn-t">Toolkit</a></div></div></nav><script src="cif-nav.js" defer></script><script src="cif-week.js" defer></script><script src="cif-help.js" defer></script><!--/CIFNAV-->
 
+<div class="prevbar" id="previewBar" hidden>Preview mode · on demand · <button class="btn sm" id="previewBtn" style="min-height:30px;padding:4px 10px;color:#fff;border-color:#fff">Play on demand</button></div>
 <section id="intro">
+ <div class="wrap">
+  <div class="livebar" id="liveBanner" hidden><span class="dot"></span><div style="flex:1"><b id="liveTitle">Live now</b><div class="mut" id="liveSub"></div></div><button class="btn pri" id="joinBtn">▶ Join live</button></div>
+ </div>
  <div class="wrap hero">
   <div>
-   <div class="k">Free · Self-paced webinar · Cold Ischemia Foundation</div>
+   <div class="k">The Cold Ischemia Foundation's inaugural webinar · Free</div>
    <h1>The Cold <em>Window.</em></h1>
-   <p class="lede">What really happens between a donor's last heartbeat and a patient's new beginning: how organs are recovered, why so many are thrown away, the machines and oxygen science racing the clock, and the reforms finally reaching the people who run it.</p>
-   <div class="facts"><span class="fact">About 45 minutes</span><span class="fact">11 chapters</span><span class="fact">12 checkpoints</span><span class="fact">Navigator Tips</span><span class="fact">Sources on every slide</span><span class="fact">No sign-up</span></div>
-   <div class="cta"><button class="btn pri" id="startBtn">▶ Start the webinar</button><button class="btn" id="resumeBtn" hidden>Resume where I left off</button></div>
+   <p class="lede">What really happens between a donor's last heartbeat and a patient's new beginning, and the rules, rights and hidden doors that can make your own road easier. Presented by Jeff A. Parke. Ask questions while it plays and get answers back.</p>
+   <div class="facts"><span class="fact" id="runtime">About an hour</span><span class="fact">6 sessions over 3 days</span><span class="fact">Live questions</span><span class="fact">Your own action plan</span><span class="fact">Sources on every slide</span></div>
+   <div class="cdw" id="countdown" hidden><div class="k">Next session · <span id="cdWhen"></span></div><div class="cd" id="cd"></div></div>
+   <div class="regbox">
+    <form id="regForm" novalidate>
+     <h3>Save your seat</h3>
+     <p class="mut" style="margin:0">It's free. You'll get a confirmation, a reminder an hour before, and a note when we go live.</p>
+     <div class="row"><input type="text" name="rname" placeholder="Your name" autocomplete="name"><input type="email" name="remail" placeholder="Email" autocomplete="email"></div>
+     <select name="rrole" aria-label="I am"><option value="">I am…</option><option>A patient</option><option>A care partner or family member</option><option>A living donor or considering it</option><option>A donor family member</option><option>A healthcare professional</option><option>Other</option></select>
+     <div class="k" style="margin-top:14px">Choose your session (shown in your time zone)</div>
+     <div class="sessl" id="sessList"></div>
+     <label class="chkl"><input type="checkbox" name="rvol"> <span>I'm interested in volunteering with the Foundation</span></label>
+     <button class="btn pri" id="regBtn">Save my seat</button> <span class="mut" id="regMsg"></span>
+     <p class="fine">We'll only email you about this webinar and the Foundation's work. Reply "stop" anytime.</p>
+    </form>
+    <div id="regDone" hidden>
+     <h3>You're in, <span id="regName"></span>.</h3>
+     <p class="mut" style="margin:4px 0 12px">Your session: <b id="regWhen" style="color:var(--txt)"></b>. Come back to this page a few minutes early.</p>
+     <div class="cta"><a class="btn" id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a><button class="btn" id="icsBtn">Add to Apple or Outlook</button><button class="btn" id="changeReg">Change session</button></div>
+    </div>
+    <div id="endedNote" hidden style="margin-top:12px"><b>The inaugural sessions have ended.</b> <span class="mut">Register above and we'll tell you when the next webinar opens.</span> <button class="btn" id="replayBtn" hidden>Watch the replay</button></div>
+   </div>
   </div>
-  <div class="heroimg"><img src="webinar/presenter.jpg" alt="Jeff A. Parke, founder of the Cold Ischemia Foundation"><span>Presented by Jeff A. Parke</span></div>
+  <div class="heroimg"><img src="webinar/presenter.jpg" alt="Jeff A. Parke, founder of the Cold Ischemia Foundation"><span>Presented by Jeff A. Parke · Founder</span></div>
  </div>
- <div class="wrap"><div class="toc" id="toc"></div></div>
+ <div class="wrap whatyou">
+  <div><b>The organ's real journey</b>Brain and circulatory death, the procurement organizations, NRP and the new national policy.</div>
+  <div><b>The science racing the clock</b>Cold time, machine perfusion, the COMPARE trial, BHOC oxygen-carrier research, and organ banking.</div>
+  <div><b>The offer game</b>Offers declined in your name, line-skipping, and what you can demand in writing today.</div>
+  <div><b>Money and coverage traps</b>The 36-month cliff, hospital bills you may not owe, disability rules, free counselors.</div>
+  <div><b>Hidden doors for families</b>Caregiver training Medicare pays for, donor vouchers, paired exchange, disaster plans, restored waiting time.</div>
+  <div><b>Your own plan</b>Add any tip to your action plan as you watch, and we'll email it to you at the end.</div>
+ </div>
 </section>
 
 <section id="player" aria-label="Webinar player">
+ <div class="lv" style="display:flex;align-items:center;gap:12px;margin-bottom:8px"><span class="livebadge">● Live</span><span class="nowl">Now: <span id="nowLabel"></span></span></div>
  <div class="stage" id="stage">
-  <div class="slide" id="slideWrap">
-   <div id="slide" aria-live="polite"></div>
-   <div class="end" id="end"></div>
-  </div>
+  <div class="slide" id="slideWrap"><div id="slide" aria-live="polite"></div><div class="end" id="end"></div></div>
   <aside class="side" aria-label="Presenter">
    <div class="pwrap"><canvas id="pv" aria-hidden="true"></canvas></div>
    <div class="pname"><b>Jeff A. Parke</b><span>Founder · Cold Ischemia Foundation</span></div>
    <div class="tip" id="tip" role="note"></div>
   </aside>
   <div class="cap" id="cap"></div>
+  <div class="overlay" id="lobby" hidden><div><div class="k">You're in the room</div><h3>We begin in</h3><div class="cdl" id="lobbyCd">0:00</div><p class="mut">Turn your sound on. You can type a question any time with the Ask button.</p></div></div>
+  <div class="overlay" id="behind" hidden><div><h3>Paused</h3><p class="mut">The session keeps going for everyone else.</p><button class="btn pri" id="behindBtn">Rejoin live</button></div></div>
+  <div class="overlay" id="tapSound" hidden style="cursor:pointer"><div><h3>Tap to turn on sound</h3><p class="mut">Your browser paused the audio.</p></div></div>
+  <div class="overlay" id="lateReg" hidden><form id="lateRegForm" style="max-width:420px;width:100%"><div class="k">Welcome</div><h3>Who's joining us?</h3><p class="mut">So Jeff can answer your questions and send your action plan.</p><div style="display:grid;gap:8px;margin:10px 0"><input id="lrName" placeholder="Your name" style="background:var(--ink);border:1px solid var(--line2);padding:12px;font-size:16px;color:var(--txt)"><input id="lrEmail" type="email" placeholder="Email" style="background:var(--ink);border:1px solid var(--line2);padding:12px;font-size:16px;color:var(--txt)"></div><button class="btn pri">Join</button> <button type="button" class="btn" id="lateSkip">Skip</button></form></div>
  </div>
  <div class="tipm" id="tipm"></div>
  <div class="bar">
-  <button class="btn" id="prevBtn" aria-label="Previous section">⏮</button>
-  <button class="btn" id="backBtn" aria-label="Back 10 seconds">↺10</button>
+  <button class="btn dm" id="prevBtn" aria-label="Previous section">⏮</button>
+  <button class="btn dm" id="backBtn" aria-label="Back 10 seconds">↺10</button>
   <button class="btn pri" id="playBtn" aria-label="Play or pause">❚❚</button>
-  <button class="btn" id="nextBtn" aria-label="Next section">⏭</button>
-  <div class="prog" id="prog" title="Overall progress"><i id="progI"></i></div>
-  <span class="time" id="time">0:00 / 0:00</span>
-  <button class="btn" id="spdBtn" aria-label="Playback speed">1×</button>
+  <button class="btn dm" id="nextBtn" aria-label="Next section">⏭</button>
+  <div class="prog" id="prog" title="Progress"><i id="progI"></i></div>
+  <span class="time" id="time">0:00</span>
+  <button class="btn dm" id="spdBtn" aria-label="Playback speed">1×</button>
   <button class="btn" id="ccBtn" aria-label="Toggle captions">CC</button>
-  <button class="btn" id="notesBtn">Notes</button>
+  <button class="btn" id="notesBtn">My plan · <span id="planCount">0</span></button>
+  <button class="btn pri askbtn" id="askBtn">Ask a question</button>
  </div>
- <div class="chips" id="chips"></div>
+ <div class="chips dm" id="chips"></div>
  <div class="drawer" id="drawer"></div>
 </section>
+
+<div class="askp" id="askPanel" role="dialog" aria-label="Ask a question">
+ <button class="btn sm" id="askClose" style="float:right;min-height:32px;padding:4px 10px">Close</button>
+ <h3>Ask Jeff a question</h3>
+ <p class="mut" style="margin:0;font-size:15px">You'll see an instant answer if there's one ready, and your question goes straight to Jeff, who replies personally by email.</p>
+ <form id="askForm"><div class="row"><input id="qName" placeholder="Your name"><input id="qEmail" type="email" placeholder="Email for a reply"></div><textarea id="qText" placeholder="Type your question…"></textarea><button class="btn pri" style="margin-top:8px">Send question</button></form>
+ <div id="askOut"></div>
+</div>
 
 <footer class="wrap foot">Cold Ischemia Foundation · Ellenton, Florida · No pharmaceutical or industry funding · Educational information, not medical or legal advice. The presenter is an animated likeness of Jeff A. Parke and the narration is a synthetic voice. Sources are listed on each slide. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></footer>
 
 <audio id="au" preload="auto"></audio>
+<script>
+window.CW_CONFIG = {
+  url: "https://coldischemia.foundation/webinar.html",
+  // Six sessions, every 12 hours: 8:00 PM and 8:00 AM Eastern, Wed Dec 2 to Sat Dec 5, 2026 (times in UTC).
+  sessions: ["2026-12-03T01:00:00Z", "2026-12-03T13:00:00Z", "2026-12-04T01:00:00Z", "2026-12-04T13:00:00Z", "2026-12-05T01:00:00Z", "2026-12-05T13:00:00Z"],
+  lobbyMinutes: 15,   // the room opens this many minutes early
+  quizHold: 30,       // seconds each checkpoint stays on screen in a live session
+  pollHold: 22,       // seconds each live pulse stays on screen
+  gap: 1.2,           // pause between sections
+  replayAfter: false  // set true to offer an on-demand replay after the last session
+};
+// Rehearsal: webinar.html?testlive=5 simulates a session that started 5 minutes ago (negative = starts in the future).
+(function(){var t=new URLSearchParams(location.search).get('testlive');if(t!==null&&!isNaN(+t))CW_CONFIG.sessions=[new Date(Date.now()-t*60000).toISOString()];})();
+</script>
 <script src="webinar/presenter.js"></script>
 <script src="webinar/visuals.js"></script>
-<script>
-(function(){
-const $=id=>document.getElementById(id);
-const KEY='cifcw_';
-const store={get(k,d){try{const v=localStorage.getItem(KEY+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch(e){}}};
-let S,M={},flat=[],idx=0,playing=false,raf=0,speed=1,cc=true,vis=null,total=1;
-let fbStart=0,fbElapsed=0,fbT=null;
-const au=$('au');
-let state=store.get('state',{idx:0,seen:{},answers:{},tips:{}});
-const pres=new CIFPresenter($('pv'),'webinar/presenter.jpg');
-function sizePresenter(){const c=$('pv'),P=c.parentElement;let h=P.clientHeight*(innerWidth<=980?1.5:1.12);h=Math.max(h,P.clientWidth*658/500*1.02);c.style.height=h+'px';c.style.width=(h*500/658)+'px';c.style.marginLeft=(-(h*500/658)/2)+'px'}
-addEventListener('resize',sizePresenter);
-
-function fmt(t){t=Math.max(0,Math.round(t));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
-function dur(sc){return (M[sc.id]&&M[sc.id].d)||Math.max(6,sc.say.split(/\s+/).length/2.1)}
-function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-
-Promise.all([fetch('webinar/script.json').then(r=>r.json()),fetch('webinar/audio/manifest.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([s,m])=>{
- S=s;M=m;
- S.chapters.forEach((c,ci)=>c.scenes.forEach(sc=>{sc.ci=ci;sc.ct=c.title;flat.push(sc)}));
- total=flat.reduce((a,sc)=>a+dur(sc),0);
- buildToc();buildChips();
- if(state.idx>0&&state.idx<flat.length)$('resumeBtn').hidden=false;
-});
-function chapterStart(ci){return flat.findIndex(sc=>sc.ci===ci)}
-function buildToc(){
- $('toc').innerHTML=S.chapters.map((c,ci)=>{const sc=c.scenes,mins=Math.max(1,Math.round(sc.reduce((a,x)=>a+dur(x),0)/60)),done=sc.every(x=>state.seen[x.id]);
-  return `<button data-ci="${ci}"><span class="n">${ci}</span><span><b>${esc(c.title)}</b><small>${mins} min${done?' · <span class="done">✓ watched</span>':''}</small></span></button>`}).join('');
- $('toc').querySelectorAll('button').forEach(b=>b.onclick=()=>begin(chapterStart(+b.dataset.ci)));
-}
-function buildChips(){
- $('chips').innerHTML=S.chapters.map((c,ci)=>`<button data-ci="${ci}">${ci}. ${esc(c.title)}</button>`).join('');
- $('chips').querySelectorAll('button').forEach(b=>b.onclick=()=>go(chapterStart(+b.dataset.ci),true));
- let a=0;const marks=S.chapters.map(c=>{const st=a;c.scenes.forEach(x=>a+=dur(x));return st});
- $('prog').insertAdjacentHTML('beforeend',marks.slice(1).map(m=>`<b style="left:${(m/total*100).toFixed(2)}%"></b>`).join(''));
-}
-function markChips(){const ci=flat[idx]?flat[idx].ci:-1;$('chips').querySelectorAll('button').forEach(b=>{const c=+b.dataset.ci;b.classList.toggle('on',c===ci);b.classList.toggle('seen',S.chapters[c].scenes.every(x=>state.seen[x.id]))})}
-$('startBtn').onclick=()=>begin(0);$('resumeBtn').onclick=()=>begin(state.idx);
-function begin(i){document.body.classList.add('playing');scrollTo(0,0);sizePresenter();go(i,true)}
-
-let capPlan=[];
-function render(){
- const sc=flat[idx];
- $('end').classList.remove('in');$('slide').style.display='';$('cap').style.display='';
- let h=`<div class="ch">Chapter ${sc.ci} · ${esc(sc.ct)}</div><div class="k">${esc(sc.kicker||'')}</div>`;
- if(sc.q){
-  h+=`<div class="quiz"><h2 class="qp">${esc(sc.q.p)}</h2><div class="opts">${sc.q.o.map((o,i)=>`<button data-i="${i}">${esc(o)}</button>`).join('')}</div><div class="why" id="why"></div></div>`;
-  $('slide').innerHTML=h;vis=null;
-  const btns=[...$('slide').querySelectorAll('.opts button')];
-  const show=pick=>{btns.forEach((b,i)=>{b.disabled=true;if(i===sc.q.a)b.classList.add('right');else if(i===pick)b.classList.add('wrong')});
-   const w=$('why');w.innerHTML=`<b>${pick===sc.q.a?'Right.':'Not quite.'}</b> ${esc(sc.q.why)} <div style="margin-top:12px"><button class="btn pri" id="qNext">Continue ▶</button></div>`;w.classList.add('in');$('qNext').onclick=()=>go(idx+1,true)};
-  btns.forEach(b=>b.onclick=()=>{const p=+b.dataset.i;state.answers[sc.id]=p;save();show(p)});
-  if(state.answers[sc.id]!==undefined)show(state.answers[sc.id]);
- }else{
-  h+=`<h2>${esc(sc.title)}</h2><div class="vis" id="vis"></div>`;
-  if(sc.src)h+=`<div class="srcl">Source: ${esc(sc.src)}</div>`;
-  if(sc.link)h+=`<div class="go"><a class="btn" href="${esc(sc.link.href)}" target="_blank" rel="noopener">${esc(sc.link.label)} ↗</a></div>`;
-  $('slide').innerHTML=h;
-  vis=CIFVisual($('vis'),sc.v);vis.update(0);
- }
- const tipHtml=sc.tip?`<button class="x" aria-label="Hide tip">×</button><div class="tk">Navigator Tip</div><b>${esc(sc.tip.h)}</b><p>${esc(sc.tip.t)}</p>`:'';
- $('tip').classList.remove('in');$('tip').innerHTML=tipHtml;
- $('tipm').innerHTML=innerWidth<=980&&sc.tip?`<div class="tip" id="tip2">${tipHtml}</div>`:'';
- document.querySelectorAll('.tip .x').forEach(x=>x.onclick=()=>{x.parentElement.classList.remove('in');x.parentElement.dataset.closed=1});
- const ss=sc.say.split(/(?<=[.?!])\s+/).filter(Boolean),tl=ss.reduce((a,s)=>a+s.length,0),d=dur(sc);let acc=0.25;
- capPlan=ss.map(s=>{const st=acc;acc+=(s.length/tl)*(d-0.5);return {t:st,s}});
- $('cap').textContent='';markChips();
-}
-function save(){state.idx=idx;store.set('state',state)}
-function go(i,auto){
- stopFb();
- if(i>=flat.length){finish();return}
- fbElapsed=0;idx=Math.max(0,i);save();render();
- const sc=flat[idx];
- if(M[sc.id]){au.src='webinar/audio/'+sc.id+'.mp3';au.playbackRate=speed;if(auto)play();else{playing=false;updBtn()}}
- else{au.removeAttribute('src');if(auto){playing=true;startFb()}updBtn()}
- tick();
-}
-function play(){const sc=flat[idx];if(M[sc.id]){au.play().then(()=>{playing=true;updBtn()}).catch(()=>{playing=false;updBtn()})}else{playing=true;startFb();updBtn()}}
-function pause(){playing=false;au.pause();stopFb();updBtn()}
-function updBtn(){$('playBtn').textContent=playing?'❚❚':'▶'}
-function startFb(){stopFb();fbStart=performance.now()-fbElapsed;fbT=setTimeout(ended,(dur(flat[idx])*1000-fbElapsed)/speed)}
-function stopFb(){if(fbT){clearTimeout(fbT);fbT=null;fbElapsed=performance.now()-fbStart}}
-function cur(){const sc=flat[idx];if(M[sc.id])return au.currentTime;return playing?(performance.now()-fbStart)*speed/1000:fbElapsed/1000}
-au.onended=ended;
-function ended(){
- const sc=flat[idx];state.seen[sc.id]=1;fbElapsed=0;save();
- if(sc.q&&state.answers[sc.id]===undefined){playing=false;updBtn();return}
- if(sc.offer){finish();return}
- setTimeout(()=>{if(flat[idx]===sc)go(idx+1,true)},1100);
-}
-function tick(){
- cancelAnimationFrame(raf);
- const loop=()=>{
-  if(!flat.length)return;
-  const sc=flat[idx],t=cur(),d=dur(sc),p=state.seen[sc.id]&&!playing?1:Math.min(1,t/d);
-  if(vis)vis.update(p);
-  if(sc.tip&&(t>d*0.4||state.seen[sc.id])){document.querySelectorAll('.tip').forEach(el=>{if(!el.dataset.closed)el.classList.add('in')});if(!state.tips[sc.id]){state.tips[sc.id]=1;save()}}
-  let c='';for(const q of capPlan)if(t>=q.t)c=q.s;$('cap').textContent=c;
-  const m=M[sc.id]&&M[sc.id].m;let o=0;
-  if(m&&playing&&!au.paused){const f=Math.floor(t*25);o=+(m[f]||0)/9}
-  else if(!m&&playing){o=(Math.sin(t*13)*.5+.5)*.5}
-  pres.setLevel(Math.pow(o,0.85),playing);
-  let before=0;for(let i=0;i<idx;i++)before+=dur(flat[i]);
-  $('progI').style.width=Math.min(100,(before+Math.min(t,d))/total*100)+'%';
-  $('time').textContent=fmt(before+Math.min(t,d))+' / '+fmt(total);
-  raf=requestAnimationFrame(loop)};
- loop();
-}
-$('playBtn').onclick=()=>playing?pause():play();
-$('nextBtn').onclick=()=>go(idx+1,true);
-$('prevBtn').onclick=()=>go(idx-1,true);
-$('backBtn').onclick=()=>{const sc=flat[idx];if(M[sc.id]){if(au.currentTime<3&&idx>0)go(idx-1,true);else au.currentTime=Math.max(0,au.currentTime-10)}else go(idx,true)};
-$('spdBtn').onclick=()=>{speed=speed===1?1.15:speed===1.15?1.3:speed===1.3?0.9:1;au.playbackRate=speed;$('spdBtn').textContent=speed+'×'};
-$('ccBtn').onclick=()=>{cc=!cc;$('cap').classList.toggle('off',!cc);$('ccBtn').style.opacity=cc?1:.5};
-$('prog').onclick=e=>{const r=$('prog').getBoundingClientRect(),target=(e.clientX-r.left)/r.width*total;let a=0;for(let i=0;i<flat.length;i++){a+=dur(flat[i]);if(a>=target){go(i,true);return}}};
-document.addEventListener('keydown',e=>{if(!document.body.classList.contains('playing')||/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.code==='Space'){e.preventDefault();playing?pause():play()}if(e.code==='ArrowRight')go(idx+1,true);if(e.code==='ArrowLeft')$('backBtn').click()});
-$('notesBtn').onclick=()=>{const d=$('drawer');if(d.classList.contains('in')){d.classList.remove('in');return}notes();d.classList.add('in');d.scrollIntoView({behavior:'smooth'})};
-function notes(){
- const tips=flat.filter(sc=>sc.tip&&state.tips[sc.id]);
- $('drawer').innerHTML=`<h3>Your Navigator notes</h3><p style="color:var(--mut);margin:0 0 8px">Every tip you've reached is collected here. Print it or save it as a PDF.</p>`+
- (tips.length?tips.map(sc=>`<div class="nt"><b>${esc(sc.tip.h)}</b><br>${esc(sc.tip.t)}</div>`).join(''):'<div class="nt">No tips yet. They appear as you watch.</div>')+
- `<div style="margin-top:14px"><button class="btn" onclick="window.print()">Print / save PDF</button></div>`;
-}
-function finish(){
- pause();cancelAnimationFrame(raf);pres.setLevel(0,false);
- const qs=flat.filter(sc=>sc.q),right=qs.filter(sc=>state.answers[sc.id]===sc.q.a).length;
- $('slide').style.display='none';$('cap').style.display='none';document.querySelectorAll('.tip').forEach(t=>t.classList.remove('in'));
- const o=S.offer;
- $('end').innerHTML=`<div class="k">You finished The Cold Window</div><h2>Now you know what most people never see.</h2>
- <p style="color:var(--mut);font-size:20px;max-width:34em">You answered ${right} of ${qs.length} checkpoints correctly. Your Navigator notes are saved on this device.</p>
- <div class="cta" style="margin-top:18px"><a class="btn pri" href="cif-volunteer-page.html">Join the Foundation as a volunteer</a><a class="btn" href="command-center.html">Open the Command Center</a><button class="btn" id="shareBtn">Share this webinar</button><button class="btn" id="notesEnd">My notes</button><button class="btn" id="again">Watch again</button></div>
- ${o&&o.enabled?`<div class="offer"><div class="k">${esc(o.kicker)}</div><h3>${esc(o.title)}</h3><p style="margin:0 0 14px">${esc(o.text)}</p><a class="btn pri" href="${esc(o.href)}">${esc(o.cta)}</a></div>`:''}`;
- $('end').classList.add('in');
- $('shareBtn').onclick=async()=>{const url=location.origin+location.pathname,t='The Cold Window, a free self-paced webinar from the Cold Ischemia Foundation';
-  try{if(navigator.share){await navigator.share({title:t,url});return}}catch(e){return}
-  try{await navigator.clipboard.writeText(url);$('shareBtn').textContent='Link copied'}catch(e){prompt('Copy this link:',url)}};
- $('notesEnd').onclick=()=>$('notesBtn').click();
- $('again').onclick=()=>{state.idx=0;save();go(0,true)};
- $('progI').style.width='100%';markChips();
-}
-window.__cw={go:i=>go(i,false),vis:()=>vis,n:()=>flat.length};
-})();
-</script>
+<script src="webinar/kb.js"></script>
+<script src="webinar/player.js"></script>
 </body>
 </html>
