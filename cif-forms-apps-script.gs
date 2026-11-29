@@ -8,8 +8,6 @@
 //   • The Contact page
 //   • Living Donor Journey: anonymous assessment results (tab "Donor Assessments") and contact ratings (tab "Contact Ratings"),
 //     with a read-only summary at  <web app URL>?ratings=1  that the page can show once 3+ people report on a program
-//   • The Cold Window webinar (webinar.html): registrations, live questions, polls, action plans and volunteer
-//     interest in a tab named "Webinar"; confirmation and reminder emails to registrants (see WEBINAR below)
 //   • The Advocate's Academy (academy.html): learner progress in a tab named "Course Progress" (one row per
 //     learner per course, updated live), every event in "Academy Log", an email to you when someone starts or
 //     finishes a course; learners get a thank-you email when they start, a congratulations email with the certificate
@@ -84,7 +82,6 @@ function doPost(e) {
     var d = parse_(e);
     var type = d.formType || (d.fname || d.qMotivation ? "application" : (d.category ? "contact" : "question"));
     if (type === "course") return json_(course_(d));
-    if (type === "webinar") return json_(webinar_(d));
     if (type === "donor-assessment" || type === "contact-rating") {   // anonymous, no email sent, tab per type
       tab_(type === "donor-assessment" ? "Donor Assessments" : "Contact Ratings", type === "donor-assessment" ?
         ["Received", "Organ", "State", "Score", "Band", "Medical", "Lifestyle", "Emotional", "Logistics", "Knowledge", "Themes", "Paired", "Non-directed"] :
@@ -280,85 +277,4 @@ function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).se
 // Run this once from the editor to confirm email works.
 function testEmail() {
   doPost({ postData: { contents: JSON.stringify({ formType: "question", name: "Test", email: "", message: "This is a test from the Apps Script editor.", page: "editor" }) }, parameter: {} });
-}
-
-
-// ============================================================
-// WEBINAR: The Cold Window (webinar.html)
-// After pasting this file, update the existing deployment so the URL stays the same:
-//   Deploy > Manage deployments > pencil icon > Version: "New version" > Deploy.
-// Then, once, pick the function "setupWebinarReminders" in the editor and click Run (approve if asked).
-// That sends every registrant a reminder 1 hour before their session and a "we're live" note at the start.
-// ============================================================
-var WEBINAR_URL = "https://coldischemia.foundation/webinar.html";
-var WEBINAR_HEAD = ["Received", "Action", "Name", "Email", "Session", "Role", "Volunteer", "Detail", "Reminder sent", "Live sent"];
-
-function webinar_(d) {
-  var a = String(d.action || "register"), who = String(d.name || "Someone").slice(0, 80), email = String(d.email || "").trim();
-  var okEmail = email.indexOf("@") > 0, session = String(d.session || ""), when = session ? fmtSession_(session) : "";
-  tab_("Webinar", WEBINAR_HEAD, [new Date(), a, who, email, session, d.role || "", d.volunteer ? "yes" : "", String(d.detail || d.question || d.answer || "").slice(0, 900), "", ""]);
-  if (a === "poll") return { status: "ok" };
-  var toOwner = { to: OWNER_EMAIL, subject: "", body: "" };
-  if (okEmail) toOwner.replyTo = email;
-  if (a === "register") {
-    toOwner.subject = "[CIF Webinar] New registration: " + who + (when ? " · " + when : "") + (d.volunteer ? " · wants to volunteer" : "");
-    toOwner.body = who + " registered for The Cold Window.\n\nSession: " + (when || "not chosen") + "\nRole: " + (d.role || "not given") + "\nInterested in volunteering: " + (d.volunteer ? "YES" : "no") + "\nEmail: " + email;
-    MailApp.sendEmail(toOwner);
-    if (okEmail) MailApp.sendEmail({ to: email, replyTo: OWNER_EMAIL, subject: "You're registered: The Cold Window" + (when ? ", " + when : ""),
-      body: "Hello " + who + ",\n\nThank you for registering for The Cold Window, the Cold Ischemia Foundation's first webinar.\n\n" +
-        (when ? "Your session: " + when + "\n" : "") + "Where: " + WEBINAR_URL + "\n\nOpen the link a few minutes early on a phone, tablet or computer with sound on. The session plays live at that time for everyone who registered, so you can ask questions as it runs and I'll answer them personally.\n\nI'll send you a reminder an hour before it starts." + GRATITUDE + SIGNATURE });
-  } else if (a === "question") {
-    toOwner.subject = "[CIF Webinar] Question from " + who + (d.scene ? " · during \"" + d.scene + "\"" : "");
-    toOwner.body = "Question:\n" + (d.question || "") + "\n\nAsked during: " + (d.scene || "unknown") + "\nSession: " + (when || "on demand") + "\n\nThe instant answer the viewer saw:\n" + (d.instant || "(no matching answer)") +
-      (okEmail ? "\n\nReply to this email to answer " + who + " directly." : "\n\nNo email was given, so you can't reply directly.");
-    MailApp.sendEmail(toOwner);
-    if (okEmail) MailApp.sendEmail({ to: email, replyTo: OWNER_EMAIL, subject: "Your question from The Cold Window",
-      body: "Hello " + who + ",\n\nYour question reached me, and I read every one myself:\n\n\u201c" + (d.question || "") + "\u201d\n\n" +
-        (d.instant ? "Here is the short answer you saw during the webinar, so you have it in writing:\n\n" + d.instant + "\n\n" : "") +
-        "I'll follow up personally with anything more I can add, usually within a few days. If it's urgent, reply to this email and say so." + GRATITUDE + SIGNATURE });
-  } else if (a === "plan") {
-    if (okEmail) MailApp.sendEmail({ to: email, replyTo: OWNER_EMAIL, subject: "Your Cold Window action plan",
-      body: "Hello " + who + ",\n\nHere is the action plan you built during The Cold Window. Each item is something you can do this week.\n\n" + (d.detail || "") +
-        "\n\nIf any step feels stuck, reply to this email and tell me where. I read every reply." + GRATITUDE + SIGNATURE });
-  } else if (a === "volunteer") {
-    toOwner.subject = "[CIF Webinar] Volunteer interest: " + who;
-    toOwner.body = who + " (" + email + ") wants to volunteer after watching The Cold Window.\n\n" + (d.detail || "");
-    MailApp.sendEmail(toOwner);
-    if (okEmail) MailApp.sendEmail({ to: email, replyTo: OWNER_EMAIL, subject: "Thank you for raising your hand",
-      body: "Hello " + who + ",\n\nThank you for offering your time after the webinar. The next step is the volunteer application at coldischemia.foundation/cif-volunteer-page.html#apply. I'll also reach out to you personally." + GRATITUDE + SIGNATURE });
-  } else {
-    toOwner.subject = "[CIF Webinar] " + a + " from " + who; toOwner.body = format_(d); MailApp.sendEmail(toOwner);
-  }
-  return { status: "ok" };
-}
-
-function fmtSession_(iso) {
-  var t = new Date(iso); if (isNaN(t)) return iso;
-  return Utilities.formatDate(t, "America/New_York", "EEEE, MMMM d 'at' h:mm a") + " Eastern";
-}
-
-// Runs every 10 minutes once setupWebinarReminders has been run.
-function webinarReminders() {
-  var sh = book_().getSheetByName("Webinar"); if (!sh) return;
-  var rows = sh.getDataRange().getValues(), now = Date.now();
-  for (var i = 1; i < rows.length; i++) {
-    var r = rows[i]; if (r[1] !== "register" || String(r[3]).indexOf("@") < 1 || !r[4]) continue;
-    var start = new Date(r[4]).getTime(); if (isNaN(start)) continue;
-    var mins = (start - now) / 60000, name = r[2] || "there";
-    if (!r[8] && mins <= 65 && mins > 5) {
-      MailApp.sendEmail({ to: r[3], replyTo: OWNER_EMAIL, subject: "Starting in one hour: The Cold Window",
-        body: "Hello " + name + ",\n\nThe Cold Window starts in about an hour, " + fmtSession_(r[4]) + ".\n\nJoin here: " + WEBINAR_URL + "\n\nHave a pen nearby. Many of the tips are things you can act on this week, and you can ask questions while it plays." + SIGNATURE });
-      sh.getRange(i + 1, 9).setValue(new Date());
-    }
-    if (!r[9] && mins <= 1 && mins > -15) {
-      MailApp.sendEmail({ to: r[3], replyTo: OWNER_EMAIL, subject: "We're live: The Cold Window",
-        body: "Hello " + name + ",\n\nThe Cold Window is starting now. Join here: " + WEBINAR_URL + "\n\nIf you're running late, join anyway. You'll come in where the session is, and you can ask questions at any point." + SIGNATURE });
-      sh.getRange(i + 1, 10).setValue(new Date());
-    }
-  }
-}
-
-function setupWebinarReminders() {
-  ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === "webinarReminders") ScriptApp.deleteTrigger(t); });
-  ScriptApp.newTrigger("webinarReminders").timeBased().everyMinutes(10).create();
 }

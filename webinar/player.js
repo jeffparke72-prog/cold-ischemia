@@ -21,12 +21,33 @@
   var pres = new CIFPresenter($('pv'), 'webinar/presenter.jpg');
   function save() { store.set('state', state); }
 
+  // Works with the site's existing forms backend (cif-forms-apps-script.gs) with no redeploy:
+  // questions use the "question" form, everything else the contact form. The backend emails Jeff (reply-to the viewer)
+  // and sends the viewer a thank-you that quotes their message, which is how the action plan reaches them.
+  function pulses() {
+    var out = flat.filter(function (sc) { return sc.poll && state.polls[sc.id] !== undefined; }).map(function (sc) { return '• ' + sc.poll.p + ' → ' + sc.poll.o[state.polls[sc.id]]; });
+    return out.length ? '\n\nLive pulse answers:\n' + out.join('\n') : '';
+  }
   function send(data) {
-    data.formType = 'webinar';
-    data.page = 'webinar.html';
-    data.subject = data.subject || ('Webinar ' + data.action);
-    data.message = data.message || [data.question, data.detail].filter(Boolean).join('\n\n');
-    if (window.cifSend) return window.cifSend(data);
+    var a = data.action, sessTxt = data.session ? when(data.session) : 'on demand', p = { name: data.name, email: data.email, page: 'webinar.html' };
+    if (a === 'question') {
+      p.formType = 'question';
+      p.page = 'webinar.html, The Cold Window' + (data.scene ? ' (during "' + data.scene + '")' : '');
+      p.message = data.question + (data.instant ? '\n\nInstant answer shown on screen:\n' + data.instant : '\n\n(No instant answer was available.)') + '\n\nSession: ' + sessTxt + pulses();
+    } else if (a === 'register') {
+      p.formType = 'contact'; p.category = data.volunteer ? 'volunteer' : 'general';
+      p.subject = 'Registered for The Cold Window, ' + sessTxt;
+      p.message = 'I registered for The Cold Window webinar.\nSession: ' + sessTxt + '\nJoin at: ' + CFG.url + '\nI am: ' + (data.role || 'not given') + '\nInterested in volunteering: ' + (data.volunteer ? 'yes' : 'no');
+    } else if (a === 'plan') {
+      p.formType = 'contact'; p.category = 'patient';
+      p.subject = 'My Cold Window action plan';
+      p.message = 'My action plan from The Cold Window:\n\n' + data.detail + pulses();
+    } else if (a === 'volunteer') {
+      p.formType = 'contact'; p.category = 'volunteer';
+      p.subject = 'Volunteer interest from The Cold Window';
+      p.message = data.detail + pulses();
+    } else return Promise.resolve();
+    if (window.cifSend) return window.cifSend(p);
     return Promise.reject(new Error('offline'));
   }
 
@@ -89,8 +110,7 @@
     var d = { action: 'register', name: f.rname.value.trim(), email: f.remail.value.trim(), role: f.rrole.value, volunteer: f.rvol.checked, session: sess };
     if (!d.name || !/^\S+@\S+\.\S+$/.test(d.email)) { $('regMsg').textContent = 'Please enter your name and a valid email.'; return; }
     $('regBtn').disabled = true; $('regMsg').textContent = 'Saving your seat…';
-    d.subject = 'Webinar registration: ' + d.name; d.detail = 'Session: ' + (sess ? when(sess) : 'none') + ' | Role: ' + d.role + ' | Volunteer: ' + (d.volunteer ? 'yes' : 'no');
-    send(d).catch(function () {}).then(function () { reg = d; store.set('reg', reg); $('regMsg').textContent = ''; $('regBtn').disabled = false; renderRegistered(); });
+        send(d).catch(function () {}).then(function () { reg = d; store.set('reg', reg); $('regMsg').textContent = ''; $('regBtn').disabled = false; renderRegistered(); });
   };
   $('changeReg').onclick = function () { reg = null; store.set('reg', null); renderRegistered(); };
 
@@ -175,9 +195,9 @@
       h += '<div class="quiz poll"><h2 class="qp">' + esc(sc.poll.p) + '</h2><div class="opts">' + sc.poll.o.map(function (o, i) { return '<button data-i="' + i + '">' + esc(o) + '</button>'; }).join('') + '</div><div class="why" id="why"></div></div>';
       $('slide').innerHTML = h;
       var pb = [].slice.call($('slide').querySelectorAll('.opts button'));
-      var done = function (pick) { pb.forEach(function (b, i) { b.disabled = true; if (i === pick) b.classList.add('right'); }); $('why').innerHTML = '<b>Thank you.</b> Your answer was sent to the Foundation. Answers like yours show us where families are being left in the dark, and where to push next.' + (mode === 'demand' ? '<div style="margin-top:12px"><button class="btn pri" id="qNext">Continue ▶</button></div>' : ''); $('why').classList.add('in'); if ($('qNext')) $('qNext').onclick = function () { go(idx + 1, true); }; };
+      var done = function (pick) { pb.forEach(function (b, i) { b.disabled = true; if (i === pick) b.classList.add('right'); }); $('why').innerHTML = '<b>Thank you.</b> Your answer is saved with your action plan and reaches the Foundation when you send a question, your plan, or the volunteer form. Answers like yours show us where families are being left in the dark.' + (mode === 'demand' ? '<div style="margin-top:12px"><button class="btn pri" id="qNext">Continue ▶</button></div>' : ''); $('why').classList.add('in'); if ($('qNext')) $('qNext').onclick = function () { go(idx + 1, true); }; };
       pb.forEach(function (b) { b.onclick = function () { var p = +b.dataset.i; state.polls[sc.id] = p; save(); done(p);
-        send({ action: 'poll', name: reg ? reg.name : 'Anonymous viewer', email: reg ? reg.email : '', session: liveSession || '', detail: sc.poll.p + ' → ' + sc.poll.o[p] }).catch(function () {}); }; });
+        }; });
       if (state.polls[sc.id] !== undefined) done(state.polls[sc.id]);
     } else {
       h += '<h2>' + esc(sc.title) + '</h2><div class="vis" id="vis"></div>';
@@ -309,6 +329,7 @@
     $('mailPlan').onclick = mailPlan; $('copyPlan').onclick = function () { navigator.clipboard && navigator.clipboard.writeText(planText()).then(function () { $('planMsg').textContent = 'Copied.'; }); };
   }
   function mailPlan() {
+    if (!planText()) { var m0 = $('planMsg') || $('endPlanMsg'); if (m0) m0.textContent = 'Your plan is empty. Tap "Add to my action plan" on any Navigator Tip first.'; return; }
     var email = reg && reg.email; if (!email) { email = prompt('Your email address:'); if (!email) return; reg = { name: 'Friend', email: email }; store.set('reg', reg); }
     var msg = $('planMsg') || $('endPlanMsg');
     send({ action: 'plan', name: reg.name, email: email, detail: planText(), subject: 'Action plan for ' + reg.name }).then(function () { if (msg) msg.textContent = 'Sent. Check your inbox.'; }).catch(function () { if (msg) msg.textContent = 'Could not send right now. Use Copy instead.'; });
@@ -335,7 +356,7 @@
     $('progI').style.width = '100%';
   }
   $('lateRegForm').onsubmit = function (e) { e.preventDefault(); var n = $('lrName').value.trim(), m = $('lrEmail').value.trim(); if (!n || !/^\S+@\S+\.\S+$/.test(m)) return; reg = { name: n, email: m, session: liveSession }; store.set('reg', reg);
-    send({ action: 'register', name: n, email: m, session: liveSession, role: 'joined live', subject: 'Webinar registration: ' + n, detail: 'Joined during the live session' }).catch(function () {}); $('lateReg').hidden = true; ['qName', 'qEmail'].forEach(function (id, i) { $(id).value = i ? m : n; }); };
+    send({ action: 'register', name: n, email: m, session: liveSession, role: 'joined during the live session' }).catch(function () {}); $('lateReg').hidden = true; ['qName', 'qEmail'].forEach(function (id, i) { $(id).value = i ? m : n; }); };
   $('lateSkip').onclick = function () { $('lateReg').hidden = true; };
   window.__cw = { go: function (i) { if (mode !== 'demand') startDemand(i); else go(i, false); }, n: function () { return flat.length; }, total: function () { return total; } };
 })();
