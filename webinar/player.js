@@ -29,7 +29,7 @@
     return out.length ? '\n\nLive pulse answers:\n' + out.join('\n') : '';
   }
   function send(data) {
-    var a = data.action, sessTxt = data.session ? when(data.session) : 'on demand', p = { name: data.name, email: data.email, page: 'webinar.html' };
+    var a = data.action, sessTxt = data.session ? when(data.session) : (data.action === 'register' ? 'whenever suits me (a new session starts every ' + CFG.encoreEvery + ' minutes)' : 'on demand'), p = { name: data.name, email: data.email, page: 'webinar.html' };
     if (a === 'question') {
       p.formType = 'question';
       p.page = 'webinar.html, The Cold Window' + (data.scene ? ' (during "' + data.scene + '")' : '');
@@ -61,8 +61,20 @@
   }
   function locate(t) { for (var i = flat.length - 1; i >= 0; i--) if (t >= flat[i].t0) return i; return 0; }
   function sessionWindow(iso) { var s = new Date(iso).getTime(); return [s, s + total * 1000 + 30000]; }
-  function currentSession(now) { for (var i = 0; i < CFG.sessions.length; i++) { var w = sessionWindow(CFG.sessions[i]); if (now >= w[0] - CFG.lobbyMinutes * 60000 && now < w[1]) return CFG.sessions[i]; } return null; }
-  function nextSession(now) { for (var i = 0; i < CFG.sessions.length; i++) if (new Date(CFG.sessions[i]).getTime() > now) return CFG.sessions[i]; return null; }
+  /* Premieres (CFG.sessions) can be joined at any point while they run. Encores start every CFG.encoreEvery
+     minutes between CFG.encoreFrom and CFG.encoreUntil; a viewer can join an encore up to CFG.joinMinutes
+     after it starts, otherwise the page holds them in the lobby for the next one. */
+  function isPremiere(iso) { return CFG.sessions.indexOf(iso) >= 0; }
+  function encoreAt(t) { if (!CFG.encoreEvery) return null; var step = CFG.encoreEvery * 60000, a = Date.parse(CFG.encoreFrom), b = Date.parse(CFG.encoreUntil); if (t < a || t > b) return null; var e = a + Math.floor((t - a) / step) * step; return CFG.sessions.some(function (p) { var d = e - Date.parse(p); return d > -step && d < total * 1000; }) ? null : e; }
+  function nextEncores(now, n) { var out = [], step = (CFG.encoreEvery || 0) * 60000; if (!step) return out; var a = Date.parse(CFG.encoreFrom), b = Date.parse(CFG.encoreUntil), t = now < a ? a : a + Math.ceil((now - a) / step) * step;
+    while (out.length < n && t <= b) { var iso = new Date(t).toISOString().replace('.000', ''); var clash = CFG.sessions.some(function (p) { var d = t - Date.parse(p); return d > -step && d < total * 1000; }); if (!clash) out.push(iso); t += step; } return out; }
+  function currentSession(now) {
+    for (var i = 0; i < CFG.sessions.length; i++) { var w = sessionWindow(CFG.sessions[i]); if (now >= w[0] - CFG.lobbyMinutes * 60000 && now < w[1]) return CFG.sessions[i]; }
+    var e = encoreAt(now); if (e != null && now - e < CFG.joinMinutes * 60000) return new Date(e).toISOString().replace('.000', '');
+    var nx = nextEncores(now, 1)[0]; if (nx && Date.parse(nx) - now <= (CFG.encoreEvery - CFG.joinMinutes) * 60000) return nx;
+    return null;
+  }
+  function nextSession(now) { var c = [], p; for (var i = 0; i < CFG.sessions.length; i++) if (Date.parse(CFG.sessions[i]) > now) { c.push(CFG.sessions[i]); break; } var e = nextEncores(now, 1)[0]; if (e) c.push(e); c.sort(function (a, b) { return Date.parse(a) - Date.parse(b); }); return c[0] || null; }
 
   Promise.all([fetch('webinar/script.json').then(function (r) { return r.json(); }), fetch('webinar/audio/manifest.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })]).then(function (res) {
     S = res[0]; M = res[1]; build(); initPage();
@@ -76,17 +88,18 @@
     if (PREVIEW) { $('previewBar').hidden = false; }
   }
   function renderSessions() {
-    var now = Date.now(), first = true;
-    $('sessList').innerHTML = CFG.sessions.map(function (iso, i) {
-      var past = sessionWindow(iso)[1] < now, chk = !past && first && !(first = false);
-      return '<label class="sess' + (past ? ' past' : '') + '"><input type="radio" name="sess" value="' + iso + '"' + (past ? ' disabled' : '') + (chk ? ' checked' : '') + '><span><b>' + esc(when(iso, { weekday: 'short', month: 'short', day: 'numeric' })) + '</b>' + esc(when(iso, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })) + (past ? ' · ended' : '') + '</span></label>';
-    }).join('');
+    var now = Date.now(), first = true, prem = CFG.sessions.filter(function (iso) { return sessionWindow(iso)[1] >= now; }), enc = nextEncores(now, 3);
+    function opt(iso, tag) { var chk = first && !(first = false); return '<label class="sess"><input type="radio" name="sess" value="' + iso + '"' + (chk ? ' checked' : '') + '><span><b>' + esc(when(iso, { weekday: 'short', month: 'short', day: 'numeric' })) + '</b>' + esc(when(iso, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })) + (tag ? ' · ' + tag : '') + '</span></label>'; }
+    var all = prem.map(function (iso) { return [iso, 'premiere']; }).concat(enc.map(function (iso) { return [iso, 'encore']; })).sort(function (a, b) { return Date.parse(a[0]) - Date.parse(b[0]); });
+    var h = all.map(function (x) { return opt(x[0], x[1]); }).join('');
+    if (CFG.encoreEvery) h += '<label class="sess"><input type="radio" name="sess" value=""' + (first ? ' checked' : '') + '><span><b>Whenever suits me</b>A new session starts every ' + CFG.encoreEvery + ' minutes</span></label>';
+    $('sessList').innerHTML = h;
   }
   function renderRegistered() {
     var on = !!reg; $('regForm').hidden = on; $('regDone').hidden = !on;
     if (on) {
       $('regName').textContent = reg.name.split(' ')[0];
-      $('regWhen').textContent = reg.session ? when(reg.session) : 'any session';
+      $('regWhen').textContent = reg.session ? when(reg.session) : 'whenever suits you. A new session starts every ' + CFG.encoreEvery + ' minutes';
       $('gcal').href = gcal(reg.session || nextSession(Date.now()));
       ['qName', 'qEmail'].forEach(function (id, i) { if ($(id) && !$(id).value) $(id).value = i ? reg.email : reg.name; });
     }
@@ -120,7 +133,7 @@
     var live = cur && now >= new Date(cur).getTime();
     $('liveBanner').hidden = !cur;
     if (cur) {
-      $('liveTitle').textContent = live ? 'Live now' : 'Starting soon';
+      $('liveTitle').textContent = live ? 'Live now' : 'Next session starts at ' + when(cur, { hour: 'numeric', minute: '2-digit' });
       $('liveSub').textContent = live ? 'Session started ' + when(cur, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }) + '. You\'ll join where it is right now.' : 'The doors are open. It begins at ' + when(cur, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }) + '.';
       $('joinBtn').textContent = live ? '▶ Join live' : 'Enter the room';
     }
@@ -132,6 +145,7 @@
       $('countdown').hidden = false;
     } else $('countdown').hidden = true;
     var over = !cur && !nxt;
+    if ($('runtime2')) $('runtime2').textContent = CFG.encoreEvery ? 'A new session every ' + CFG.encoreEvery + ' minutes' : CFG.sessions.length + ' sessions';
     $('endedNote').hidden = !over;
     if (over && CFG.replayAfter) { $('replayBtn').hidden = false; }
   }
@@ -342,12 +356,18 @@
     $('end').innerHTML = '<div class="k">Thank you for being here</div><h2>Now you know what most families never hear.</h2>' +
       '<p class="mut big">You answered ' + right + ' of ' + qs.length + ' checkpoints correctly and built an action plan with ' + Object.keys(state.plan).length + ' steps.</p>' +
       '<div class="cta"><button class="btn pri" id="endPlan">Email me my action plan</button><button class="btn" id="endAsk">Ask Jeff a question</button><button class="btn" id="shareBtn">Share the webinar</button></div><div id="endPlanMsg" class="mut"></div>' +
+      '<div class="kit"><div class="k">Keep going</div><h3>Your toolkit</h3><p class="mut" style="margin:0">Everything from tonight, in tools you can use tomorrow.</p><div class="kitg">' +
+      '<a class="kitc" href="kidney-transplant-centers.html" target="_blank" rel="noopener"><span class="k">Free</span><b>Programs by state</b><p>Every kidney program in your state, with phone numbers, so you can compare evaluation times and list in more than one place.</p><span class="go">Open the directory →</span></a>' +
+      '<a class="kitc" href="living-donor-guide.html" target="_blank" rel="noopener"><span class="k">Free</span><b>Living donor guide</b><p>What a donor goes through, what is covered, and how to share your need without asking anyone directly.</p><span class="go">Get the guide →</span></a>' +
+      '<a class="kitc" href="opo-directory.html" target="_blank" rel="noopener"><span class="k">Free</span><b>Your procurement organization</b><p>Find the OPO that serves your area, its performance tier, and who to contact.</p><span class="go">Find your OPO →</span></a>' +
+      (o && o.enabled ? '<a class="kitc" href="' + esc(o.href) + '" target="_blank" rel="noopener"><span class="k">The tool behind tonight\'s method</span><b>The Kidney Clock</b><p>Does Maria\'s backward-plan math from your own labs every time new results arrive, and adds your risk score, ready-to-send letters and a waiting-time file.</p><span class="go">See how it works →</span></a>' : '') +
+      '</div></div>' +
       '<form class="volf" id="volForm"><h3>Stand with us</h3><p class="mut">The Foundation runs on people who refuse to look away. Tell us how you\'d like to help, and Jeff will reach out personally.</p>' +
       '<div class="row"><input id="vName" placeholder="Your name" value="' + esc(reg ? reg.name : '') + '" required><input id="vEmail" type="email" placeholder="Email" value="' + esc(reg ? reg.email : '') + '" required></div>' +
       '<div class="chk">' + ['Share my story', 'Host a viewing in my community', 'Help with research or writing', 'Support patients and care partners', 'Policy and outreach'].map(function (x) { return '<label><input type="checkbox" value="' + x + '"> ' + x + '</label>'; }).join('') + '</div>' +
       '<button class="btn pri">I want to help</button> <span id="volMsg" class="mut"></span></form>' +
-      (nxt ? '<p class="mut">Know someone who should see this? The next session is ' + esc(when(nxt)) + '.</p>' : '') +
-      (o && o.enabled ? '<div class="offer"><div class="k">' + esc(o.kicker) + '</div><h3>' + esc(o.title) + '</h3><p>' + esc(o.text) + '</p><a class="btn pri" href="' + esc(o.href) + '">' + esc(o.cta) + '</a></div>' : '');
+      (nxt ? '<p class="mut">Know someone who should see this? A new session starts every ' + CFG.encoreEvery + ' minutes; the next is ' + esc(when(nxt, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })) + '.</p>' : '') +
+      '';
     $('end').classList.add('in');
     $('endPlan').onclick = mailPlan; $('endAsk').onclick = function () { $('askPanel').classList.add('in'); };
     $('shareBtn').onclick = function () { var url = CFG.url, t = 'The Cold Window, a free webinar from the Cold Ischemia Foundation'; if (navigator.share) navigator.share({ title: t, url: url }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { $('shareBtn').textContent = 'Link copied'; }); };

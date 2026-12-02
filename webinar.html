@@ -6,7 +6,7 @@
 <title>The Cold Window · Free Webinar | Cold Ischemia Foundation</title>
 <meta name="description" content="A free, hour-long webinar from the Cold Ischemia Foundation: organ recovery, donation after brain and circulatory death, NRP, machine perfusion, BHOC oxygen-carrier research, offer declines, and the reforms reshaping the system.">
 <meta property="og:title" content="The Cold Window · Cold Ischemia Foundation">
-<meta property="og:description" content="What really happens between a donor's last heartbeat and a patient's new beginning. Six free sessions over three days, December 2 to 5, 2026.">
+<meta property="og:description" content="What really happens between a donor's last heartbeat and a patient's new beginning. Free. Premieres December 2 to 5, 2026, then a new session every 30 minutes.">
 <meta property="og:image" content="https://coldischemia.foundation/webinar/presenter.jpg">
 <link rel="icon" href="cold-ischemia-logo.png">
 <style>
@@ -94,8 +94,11 @@ body.playing #intro{display:none}body.playing #player{display:block}
 .drawer .nt{padding:10px 0;border-top:1px solid var(--line)}.drawer .nt b{font-family:var(--head)}
 .end{padding:36px;display:none}.end.in{display:block}
 .end h2{font-family:var(--head);font-size:clamp(30px,4vw,50px);line-height:1.04;margin:10px 0 14px}
-.offer{margin-top:24px;border:1px solid var(--gold);padding:20px;background:rgba(201,168,76,.08);max-width:42em}
-.offer h3{font-family:var(--head);font-size:24px;margin:6px 0 8px}
+.kit{margin-top:30px}.kit>h3{font-family:var(--head);font-size:26px;margin:4px 0 4px}
+.kitg{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.kitc{border:1px solid var(--line,rgba(255,255,255,.14));background:rgba(255,255,255,.03);padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;transition:border-color .2s}
+.kitc:hover{border-color:var(--gold)}@media(max-width:640px){.kitg{grid-template-columns:1fr}}.kitc .k{font-size:11px}.kitc b{font-family:var(--head);font-size:20px;line-height:1.15}.kitc p{margin:0;color:var(--mut);font-size:15px;line-height:1.45;flex:1}.kitc span.go{color:var(--gold);font-weight:700;font-size:14px}
+.vx-plan{display:flex;justify-content:center;gap:28px;margin-top:6px;flex-wrap:wrap}.vx-plan div{opacity:0;text-align:center}.vx-plan span{display:block;font-family:var(--mono,monospace);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}.vx-plan b{font-family:var(--head);font-size:24px;color:var(--gold)}
 .foot{border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-size:14px;margin-top:30px}
 /* visuals */
 .vx-cap{font-family:var(--serif);font-size:18px;color:var(--mut);text-align:center;margin-top:10px;line-height:1.35}
@@ -242,7 +245,7 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
    <div class="k">The Cold Ischemia Foundation's inaugural webinar · Free</div>
    <h1>The Cold <em>Window.</em></h1>
    <p class="lede">What really happens between a donor's last heartbeat and a patient's new beginning, and the rules, rights and hidden doors that can make your own road easier. Presented by Jeff A. Parke. Ask questions while it plays and get answers back.</p>
-   <div class="facts"><span class="fact" id="runtime">About an hour</span><span class="fact">6 sessions over 3 days</span><span class="fact">Live questions</span><span class="fact">Your own action plan</span><span class="fact">Sources on every slide</span></div>
+   <div class="facts"><span class="fact" id="runtime">About an hour</span><span class="fact" id="runtime2">A new session every 30 minutes</span><span class="fact">Live questions</span><span class="fact">Your own action plan</span><span class="fact">Sources on every slide</span></div>
    <div class="cdw" id="countdown" hidden><div class="k">Next session · <span id="cdWhen"></span></div><div class="cd" id="cd"></div></div>
    <div class="regbox">
     <form id="regForm" novalidate>
@@ -261,7 +264,7 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
      <p class="mut" style="margin:4px 0 12px">Your session: <b id="regWhen" style="color:var(--txt)"></b>. Come back to this page a few minutes early.</p>
      <div class="cta"><a class="btn" id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a><button class="btn" id="icsBtn">Add to Apple or Outlook</button><button class="btn" id="changeReg">Change session</button></div>
     </div>
-    <div id="endedNote" hidden style="margin-top:12px"><b>The inaugural sessions have ended.</b> <span class="mut">Register above and we'll tell you when the next webinar opens.</span> <button class="btn" id="replayBtn" hidden>Watch the replay</button></div>
+    <div id="endedNote" hidden style="margin-top:12px"><b>This season of sessions has ended.</b> <span class="mut">Register above and we'll tell you when the next webinar opens.</span> <button class="btn" id="replayBtn" hidden>Watch the replay</button></div>
    </div>
   </div>
   <div class="heroimg"><img src="webinar/presenter.jpg" alt="Jeff A. Parke, founder of the Cold Ischemia Foundation"><span>Presented by Jeff A. Parke · Founder</span></div>
@@ -322,16 +325,21 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
 <script>
 window.CW_CONFIG = {
   url: "https://coldischemia.foundation/webinar.html",
-  // Six sessions, every 12 hours: 8:00 PM and 8:00 AM Eastern, Wed Dec 2 to Sat Dec 5, 2026 (times in UTC).
+  // Premieres, every 12 hours: 8:00 PM and 8:00 AM Eastern, Wed Dec 2 to Sat Dec 5, 2026 (times in UTC).
   sessions: ["2026-12-03T01:00:00Z", "2026-12-03T13:00:00Z", "2026-12-04T01:00:00Z", "2026-12-04T13:00:00Z", "2026-12-05T01:00:00Z", "2026-12-05T13:00:00Z"],
-  lobbyMinutes: 15,   // the room opens this many minutes early
+  // Encores: a new session starts every 30 minutes, around the clock, through March 31, 2027.
+  encoreEvery: 30,
+  encoreFrom: "2026-12-03T01:00:00Z",
+  encoreUntil: "2027-03-31T23:30:00Z",
+  joinMinutes: 10,    // an encore can be joined up to this many minutes after it starts
+  lobbyMinutes: 15,   // the room opens this many minutes before a premiere
   quizHold: 30,       // seconds each checkpoint stays on screen in a live session
   pollHold: 22,       // seconds each live pulse stays on screen
   gap: 1.2,           // pause between sections
   replayAfter: false  // set true to offer an on-demand replay after the last session
 };
 // Rehearsal: webinar.html?testlive=5 simulates a session that started 5 minutes ago (negative = starts in the future).
-(function(){var t=new URLSearchParams(location.search).get('testlive');if(t!==null&&!isNaN(+t))CW_CONFIG.sessions=[new Date(Date.now()-t*60000).toISOString()];})();
+(function(){var t=new URLSearchParams(location.search).get('testlive');if(t!==null&&!isNaN(+t)){CW_CONFIG.sessions=[new Date(Date.now()-t*60000).toISOString()];CW_CONFIG.encoreEvery=0;}})();
 </script>
 <script src="webinar/presenter.js"></script>
 <script src="webinar/visuals.js"></script>

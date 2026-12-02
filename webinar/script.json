@@ -1572,25 +1572,82 @@
     },
     {
      "id": "k10s2k",
-     "kicker": "A tool we built for you",
-     "title": "The Kidney Clock",
+     "kicker": "A method you can use tonight",
+     "title": "Find your own dates",
      "v": {
-      "t": "checklist",
-      "items": [
-       "Turns your lab results into dates, not just numbers",
-       "Shows when to ask for referral, using more than eGFR",
-       "Works backward so you're listed before eGFR 20",
-       "Keeps a printable waiting time evidence file",
-       "Checks for a race-neutral eGFR waiting time review",
-       "Writes your referral and follow-up letters for you"
-      ]
+      "t": "plan",
+      "x0": 2023,
+      "x1": 2028.2,
+      "pts": [
+       [
+        2023.03,
+        38
+       ],
+       [
+        2023.6,
+        35
+       ],
+       [
+        2024.2,
+        33
+       ],
+       [
+        2024.83,
+        30
+       ],
+       [
+        2025.47,
+        28
+       ],
+       [
+        2026.11,
+        26
+       ],
+       [
+        2026.82,
+        24
+       ]
+      ],
+      "hit": 2027.83,
+      "hitLab": "eGFR 20 · Nov 2027",
+      "segs": [
+       [
+        2027.25,
+        2027.33,
+        "#D98A2B",
+        "Refer",
+        "l"
+       ],
+       [
+        2027.33,
+        2027.83,
+        "#4fb3a6",
+        "Evaluation",
+        ""
+       ]
+      ],
+      "out": [
+       [
+        "Ask for referral by",
+        "April 2027"
+       ],
+       [
+        "Start evaluation by",
+        "May 2027"
+       ],
+       [
+        "Be listed by",
+        "November 2027"
+       ]
+      ],
+      "cap": "Illustrative example: seven results, about 3 to 4 points lost a year, a 6-month evaluation"
      },
-     "src": "Cold Ischemia Foundation · CKD-EPI 2021 · KFRE · OPTN Policy 8",
-     "link": {
-      "label": "Get the Kidney Clock",
-      "href": "https://payhip.com/b/c3HCL"
-     },
-     "say": "Everything in this hour comes down to one problem. Most people find out about the deadlines after they've passed. So we built a tool to fix that. It's called the Kidney Clock. You enter your lab results, either your eGFR or your creatinine, and the Kidney Clock turns them into dates. It fits a trend to your results and shows a likely range for when you'll reach 30, 20 and 15, with an honest band of uncertainty around each one. It doesn't treat eGFR as the only signal. It also calculates your two- and five-year kidney failure risk with the same equation many nephrologists use, and it flags rapid decline and heavy protein in the urine. Any one of those can be a reason to ask for referral now. Then it works backward. Waiting time can begin at an eGFR of 20, but only once you're registered, and evaluation takes months. So the Kidney Clock tells you the date to ask for referral and the date your evaluation has to start, and it gives you a checklist of the pre-work that usually stalls people, like dental clearance and cancer screenings. It keeps a waiting time evidence file you can print. If you're Black, it checks your older results for a waiting time review under the race-neutral eGFR policy. It writes your referral letter, your status request and your living donor message, filled in with your own numbers. It lists transplant programs in your state, keeps a call log, and makes a one-page summary for your care partner. And when you're sitting in an exam room, one tap brings up the questions to ask today. Your information stays on your own phone or computer. The link is on your screen now, and again when we finish. The Kidney Clock doesn't replace your care team. It makes sure you walk in knowing your dates."
+     "src": "Illustrative example · Waiting time rules: OPTN Policy 8 · Trend method: Cold Ischemia Foundation",
+     "say": "Before we finish, I want to give you a method most patients are never shown: how to find your own dates. Meet Maria. This example is illustrative, but the pattern is common. Over almost four years, her results went from thirty-eight down to twenty-four. That's about three points a year. Now ask the question that matters. When will she reach twenty? For adults, waiting time can start at twenty, but only after she's registered, and registration only comes after evaluation. At three points a year, four more points takes about sixteen months. Results bounce around, though, so plan for the faster case, about four points a year. That puts her at twenty around November 2027. Now work backward. If her program's evaluation takes six months, it has to start by May. Referral paperwork takes about a month, so she should ask for referral by April. And because her number is already under thirty, she could ask today. Nobody handed Maria those dates. She found them with three numbers: where she is, how fast she's changing, and how long her program takes. You can do this tonight with your patient portal and a pencil. Add your three numbers to your action plan right now. If you'd rather not redo the math every time new labs arrive, the Kidney Clock we built does it for you, and adds your risk score, the letters and a waiting-time file. It's in your toolkit at the end, next to the free resources. Either way, the goal is the same. Know your dates before anyone has to tell you.",
+     "tip": {
+      "h": "Your three numbers",
+      "t": "Write down your latest eGFR, how many points you lose a year, and how long your program's evaluation takes. Count back from eGFR 20 to find the date to ask for referral."
+     }
     },
     {
      "id": "k10s3",
@@ -1619,10 +1676,6 @@
  ],
  "offer": {
   "enabled": true,
-  "kicker": "Built for patients and care partners",
-  "title": "The Kidney Clock",
-  "text": "Turn your lab results into dates: when to ask for referral, when evaluation must start so you're listed by eGFR 20, and whether your waiting time is being counted. Letters, checklists and a care partner summary included. Works on phone or computer; your data stays on your device.",
-  "cta": "Get the Kidney Clock",
   "href": "https://payhip.com/b/c3HCL"
  }
 }

@@ -239,6 +239,33 @@
     return function (p) { img.style.transform = 'scale(' + (1.04 + p * 0.08) + ') translate(' + (-p * 2) + '%,' + (-p * 1) + '%)'; };
   };
 
+
+  /* plan: a worked example. Results, a trend projected to eGFR 20 (planning for the faster case),
+     then the backward plan: listed by, evaluation, referral. */
+  B.plan = function (el, v) {
+    var W = 760, H = 360, pl = 30, pr = 30, pt = 30, pb = 44, x0 = v.x0, x1 = v.x1, ymax = 42;
+    function X(x) { return pl + (x - x0) / (x1 - x0) * (W - pl - pr); } function Y(y) { return pt + (1 - y / ymax) * (H - pt - pb); }
+    var last = v.pts[v.pts.length - 1], s = '<svg class="vx-svg" viewBox="0 0 ' + W + ' ' + H + '">';
+    v.segs.forEach(function (g) { s += '<g class="seg" opacity="0"><rect x="' + X(g[0]) + '" y="' + pt + '" width="' + Math.max(6, X(g[1]) - X(g[0])) + '" height="' + (H - pt - pb) + '" fill="' + g[2] + '" opacity=".22"/><line x1="' + X(g[0]) + '" x2="' + X(g[0]) + '" y1="' + pt + '" y2="' + (H - pb) + '" stroke="' + g[2] + '" stroke-width="2"/><text x="' + (g[4] === 'l' ? X(g[0]) - 6 : (X(g[0]) + X(g[1])) / 2) + '" y="' + (pt + 16) + '" text-anchor="' + (g[4] === 'l' ? 'end' : 'middle') + '" fill="' + g[2] + '" font-size="13" font-weight="700" font-family="IBM Plex Mono,monospace">' + esc(g[3]) + '</text></g>'; });
+    [[30, C.amber, '30 · referral can begin'], [20, C.blood, '20 · waiting time can start']].forEach(function (r) { s += '<line x1="' + pl + '" x2="' + (W - pr) + '" y1="' + Y(r[0]) + '" y2="' + Y(r[0]) + '" stroke="' + r[1] + '" stroke-dasharray="5 5" stroke-width="2"/><text x="' + (pl + 4) + '" y="' + (Y(r[0]) + 20) + '" fill="' + r[1] + '" font-size="14" font-family="IBM Plex Mono,monospace">' + r[2] + '</text>'; });
+    s += '<line x1="' + pl + '" x2="' + (W - pr) + '" y1="' + (H - pb) + '" y2="' + (H - pb) + '" stroke="' + C.line + '"/>';
+    for (var yr = Math.ceil(x0); yr <= x1; yr++) s += '<text x="' + X(yr) + '" y="' + (H - pb + 24) + '" text-anchor="middle" fill="' + C.mut + '" font-size="14" font-family="IBM Plex Mono,monospace">' + yr + '</text>';
+    s += '<line class="trend" x1="' + X(last[0]) + '" y1="' + Y(last[1]) + '" x2="' + X(v.hit) + '" y2="' + Y(20) + '" stroke="' + C.teal2 + '" stroke-width="3" stroke-dasharray="8 6" opacity="0"/>';
+    s += '<g class="hit" opacity="0"><circle cx="' + X(v.hit) + '" cy="' + Y(20) + '" r="9" fill="none" stroke="' + C.blood + '" stroke-width="3"/><text x="' + X(v.hit) + '" y="' + (Y(20) + 32) + '" text-anchor="middle" fill="' + C.txt + '" font-size="15" font-family="IBM Plex Mono,monospace">' + esc(v.hitLab) + '</text></g>';
+    v.pts.forEach(function (q, i) { s += '<g class="pt" opacity="0"><circle cx="' + X(q[0]) + '" cy="' + Y(q[1]) + '" r="7" fill="' + C.gold + '"/>' + (i === 0 || i === v.pts.length - 1 ? '<text x="' + X(q[0]) + '" y="' + (Y(q[1]) - 14) + '" text-anchor="middle" fill="' + C.txt + '" font-size="21" font-family="Playfair Display,Georgia,serif" font-weight="900">' + q[1] + '</text>' : '') + '</g>'; });
+    s += '</svg>';
+    el.innerHTML = '<div class="vx-chart">' + s + '<div class="vx-plan"></div><div class="vx-cap">' + esc(v.cap) + '</div></div>';
+    var pts = el.querySelectorAll('.pt'), tr = el.querySelector('.trend'), hit = el.querySelector('.hit'), sg = el.querySelectorAll('.seg'), box = el.querySelector('.vx-plan');
+    box.innerHTML = v.out.map(function (o) { return '<div><span>' + esc(o[0]) + '</span><b>' + esc(o[1]) + '</b></div>'; }).join('');
+    var outs = box.children;
+    return function (p) {
+      for (var i = 0; i < pts.length; i++) pts[i].setAttribute('opacity', p > 0.03 + i * 0.022 ? 1 : 0);
+      tr.setAttribute('opacity', seg(p, 0.2, 0.26)); hit.setAttribute('opacity', seg(p, 0.3, 0.34));
+      for (var j = 0; j < sg.length; j++) sg[j].setAttribute('opacity', seg(p, 0.46 - j * 0.06, 0.5 - j * 0.06));
+      for (var k = 0; k < outs.length; k++) outs[k].style.opacity = seg(p, 0.5 + k * 0.06, 0.54 + k * 0.06);
+    };
+  };
+
   window.CIFVisual = function (el, spec) {
     var f = (B[spec && spec.t] || B.title)(el, spec || { h: '' });
     return { update: f };
