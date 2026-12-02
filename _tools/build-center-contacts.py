@@ -43,17 +43,52 @@ def key(rec, *names):
     return ""
 
 
-def fetch_all():
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; CIF-CenterContacts/1.1; +https://coldischemia.foundation)",
+           "Accept": "application/json, text/csv;q=0.9, */*;q=0.5"}
+META = "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u"
+
+
+def get(url, tries=4):
+    """GET with retries and backoff. CMS sometimes answers 403 or 429 to cloud runners; wait and try again."""
+    last = None
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=90) as r:
+                return r.read()
+        except Exception as e:  # HTTPError, URLError, timeouts
+            last = e
+            time.sleep(10 * (i + 1))
+    raise last
+
+
+def fetch_api():
     out, off = [], 0
     while True:
-        url = f"{API}?limit=500&offset={off}"
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "cif-center-contacts"}), timeout=60) as r:
-            rows = json.load(r).get("results", [])
+        rows = json.loads(get(f"{API}?limit=500&offset={off}")).get("results", [])
         out += rows
         if len(rows) < 500:
             return out
         off += 500
-        time.sleep(0.5)
+        time.sleep(1)
+
+
+def fetch_csv():
+    """Same dataset, as the CSV file that the dataset's catalog entry links to."""
+    import csv, io
+    meta = json.loads(get(META))
+    url = next(d.get("downloadURL") for d in meta.get("distribution", []) if d.get("downloadURL", "").endswith(".csv"))
+    text = get(url).decode("utf-8-sig")
+    return [{k.strip().lower().replace(" ", "_").replace("/", "_"): v for k, v in row.items()} for row in csv.DictReader(io.StringIO(text))]
+
+
+def fetch_all():
+    errors = []
+    for f in (fetch_api, fetch_csv):
+        try:
+            return f()
+        except Exception as e:
+            errors.append(f"{f.__name__}: {e}")
+    raise RuntimeError("; ".join(errors))
 
 
 def load_opos():
@@ -110,7 +145,13 @@ def main():
     if "--self-test" in sys.argv:
         return self_test()
     today = datetime.date.today().isoformat()
-    hospitals = fetch_all()
+    try:
+        hospitals = fetch_all()
+    except Exception as e:
+        # The last good file stays in place: hospital main numbers rarely change, and a stale verified
+        # number is better than none. Flag it on the run page instead of failing the job.
+        print(f"::warning::CMS could not be reached ({e}). Kept the existing center-contacts.json.")
+        return
     if len(hospitals) < 4000:
         sys.exit(f"CMS returned only {len(hospitals)} hospitals; refusing to overwrite center-contacts.json")
     res, rep = match(load_opos(), hospitals, today)
