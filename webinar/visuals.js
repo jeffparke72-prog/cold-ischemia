@@ -131,7 +131,7 @@
   };
 
   B.checklist = function (el, v) {
-    el.innerHTML = '<div class="vx-check">' + v.items.map(function (t) { return '<div class="ck"><span class="bx"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5.5"/></svg></span>' + esc(t) + '</div>'; }).join('') + '</div>';
+    el.innerHTML = '<div class="vx-check' + (v.items.length >= 5 && v.items.every(function (t) { return t.length < 70; }) ? ' two' : '') + '">' + v.items.map(function (t, i) { return '<div class="ck"><span class="no">' + ('0' + (i + 1)).slice(-2) + '</span><span class="tx2">' + esc(t) + '</span><span class="bx"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5.5"/></svg></span></div>'; }).join('') + '</div>';
     var ck = el.querySelectorAll('.ck');
     return function (p) { for (var i = 0; i < ck.length; i++) { var a = 0.04 + i * (0.7 / ck.length); ck[i].classList.toggle('in', p > a); ck[i].classList.toggle('done', p > a + 0.06); } };
   };
