@@ -6,7 +6,7 @@
 <title>The Cold Window · Free Webinar | Cold Ischemia Foundation</title>
 <meta name="description" content="A free, hour-long webinar from the Cold Ischemia Foundation: organ recovery, donation after brain and circulatory death, NRP, machine perfusion, BHOC oxygen-carrier research, offer declines, and the reforms reshaping the system.">
 <meta property="og:title" content="The Cold Window · Cold Ischemia Foundation">
-<meta property="og:description" content="What really happens between a donor's last heartbeat and a patient's new beginning. Free. Premieres December 2 to 5, 2026, then a new session every 30 minutes.">
+<meta property="og:description" content="What really happens between a donor's last heartbeat and a patient's new beginning. Free, live every Tuesday and Thursday at 8 PM Eastern.">
 <meta property="og:image" content="https://coldischemia.foundation/webinar/presenter.jpg">
 <link rel="icon" href="cold-ischemia-logo.png">
 <style>
@@ -247,7 +247,7 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
    <div class="k">The Cold Ischemia Foundation's inaugural webinar · Free</div>
    <h1>The Cold <em>Window.</em></h1>
    <p class="lede">What really happens between a donor's last heartbeat and a patient's new beginning, and the rules, rights and hidden doors that can make your own road easier. Presented by Jeff A. Parke. Ask questions while it plays and get answers back.</p>
-   <div class="facts"><span class="fact" id="runtime">About an hour</span><span class="fact" id="runtime2">A new session every 30 minutes</span><span class="fact">Live questions</span><span class="fact">Your own action plan</span><span class="fact">Sources on every slide</span></div>
+   <div class="facts"><span class="fact" id="runtime">About an hour</span><span class="fact" id="runtime2">Tuesdays &amp; Thursdays · 8 PM Eastern</span><span class="fact">Live questions</span><span class="fact">Your own action plan</span><span class="fact">Sources on every slide</span></div>
    <div class="cdw" id="countdown" hidden><div class="k">Next session · <span id="cdWhen"></span></div><div class="cd" id="cd"></div></div>
    <div class="regbox">
     <form id="regForm" novalidate>
@@ -321,25 +321,33 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
  <div id="askOut"></div>
 </div>
 
+<!--CIFPOD--><link rel="stylesheet" href="cif-podcast.css"><div class="cifpod-band"><a class="cifpod" href="https://open.spotify.com/show/4t4P9DzZHL4RcZrm9hnmkS" target="_blank" rel="noopener" aria-label="The Cold Ischemia Foundation Podcast on Spotify (opens in a new tab)"><span class="cifpod-k"><i class="cifpod-eq" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i>Now streaming</span><span class="cifpod-t">The Cold Ischemia Foundation <em>Podcast</em></span><span class="cifpod-s">on Spotify <span class="cifpod-ar" aria-hidden="true">&rarr;</span></span></a></div><!--/CIFPOD-->
 <footer class="wrap foot">Cold Ischemia Foundation · Ellenton, Florida · No pharmaceutical or industry funding · Educational information, not medical or legal advice. The presenter is an animated likeness of Jeff A. Parke and the narration is a synthetic voice. Sources are listed on each slide. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></footer>
 
 <audio id="au" preload="auto"></audio>
 <script>
 window.CW_CONFIG = {
   url: "https://coldischemia.foundation/webinar.html",
-  // Premieres, every 12 hours: 8:00 PM and 8:00 AM Eastern, Wed Dec 2 to Sat Dec 5, 2026 (times in UTC).
-  sessions: ["2026-12-03T01:00:00Z", "2026-12-03T13:00:00Z", "2026-12-04T01:00:00Z", "2026-12-04T13:00:00Z", "2026-12-05T01:00:00Z", "2026-12-05T13:00:00Z"],
-  // Encores: a new session starts every 30 minutes, around the clock, through March 31, 2027.
-  encoreEvery: 30,
-  encoreFrom: "2026-12-03T01:00:00Z",
-  encoreUntil: "2027-03-31T23:30:00Z",
-  joinMinutes: 10,    // an encore can be joined up to this many minutes after it starts
-  lobbyMinutes: 15,   // the room opens this many minutes before a premiere
+  // Live every Tuesday and Thursday, 8:00 to 9:00 PM Eastern (New York time, so it follows daylight saving).
+  // To add Wednesday, change days to [2, 3, 4] (0 = Sunday). Session times are generated below for the next year.
+  weekly: { days: [2, 4], hour: 20, minute: 0, weeksAhead: 52 },
+  scheduleText: "Tuesdays & Thursdays · 8 PM Eastern",
+  sessions: [],
+  encoreEvery: 0,
+  joinMinutes: 10,
+  lobbyMinutes: 15,   // the room opens this many minutes before each session
   quizHold: 30,       // seconds each checkpoint stays on screen in a live session
   pollHold: 22,       // seconds each live pulse stays on screen
   gap: 1.2,           // pause between sections
   replayAfter: false  // set true to offer an on-demand replay after the last session
 };
+// Build the session list: every chosen weekday at 8 PM New York time, from last week through weeksAhead.
+(function(){var W=CW_CONFIG.weekly;if(!W)return;
+ function nyHour(t){return +new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',hourCycle:'h23'}).format(new Date(t));}
+ function at(y,m,d){var t=Date.UTC(y,m,d,W.hour+5,W.minute);return t-(nyHour(t)-W.hour)*3600000;}
+ var now=new Date(),y=now.getUTCFullYear(),m=now.getUTCMonth(),d=now.getUTCDate()-7,out=[];
+ for(var i=0;i<(W.weeksAhead+1)*7;i++){var c=new Date(Date.UTC(y,m,d+i));if(W.days.indexOf(c.getUTCDay())>=0)out.push(new Date(at(c.getUTCFullYear(),c.getUTCMonth(),c.getUTCDate())).toISOString().replace('.000',''));}
+ CW_CONFIG.sessions=out;})();
 // Rehearsal: webinar.html?testlive=5 simulates a session that started 5 minutes ago (negative = starts in the future).
 (function(){var t=new URLSearchParams(location.search).get('testlive');if(t!==null&&!isNaN(+t)){CW_CONFIG.sessions=[new Date(Date.now()-t*60000).toISOString()];CW_CONFIG.encoreEvery=0;}})();
 </script>

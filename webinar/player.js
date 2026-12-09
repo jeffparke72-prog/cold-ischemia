@@ -29,7 +29,7 @@
     return out.length ? '\n\nLive pulse answers:\n' + out.join('\n') : '';
   }
   function send(data) {
-    var a = data.action, sessTxt = data.session ? when(data.session) : (data.action === 'register' ? 'whenever suits me (a new session starts every ' + CFG.encoreEvery + ' minutes)' : 'on demand'), p = { name: data.name, email: data.email, page: 'webinar.html' };
+    var a = data.action, sessTxt = data.session ? when(data.session) : (data.action === 'register' && CFG.encoreEvery ? 'whenever suits me (a new session starts every ' + CFG.encoreEvery + ' minutes)' : 'on demand'), p = { name: data.name, email: data.email, page: 'webinar.html' };
     if (a === 'question') {
       p.formType = 'question';
       p.page = 'webinar.html, The Cold Window' + (data.scene ? ' (during "' + data.scene + '")' : '');
@@ -88,9 +88,9 @@
     if (PREVIEW) { $('previewBar').hidden = false; }
   }
   function renderSessions() {
-    var now = Date.now(), first = true, prem = CFG.sessions.filter(function (iso) { return sessionWindow(iso)[1] >= now; }), enc = nextEncores(now, 3);
+    var now = Date.now(), first = true, prem = CFG.sessions.filter(function (iso) { return sessionWindow(iso)[1] >= now; }).slice(0, 6), enc = nextEncores(now, 3);
     function opt(iso, tag) { var chk = first && !(first = false); return '<label class="sess"><input type="radio" name="sess" value="' + iso + '"' + (chk ? ' checked' : '') + '><span><b>' + esc(when(iso, { weekday: 'short', month: 'short', day: 'numeric' })) + '</b>' + esc(when(iso, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })) + (tag ? ' · ' + tag : '') + '</span></label>'; }
-    var all = prem.map(function (iso) { return [iso, 'premiere']; }).concat(enc.map(function (iso) { return [iso, 'encore']; })).sort(function (a, b) { return Date.parse(a[0]) - Date.parse(b[0]); });
+    var all = prem.map(function (iso) { return [iso, CFG.encoreEvery ? 'premiere' : '']; }).concat(enc.map(function (iso) { return [iso, 'encore']; })).sort(function (a, b) { return Date.parse(a[0]) - Date.parse(b[0]); });
     var h = all.map(function (x) { return opt(x[0], x[1]); }).join('');
     if (CFG.encoreEvery) h += '<label class="sess"><input type="radio" name="sess" value=""' + (first ? ' checked' : '') + '><span><b>Whenever suits me</b>A new session starts every ' + CFG.encoreEvery + ' minutes</span></label>';
     $('sessList').innerHTML = h;
@@ -145,7 +145,7 @@
       $('countdown').hidden = false;
     } else $('countdown').hidden = true;
     var over = !cur && !nxt;
-    if ($('runtime2')) $('runtime2').textContent = CFG.encoreEvery ? 'A new session every ' + CFG.encoreEvery + ' minutes' : CFG.sessions.length + ' sessions';
+    if ($('runtime2')) $('runtime2').textContent = CFG.encoreEvery ? 'A new session every ' + CFG.encoreEvery + ' minutes' : (CFG.scheduleText || CFG.sessions.length + ' sessions');
     $('endedNote').hidden = !over;
     if (over && CFG.replayAfter) { $('replayBtn').hidden = false; }
   }
@@ -366,7 +366,7 @@
       '<div class="row"><input id="vName" placeholder="Your name" value="' + esc(reg ? reg.name : '') + '" required><input id="vEmail" type="email" placeholder="Email" value="' + esc(reg ? reg.email : '') + '" required></div>' +
       '<div class="chk">' + ['Share my story', 'Host a viewing in my community', 'Help with research or writing', 'Support patients and care partners', 'Policy and outreach'].map(function (x) { return '<label><input type="checkbox" value="' + x + '"> ' + x + '</label>'; }).join('') + '</div>' +
       '<button class="btn pri">I want to help</button> <span id="volMsg" class="mut"></span></form>' +
-      (nxt ? '<p class="mut">Know someone who should see this? A new session starts every ' + CFG.encoreEvery + ' minutes; the next is ' + esc(when(nxt, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })) + '.</p>' : '') +
+      (nxt ? '<p class="mut">Know someone who should see this? ' + (CFG.encoreEvery ? 'A new session starts every ' + CFG.encoreEvery + ' minutes; the' : 'We go live ' + (CFG.scheduleText || '') + '. The') + ' next is ' + esc(when(nxt, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })) + '.</p>' : '') +
       '';
     $('end').classList.add('in');
     $('endPlan').onclick = mailPlan; $('endAsk').onclick = function () { $('askPanel').classList.add('in'); };
