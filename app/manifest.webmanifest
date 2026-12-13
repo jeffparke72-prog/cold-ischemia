@@ -1,0 +1,26 @@
+{
+  "id": "/app/",
+  "name": "CIF Navigator",
+  "short_name": "CIF Navigator",
+  "description": "Free from the Cold Ischemia Foundation: know where you stand, the rules that protect you, what to ask, and who to call. For kidney patients, care partners and living donors.",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1426",
+  "theme_color": "#0b1426",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": ["health", "medical", "education"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "screens/home.png", "sizes": "1080x2340", "type": "image/png", "form_factor": "narrow", "label": "Choose where you are right now"},
+    {"src": "screens/stage.png", "sizes": "1080x2340", "type": "image/png", "form_factor": "narrow", "label": "Next steps and the rules that protect you"},
+    {"src": "screens/prepare.png", "sizes": "1080x2340", "type": "image/png", "form_factor": "narrow", "label": "Questions for your appointment"},
+    {"src": "screens/find.png", "sizes": "1080x2340", "type": "image/png", "form_factor": "narrow", "label": "Programs and organizations in your state"}
+  ]
+}

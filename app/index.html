@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CIF Navigator · Cold Ischemia Foundation</title>
+<meta name="description" content="Free from the Cold Ischemia Foundation: know where you stand, what you are entitled to, what to ask, and who to call. For kidney patients, care partners and living donors.">
+<meta name="theme-color" content="#0b1426">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CIF Navigator">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+@font-face{font-family:PF;src:url(../fonts/playfairdisplay-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:PF;src:url(../fonts/playfairdisplay-400-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+:root{--bg:#0b1426;--bg2:#101c33;--card:#14223c;--line:rgba(255,255,255,.12);--txt:#eef1f6;--mut:#aeb8ca;--gold:#d8b75a;--teal:#4fc1b2;--red:#ff8a80;--r:16px;--fs:17px}
+html.big{--fs:20px}
+html.hc{--bg:#000;--bg2:#000;--card:#0d0d0d;--line:rgba(255,255,255,.45);--txt:#fff;--mut:#e6e6e6;--gold:#ffd75e;--teal:#6ff2e1}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--txt);font:var(--fs)/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--teal)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.top{position:sticky;top:0;z-index:20;background:rgba(11,20,38,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:10px}
+html.hc .top{background:#000}
+.top h1{font:900 1.15rem/1.1 PF,Georgia,serif;margin:0;flex:1}
+.top h1 small{display:block;font:600 .62rem/1.4 -apple-system,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.ibtn{background:none;border:1px solid var(--line);border-radius:999px;min-width:44px;min-height:44px;padding:0 12px;cursor:pointer;color:var(--txt)}
+main{max-width:760px;margin:0 auto;padding:16px 16px calc(100px + env(safe-area-inset-bottom))}
+h2{font:900 1.55rem/1.15 PF,Georgia,serif;margin:6px 0 10px}
+h3{font-size:1.08rem;margin:0 0 6px}
+p{margin:0 0 12px}
+.mut{color:var(--mut)}.sm{font-size:.88em}
+.k{font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:0 0 12px}
+.tap{display:block;width:100%;text-align:left;cursor:pointer;text-decoration:none;color:inherit}
+.tap:active{transform:scale(.99)}
+.grid{display:grid;gap:10px}
+@media(min-width:560px){.g2{grid-template-columns:1fr 1fr}}
+.stage{display:flex;gap:12px;align-items:center;min-height:64px}
+.stage .n{flex:none;width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font:900 1rem PF,Georgia,serif;color:var(--gold)}
+.stage b{display:block}
+.chev{margin-left:auto;color:var(--mut);font-size:1.3em}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 14px 44px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#0b1426;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;border:1px solid var(--gold);background:transparent;color:var(--gold);font-weight:700;cursor:pointer;text-decoration:none}
+.btn.pri{background:var(--gold);color:#0b1426}
+.btn.full{width:100%}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pill{display:inline-block;font-size:.75em;font-weight:700;padding:2px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
+.rule summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:flex-start;min-height:44px}
+.rule summary::-webkit-details-marker{display:none}
+.rule summary:after{content:"+";margin-left:auto;color:var(--gold);font-size:1.3em;line-height:1}
+.rule[open] summary:after{content:"–"}
+.say{border-left:3px solid var(--gold);padding:8px 12px;background:rgba(216,183,90,.08);border-radius:0 10px 10px 0;margin:10px 0}
+.q{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.q:first-child{border-top:0}
+.q input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:var(--gold)}
+label{display:block;font-weight:600;margin:12px 0 6px}
+input:not([type=checkbox]),select,textarea{width:100%;min-height:48px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2)}
+textarea{min-height:140px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;cursor:pointer}
+.seg button.on{background:var(--gold);color:#0b1426;border-color:var(--gold);font-weight:700}
+.prog{padding:12px 0;border-top:1px solid var(--line)}
+.prog:first-child{border-top:0}
+.prog b{display:block}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(11,20,38,.97);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+html.hc nav.tabs{background:#000}
+nav.tabs button{background:none;border:0;cursor:pointer;color:var(--mut);min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:.72em;font-weight:600}
+nav.tabs button svg{width:24px;height:24px}
+nav.tabs button.on{color:var(--gold)}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--gold);color:#0b1426;font-weight:700;padding:10px 18px;border-radius:999px;z-index:50}
+.note{font-size:.85em;color:var(--mut);border-top:1px solid var(--line);margin-top:18px;padding-top:12px}
+.back{background:none;border:0;color:var(--teal);cursor:pointer;padding:8px 0;min-height:44px;font-weight:600}
+.hero{background:radial-gradient(500px 200px at 20% 0%,rgba(79,193,178,.16),transparent 70%),var(--card)}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:60;display:flex;align-items:flex-end;justify-content:center}
+.sheet .in{background:var(--bg2);border:1px solid var(--line);border-radius:20px 20px 0 0;width:100%;max-width:560px;max-height:88vh;overflow:auto;padding:20px 18px calc(20px + env(safe-area-inset-bottom))}
+.offline{background:#5a3a00;color:#fff;text-align:center;font-size:.85em;padding:6px}
+</style>
+</head>
+<body>
+<div class="offline" id="offline" hidden>You're offline. Everything except "Ask CIF" still works.</div>
+<header class="top">
+ <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#d8b75a" stroke-width="2.5"/><path d="M20 9v11l7 6" stroke="#eef1f6" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="20" cy="20" r="2.4" fill="#d8b75a"/></svg>
+ <h1><small>Cold Ischemia Foundation</small>CIF Navigator</h1>
+ <button class="ibtn" id="aBtn" aria-label="Display settings">Aa</button>
+</header>
+<main id="main" tabindex="-1"></main>
+<nav class="tabs" id="tabs" aria-label="Main"></nav>
+<script src="data.js"></script>
+<script>
+(function(){"use strict";
+var ENDPOINT="https://script.google.com/macros/s/AKfycbzqGfZFtHjIKnAF1E2wmK3kfs-idXOj72vEU3qVygwIa2hP_SbEEkPOnoTb2wcXOWkzTg/exec";
+var SITE="https://coldischemia.foundation/";
+var D=window.NAV_DATA;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return [].slice.call((r||document).querySelectorAll(s))}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function store(k,v){try{if(v===undefined){return JSON.parse(localStorage.getItem("cifnav."+k))}localStorage.setItem("cifnav."+k,JSON.stringify(v))}catch(e){return null}}
+function toast(m){var t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},2400)}
+function copy(t){function fb(){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Copied")}catch(e){toast("Select and copy the text")}a.remove()}
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){toast("Copied")},fb);else fb()}
+function share(title,text){if(navigator.share){navigator.share({title:title,text:text}).catch(function(){})}else copy(text)}
+
+/* ---------------- content ---------------- */
+var RULES=[
+ {id:"wait",t:"When your waiting time starts",x:"For adults, kidney waiting time generally starts on the day you are registered on the list with a GFR of 20 or less, or the day you start regular kidney replacement treatment, whichever comes first. Months spent before you are registered usually do not count, so referral and evaluation should start early.",say:"\"My eGFR is getting close to 20. I want to be registered as soon as I qualify so my waiting time starts. What still stands in the way?\"",src:"OPTN Policy 8",u:"https://optn.transplant.hrsa.gov/policies-bylaws/policies/",who:"OPTN and your transplant program",st:["referral","evaluation","listed"]},
+ {id:"race",t:"Race-neutral eGFR and your waiting time",x:"Older lab reports often raised the eGFR of Black patients with a race multiplier, which could delay the date they qualified. Since July 27, 2022, eGFR used for the list must be race-neutral, and Black candidates can have their waiting time moved back to the date a race-neutral result would have qualified.",say:"\"Has my waiting time been reviewed under the race-neutral eGFR policy? If not, I'd like that review. What records do you need?\"",src:"OPTN race-neutral eGFR policy",u:"https://optn.transplant.hrsa.gov/",who:"Your transplant program and OPTN",st:["listed","evaluation"]},
+ {id:"records",t:"Your right to your records",x:"You can ask in writing for copies of your medical records, including lab results and evaluation notes. Providers generally must respond within 30 days. Having your own records lets you catch errors and move faster.",say:"\"I'm requesting copies of my lab results and evaluation records from the last two years, under my HIPAA right of access.\"",src:"HIPAA Privacy Rule, 45 CFR 164.524",u:"https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html",who:"HHS Office for Civil Rights",st:["early","referral","evaluation","listed","after"],tool:["Medical records request generator",SITE+"tool-records-request.html"]},
+ {id:"multi",t:"You can list at more than one program",x:"You may be evaluated and listed at more than one kidney program, and you can transfer your waiting time if you change programs. Insurance may not pay for more than one evaluation, so ask first.",say:"\"Can I be evaluated at a second program at the same time? Will my insurance cover it?\"",src:"OPTN policy",u:"https://optn.transplant.hrsa.gov/",who:"OPTN",st:["referral","evaluation","listed"]},
+ {id:"srtr",t:"Program results are public",x:"Every program's waiting times, how often it accepts offers, and its outcomes are published. You can compare programs before you choose, and ask a program to explain its numbers.",say:"\"Your offer acceptance rate looks lower than others nearby. How do you decide which offers to turn down for me?\"",src:"SRTR program-specific reports",u:"https://www.srtr.org/",who:"HRSA",st:["referral","evaluation","listed","offer"]},
+ {id:"facility",t:"Your treatment facility must tell you about every option",x:"Facilities that provide kidney replacement treatment must inform you about all your options, including a transplant, and track your referral status in your plan of care.",say:"\"Please show me where my transplant referral status is recorded in my plan of care, and what the next step is.\"",src:"CMS ESRD Conditions for Coverage, 42 CFR 494.70 and 494.90",u:"https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-494",who:"CMS and your state survey agency",st:["referral","listed"]},
+ {id:"griev",t:"You can file a grievance without retaliation",x:"If a treatment facility ignores a problem, you can file a grievance with your regional ESRD Network. The Network must look into it, and retaliation for complaining is not allowed. In Florida this is ESRD Network 7.",say:"\"I'd like to file a grievance about my care. Here are the dates, what happened, and who I spoke with.\"",src:"CMS ESRD Network program",u:"https://esrdncc.org/",who:"Your ESRD Network",st:["referral","listed","after"]},
+ {id:"partbid",t:"Help paying for anti-rejection medicines",x:"If Medicare coverage based on kidney failure ends after a transplant, many recipients can keep coverage for immunosuppressive drugs through Medicare Part B-ID. A free SHIP counselor can check your situation.",say:"\"Am I eligible for Medicare Part B-ID for my immunosuppressive drugs, and when should I enroll?\"",src:"Medicare Part B-ID",u:"https://www.medicare.gov/basics/costs/help/drug-costs",who:"CMS and Social Security",st:["evaluation","after"]},
+ {id:"nldac",t:"Living donors can get help with costs",x:"A living donor's medical care for evaluation and surgery is generally billed to the recipient's insurance. Donors can also apply for help with travel, lodging and meals through a national assistance program.",say:"\"What costs will I have as a donor, and can you help me apply for travel assistance?\"",src:"National Living Donor Assistance Center",u:"https://www.livingdonorassistance.org/",who:"HRSA",st:["donor"]},
+ {id:"kfre",t:"Risk, not just eGFR, can open the door",x:"Kidney specialists use a risk score called the KFRE. International guidance says a 2-year kidney failure risk above 40% is a signal to start planning, including referral. Ask for your number.",say:"\"What is my 2-year kidney failure risk on the KFRE? If it's high, should we start referral now?\"",src:"KDIGO 2024 CKD guideline",u:"https://kdigo.org/guidelines/ckd-evaluation-and-management/",who:"Clinical guidance to discuss with your care team",st:["early","referral"]}
+];
+var STAGES=[
+ {id:"early",t:"Early kidney disease",d:"Your kidneys are losing function, and you are not yet close to needing replacement treatment.",steps:["Ask for your eGFR and urine albumin (UACR) at every visit, and keep copies.","If you don't have a kidney specialist (nephrologist), ask why not, and ask for a referral.","Ask for your kidney failure risk score (KFRE). It tells you how fast to plan."],cp:"Keep one folder, paper or on your phone, with every result and visit summary. It saves weeks later."},
+ {id:"referral",t:"Getting referred",d:"You or your doctors are thinking about a transplant, but no program has received a referral yet.",steps:["Ask your nephrologist to send a referral now, and to note your request in your chart.","Pick one or two programs near you and call to confirm they received it.","Start your records folder: medication list, last two years of labs, insurance cards."],cp:"Offer to make the calls. Programs move faster when someone checks in every two weeks."},
+ {id:"evaluation",t:"In evaluation",d:"A program has your referral and is running tests before deciding whether to list you.",steps:["Ask for the full list of tests and appointments still needed, in writing.","Book the slow ones first: dental clearance, cancer screenings and heart tests.","Ask when your case goes to the selection committee, and who will tell you the result."],cp:"Programs will not list someone without a support plan. Be ready to say who drives, who stays, and who is the backup."},
+ {id:"listed",t:"Listed and waiting",d:"You are registered on the list. Now the aim is to stay active, ready and counted.",steps:["Ask the program to confirm in writing the date your waiting time is counted from.","Keep your phone on, charged and loud. Update the program whenever your number or health changes.","Ask whether your status is active or inactive, and what would make it inactive."],cp:"Pack a go-bag now: medicines, medication list, insurance cards, phone charger. A call can come at any hour."},
+ {id:"offer",t:"Getting an organ offer",d:"A program has called about an organ, or you want to know how offers work.",steps:["Ask what is known about the organ, and why the team recommends saying yes or no.","Ask how long you have to decide, and whether you'll still be first for other offers if you say no.","Afterward, ask whether any offers were declined for you without your knowledge."],cp:"Write down every question before the call ends. Offers move in hours, not days."},
+ {id:"after",t:"After surgery",d:"You have a new kidney. Protecting it is now the work.",steps:["Know every medicine, its dose and when to take it. Never run out.","Ask what your coverage for anti-rejection medicines will be in 3 years, and plan now.","Keep every follow-up lab appointment, and ask for copies of the results."],cp:"Set two alarms for every dose. Most rejection starts with missed medicines."},
+ {id:"donor",t:"Living donation",d:"You are thinking about donating a kidney, or someone has offered to donate to you.",steps:["The donor contacts the program's living donor team directly. The recipient never has to ask twice.","Donors have their own advocate at the program, separate from the recipient's team.","Ask about cost help for travel and lost wages before evaluation starts."],cp:"Share your story, not a request. People step forward when they understand, not when they feel asked."}
+];
+var PREP={
+ neph:{t:"Kidney specialist",q:["What is my eGFR today, and how has it changed this year?","What is my urine albumin (UACR), and what does it mean for me?","What is my 2-year kidney failure risk (KFRE)?","When will you refer me for transplant evaluation? Can you do it today and note it in my chart?","Which of my medicines could be affecting my kidneys?","Can I have copies of my last two years of results?"]},
+ prog:{t:"Transplant program",q:["Did you receive my referral, and on what date?","What tests and appointments are still needed before committee review?","Who is my coordinator, and how fast do they return calls?","What is your typical time from referral to listing?","Can I list at another program too?","How do you decide which organ offers to decline for a patient?"]},
+ facility:{t:"Treatment facility",q:["Where is my transplant referral status recorded in my plan of care?","Who at this facility is responsible for sending my records to the program?","What are my options for treatment at home?","How do I file a grievance if something is not fixed?"]},
+ money:{t:"Insurance and costs",q:["What does my plan cover for the evaluation, the surgery and medicines afterward?","Who is the program's financial coordinator?","Am I eligible for Medicare Part B-ID later?","Is there a free SHIP counselor I can talk to?"]},
+ donor:{t:"Living donor team",q:["What does the donor evaluation involve, and how long does it take?","What costs will the donor have, and what help is available?","Who is the donor's independent advocate?","Can the donor stop at any time, privately?"]},
+ partner:{t:"For care partners",q:["What do you need from me as the support person?","What should I watch for that means we call you right away?","Who do we call after hours?","Can I be listed as an authorized contact?"]}
+};
+
+/* ---------------- shell ---------------- */
+var TABS=[["home","Home",'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>'],["rights","Rights",'<path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/>'],["prep","Prepare",'<path d="M9 4h6v3H9zM5 6h14v16H5z"/><path d="M8 12h8M8 16h6"/>'],["find","Find",'<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/>'],["ask","Ask CIF",'<path d="M4 5h16v11H8l-4 4z"/>']];
+var cur="home",sub=null;
+function tabs(){$("#tabs").innerHTML=TABS.map(function(t){return '<button data-t="'+t[0]+'" class="'+(cur===t[0]?"on":"")+'" aria-current="'+(cur===t[0]?"page":"false")+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">'+t[2]+'</svg>'+t[1]+'</button>'}).join("")}
+$("#tabs").addEventListener("click",function(e){var b=e.target.closest("button");if(b)go(b.dataset.t)});
+function go(t,s){cur=t;sub=s||null;tabs();render();window.scrollTo(0,0);try{history.replaceState(null,"","#"+t+(s?"/"+s:""))}catch(e){}$("#main").focus({preventScroll:true})}
+function render(){$("#main").innerHTML=(V[cur]||V.home)()+'<p class="note">CIF Navigator explains rights and options. It is not medical or legal advice and does not replace your care team. In an emergency call 911. If you are thinking about suicide, call or text 988.</p>';(B[cur]||function(){})()}
+var V={},B={};
+
+/* home */
+function nextSession(){var now=Date.now(),best=null;for(var i=0;i<21;i++){var d=new Date(now+i*864e5),dow=d.getUTCDay();var y=d.getUTCFullYear(),m=d.getUTCMonth(),dd=d.getUTCDate();var day=new Date(Date.UTC(y,m,dd)).getUTCDay();if(day!==2&&day!==4)continue;var t=Date.UTC(y,m,dd,25,0);var h=+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",hourCycle:"h23"}).format(new Date(t));t-= (h-20)*36e5;if(t+60*6e4>now){best=t;break}}return best}
+V.home=function(){
+ if(sub){var s=STAGES.filter(function(x){return x.id===sub})[0];if(s)return stageView(s)}
+ var me=store("stage"),ns=nextSession(),h='';
+ h+='<section class="card hero"><div class="k">Free · Private · No sign-in</div><h2>Know where you stand. Know what to say.</h2><p class="mut">Choose where you or the person you care for are right now. You\'ll get the next steps, the rules that protect you, and the questions to ask.</p></section>';
+ if(me){var ms=STAGES.filter(function(x){return x.id===me})[0];if(ms)h+='<a class="card tap stage" href="#home/'+ms.id+'" data-st="'+ms.id+'"><span class="n">★</span><span><span class="k">Your stage</span><b>'+esc(ms.t)+'</b></span><span class="chev" aria-hidden="true">›</span></a>'}
+ h+='<h3 style="margin-top:18px">Where are you right now?</h3><div class="grid">';
+ STAGES.forEach(function(s,i){h+='<a class="card tap stage" href="#home/'+s.id+'" data-st="'+s.id+'"><span class="n">'+(i+1)+'</span><span><b>'+esc(s.t)+'</b><span class="sm mut">'+esc(s.d)+'</span></span><span class="chev" aria-hidden="true">›</span></a>'});
+ h+='</div><h3 style="margin-top:18px">Learn more</h3><div class="grid g2">';
+ h+='<a class="card tap" href="'+SITE+'webinar.html" target="_blank" rel="noopener"><div class="k">Free webinar</div><b>The Cold Window</b><p class="sm mut" style="margin:4px 0 0">Live Tuesdays and Thursdays, 8 to 9 PM Eastern.'+(ns?' Next: '+esc(new Date(ns).toLocaleString(undefined,{weekday:"long",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}))+'.':'')+'</p></a>';
+ h+='<a class="card tap" href="https://open.spotify.com/show/4t4P9DzZHL4RcZrm9hnmkS" target="_blank" rel="noopener"><div class="k">Podcast</div><b>The Cold Ischemia Foundation Podcast</b><p class="sm mut" style="margin:4px 0 0">Listen on Spotify.</p></a>';
+ h+='<a class="card tap" href="'+SITE+'living-donor-guide.html" target="_blank" rel="noopener"><div class="k">Guide</div><b>Living donor guide</b><p class="sm mut" style="margin:4px 0 0">What donors go through and what is covered.</p></a>';
+ h+='<a class="card tap" href="'+SITE+'bhoc.html" target="_blank" rel="noopener"><div class="k">Research</div><b>BHOC explained</b><p class="sm mut" style="margin:4px 0 0">Oxygen-carrier research, in plain language.</p></a>';
+ return h+'</div>';
+};
+function stageView(s){
+ var rs=RULES.filter(function(r){return r.st.indexOf(s.id)>=0}),h='<button class="back" data-go="home">‹ All stages</button>';
+ h+='<div class="k">Your stage</div><h2>'+esc(s.t)+'</h2><p class="mut">'+esc(s.d)+'</p>';
+ h+='<section class="card"><h3>Your next steps</h3><ol class="steps">'+s.steps.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ol><div class="btns"><button class="btn" id="mine">'+(store("stage")===s.id?"✓ Saved as my stage":"Save as my stage")+'</button><button class="btn" id="shareSteps">Share these steps</button></div></section>';
+ h+='<section class="card"><div class="k">For care partners</div><p style="margin:0">'+esc(s.cp)+'</p></section>';
+ if(rs.length){h+='<h3 style="margin-top:18px">Rules that protect you here</h3>'+rs.map(ruleCard).join("")}
+ h+='<div class="btns"><button class="btn pri" data-go="prep">Prepare for an appointment</button><button class="btn" data-go="find">Find a program</button></div>';
+ return h;
+}
+B.home=function(){
+ $$("[data-st]").forEach(function(a){a.onclick=function(e){e.preventDefault();go("home",a.dataset.st)}});
+ $$("[data-go]").forEach(function(b){b.onclick=function(){go(b.dataset.go)}});
+ var m=$("#mine");if(m)m.onclick=function(){store("stage",sub);toast("Saved");render()};
+ var sh=$("#shareSteps");if(sh)sh.onclick=function(){var s=STAGES.filter(function(x){return x.id===sub})[0];share("Next steps: "+s.t,s.t+"\n\n"+s.steps.map(function(x,i){return (i+1)+". "+x}).join("\n")+"\n\nFrom CIF Navigator, Cold Ischemia Foundation: "+SITE+"app/")};
+ bindRules();
+};
+
+/* rights */
+function ruleCard(r){return '<details class="card rule" id="r-'+r.id+'"><summary><span><b>'+esc(r.t)+'</b><span class="sm mut" style="display:block">'+esc(r.src)+'</span></span></summary><p style="margin-top:10px">'+esc(r.x)+'</p><div class="k" style="margin-top:8px">What to say</div><div class="say">'+esc(r.say)+'</div><p class="sm mut">Who enforces it: '+esc(r.who)+'</p><div class="btns"><button class="btn" data-copy="'+r.id+'">Copy what to say</button><a class="btn" href="'+esc(r.u)+'" target="_blank" rel="noopener">Read the source</a>'+(r.tool?'<a class="btn" href="'+esc(r.tool[1])+'" target="_blank" rel="noopener">'+esc(r.tool[0])+'</a>':'')+'</div></details>'}
+function bindRules(){$$("[data-copy]").forEach(function(b){b.onclick=function(){var r=RULES.filter(function(x){return x.id===b.dataset.copy})[0];copy(r.say.replace(/^"|"$/g,""))}})}
+V.rights=function(){return '<div class="k">Know your rights</div><h2>Rules that protect you</h2><p class="mut">Each one in plain words, the official source, who enforces it, and the exact words to use. Tap to open.</p>'+RULES.map(ruleCard).join("")};
+B.rights=function(){bindRules();if(sub){var d=$("#r-"+sub);if(d){d.open=true;d.scrollIntoView()}}};
+
+/* prepare */
+V.prep=function(){var k=sub&&PREP[sub]?sub:"neph",p=PREP[k],saved=store("q."+k)||{};
+ var h='<div class="k">Prepare</div><h2>Questions for your appointment</h2><p class="mut">Choose who you\'re seeing. Tick the questions you want to ask, then copy or share your list. Write down each answer and who gave it.</p><div class="seg" role="tablist">';
+ Object.keys(PREP).forEach(function(x){h+='<button role="tab" aria-selected="'+(x===k)+'" class="'+(x===k?"on":"")+'" data-p="'+x+'">'+esc(PREP[x].t)+'</button>'});
+ h+='</div><section class="card" style="margin-top:12px">'+p.q.map(function(q,i){var id="q"+k+i;return '<label class="q" for="'+id+'" style="margin:0;font-weight:400"><input type="checkbox" id="'+id+'" data-i="'+i+'"'+(saved[i]!==false?" checked":"")+'><span>'+esc(q)+'</span></label>'}).join("")+'<label for="own">Add your own question</label><textarea id="own" style="min-height:80px">'+esc(store("own."+k)||"")+'</textarea><div class="btns"><button class="btn pri" id="pc">Copy my list</button><button class="btn" id="ps">Share</button></div></section>';
+ return h};
+B.prep=function(){var k=sub&&PREP[sub]?sub:"neph";
+ $$("[data-p]").forEach(function(b){b.onclick=function(){go("prep",b.dataset.p)}});
+ $$("[data-i]").forEach(function(c){c.onchange=function(){var s=store("q."+k)||{};s[c.dataset.i]=c.checked;store("q."+k,s)}});
+ $("#own").oninput=function(){store("own."+k,this.value)};
+ function list(){var qs=$$("[data-i]").filter(function(c){return c.checked}).map(function(c){return PREP[k].q[+c.dataset.i]});var o=$("#own").value.trim();if(o)qs.push(o);return "Questions for my "+PREP[k].t.toLowerCase()+" appointment\n\n"+qs.map(function(q,i){return (i+1)+". "+q}).join("\n")}
+ $("#pc").onclick=function(){copy(list())};$("#ps").onclick=function(){share("My appointment questions",list())};
+};
+
+/* find */
+V.find=function(){var st=sub||store("state")||"",h='<div class="k">Find help</div><h2>Programs and organizations</h2><label for="fs">Your state</label><select id="fs"><option value="">Choose a state</option>'+Object.keys(D.names).sort(function(a,b){return D.names[a]<D.names[b]?-1:1}).map(function(k){return '<option value="'+k+'"'+(k===st?" selected":"")+'>'+esc(D.names[k])+'</option>'}).join("")+'</select>';
+ if(st){var ps=D.programs[st]||[],os=D.opos.filter(function(o){return (" "+o[4]+" ").indexOf(" "+st+" ")>=0});
+  h+='<h3 style="margin-top:18px">Kidney programs <span class="pill">'+ps.length+'</span></h3><section class="card">'+(ps.length?ps.map(function(p){return '<div class="prog"><b>'+esc(p[0])+'</b><span class="sm mut">'+esc(p[1])+'</span><div class="btns"><a class="btn" href="tel:'+esc(p[2].replace(/[^0-9+]/g,""))+'">Call '+esc(p[2])+'</a></div><div class="sm mut" style="margin-top:6px">Hospital main line: ask for the kidney transplant office.</div></div>'}).join(""):'<p class="mut" style="margin:0">No kidney program is based in this state. Many people list in a neighboring state.</p>')+'</section>';
+  h+='<h3>Organ procurement organization</h3><section class="card">'+(os.length?os.map(function(o){return '<div class="prog"><b>'+esc(o[0])+'</b><span class="sm mut">'+esc(o[1])+', '+esc(o[2])+(o[5]?' · CMS performance tier '+o[5]+' of 3 (1 is best)':'')+'</span>'+(o[3]?'<div class="btns"><a class="btn" href="tel:'+esc(o[3].replace(/[^0-9+]/g,""))+'">Call '+esc(o[3])+'</a></div>':'')+'</div>'}).join(""):'<p class="mut" style="margin:0">See the full directory online.</p>')+'</section>';
+ }
+ h+='<div class="grid g2"><a class="card tap" href="'+SITE+'opo-directory.html" target="_blank" rel="noopener"><b>Full OPO directory</b><p class="sm mut" style="margin:4px 0 0">All 55 organizations, with performance tiers.</p></a><a class="card tap" href="https://www.srtr.org/" target="_blank" rel="noopener"><b>Compare program results</b><p class="sm mut" style="margin:4px 0 0">Waiting times and outcomes at srtr.org.</p></a></div><p class="sm mut">Program list from the federal HRSA center file, updated '+esc(D.updated)+'. Numbers can change; tell us if one is wrong.</p>';
+ return h};
+B.find=function(){$("#fs").onchange=function(){store("state",this.value);go("find",this.value)}};
+
+/* ask */
+V.ask=function(){return '<div class="k">Ask CIF</div><h2>Ask the Foundation</h2><p class="mut">Send your question to the Cold Ischemia Foundation team. A person reads every message. Please don\'t include medical record numbers, insurance numbers or your date of birth.</p><form class="card" id="af"><label for="an">First name (optional)</label><input id="an" autocomplete="given-name"><label for="ae">Email, so we can reply</label><input id="ae" type="email" autocomplete="email" required><label for="ar">I am</label><select id="ar"><option>A patient</option><option>A care partner</option><option>A living donor or thinking about it</option><option>A professional</option><option>Other</option></select><label for="aq">Your question</label><textarea id="aq" required></textarea><label class="q" style="font-weight:400"><input type="checkbox" id="ac" required><span>I agree that the Foundation may email me about my question.</span></label><button class="btn pri full" style="margin-top:12px" id="as">Send</button><p class="sm mut" id="am" role="status" style="margin-top:10px"></p></form><section class="card"><h3>Other ways to reach us</h3><div class="btns"><a class="btn" href="'+SITE+'contact.html" target="_blank" rel="noopener">Contact page</a><a class="btn" href="'+SITE+'cif-volunteer-page.html" target="_blank" rel="noopener">Volunteer</a></div></section>'};
+B.ask=function(){$("#af").onsubmit=function(e){e.preventDefault();var b=$("#as"),m=$("#am");if(!navigator.onLine){m.textContent="You're offline. Your question is saved here; send it when you're back online.";return}
+ b.disabled=true;b.textContent="Sending…";
+ var data={formType:"question",page:"CIF Navigator app",name:$("#an").value.trim()||"(not given)",email:$("#ae").value.trim(),message:$("#aq").value.trim()+"\n\nI am: "+$("#ar").value+"\nStage saved in app: "+(store("stage")||"none")};
+ fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)}).then(function(r){return r.text()}).then(function(t){var j=JSON.parse(t);if(!j||j.status!=="ok")throw 0;$("#af").reset();m.textContent="Thank you. Your question was sent, and you'll get a confirmation email.";toast("Sent")}).catch(function(){m.innerHTML='We couldn\'t send it from here. <a href="mailto:jeffparke72@gmail.com?subject=Question%20from%20CIF%20Navigator&body='+encodeURIComponent($("#aq").value)+'">Email it instead</a>.'}).then(function(){b.disabled=false;b.textContent="Send"})}};
+
+/* display settings */
+$("#aBtn").onclick=function(){var d=document.createElement("div");d.className="sheet";var big=document.documentElement.classList.contains("big"),hc=document.documentElement.classList.contains("hc");
+ d.innerHTML='<div class="in" role="dialog" aria-modal="true" aria-label="Display settings"><h2>Display</h2><label class="q" style="font-weight:400"><input type="checkbox" id="xb"'+(big?" checked":"")+'><span>Larger text</span></label><label class="q" style="font-weight:400"><input type="checkbox" id="xh"'+(hc?" checked":"")+'><span>High contrast</span></label><button class="btn pri full" style="margin-top:14px" id="xd">Done</button><p class="sm mut" style="margin-top:12px"><a href="privacy.html">Privacy policy</a> · Your choices and saved lists stay on this device.</p></div>';
+ document.body.appendChild(d);d.onclick=function(e){if(e.target===d)d.remove()};
+ $("#xb",d).onchange=function(){document.documentElement.classList.toggle("big",this.checked);store("big",this.checked)};
+ $("#xh",d).onchange=function(){document.documentElement.classList.toggle("hc",this.checked);store("hc",this.checked)};
+ $("#xd",d).onclick=function(){d.remove()};$("#xd",d).focus()};
+if(store("big"))document.documentElement.classList.add("big");if(store("hc"))document.documentElement.classList.add("hc");
+function net(){$("#offline").hidden=navigator.onLine}window.addEventListener("online",net);window.addEventListener("offline",net);net();
+
+/* start */
+var hs=(location.hash||"").slice(1).split("/");if(TABS.some(function(t){return t[0]===hs[0]})){cur=hs[0];sub=hs[1]||null}
+window.addEventListener("hashchange",function(){var p=(location.hash||"").slice(1).split("/");if(p[0]&&(p[0]!==cur||(p[1]||null)!==sub)&&TABS.some(function(t){return t[0]===p[0]})){cur=p[0];sub=p[1]||null;tabs();render()}});
+tabs();render();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
+})();
+</script>
+</body>
+</html>

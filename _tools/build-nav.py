@@ -29,6 +29,7 @@ GROUPS = [
     ("Learn", [
         ("academy.html", "The Advocate's Academy"),
         ("webinar.html", "The Cold Window · Free Webinar"),
+        ("app/", "CIF Navigator · Free App"),
         ("gatekeeper-files.html", "The Gatekeeper Files"),
         ("test-your-knowledge.html", "Test Your Knowledge"),
         ("living-donor-guide.html", "Free Donor Guide (PDF)"),
