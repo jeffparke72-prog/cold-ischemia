@@ -108,13 +108,13 @@
   }
   function gcal(iso) {
     if (!iso) return '#';
-    var s = new Date(iso), e = new Date(s.getTime() + total * 1000);
+    var s = new Date(iso), e = new Date(s.getTime() + 3600000); // calendar holds the full 8 to 9 PM hour
     var f = function (d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
     return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent('The Cold Window · Cold Ischemia Foundation webinar') + '&dates=' + f(s) + '/' + f(e) + '&details=' + encodeURIComponent('Join at ' + CFG.url) + '&location=' + encodeURIComponent(CFG.url);
   }
   $('icsBtn').onclick = function () {
     var iso = (reg && reg.session) || nextSession(Date.now()); if (!iso) return;
-    var s = new Date(iso), e = new Date(s.getTime() + total * 1000), f = function (d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
+    var s = new Date(iso), e = new Date(s.getTime() + 3600000), f = function (d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
     var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Cold Ischemia Foundation//Webinar//EN', 'BEGIN:VEVENT', 'UID:' + f(s) + '@coldischemia.foundation', 'DTSTAMP:' + f(new Date()), 'DTSTART:' + f(s), 'DTEND:' + f(e),
       'SUMMARY:The Cold Window · Cold Ischemia Foundation webinar', 'DESCRIPTION:Join at ' + CFG.url, 'URL:' + CFG.url, 'BEGIN:VALARM', 'TRIGGER:-PT30M', 'ACTION:DISPLAY', 'DESCRIPTION:The Cold Window starts in 30 minutes', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })); a.download = 'the-cold-window.ics'; document.body.appendChild(a); a.click(); a.remove();
