@@ -50,6 +50,10 @@ p{margin:0 0 12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;border:1px solid var(--gold);background:transparent;color:var(--gold);font-weight:700;cursor:pointer;text-decoration:none}
 .btn.pri{background:var(--gold);color:#0b1426}
 .btn.full{width:100%}
+.btn.spot{background:#1ED760;border-color:#1ED760;color:#04130a}
+.big2{min-height:56px;font-size:1.05em}
+.cdn{display:flex;gap:8px;margin:10px 0 4px}.cdn div{flex:1;text-align:center;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:8px 0}.cdn b{display:block;font:900 1.5em/1.1 PF,Georgia,serif;color:var(--gold)}.cdn span{font-size:.7em;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.live{display:inline-block;background:#c0392b;color:#fff;font-weight:800;font-size:.75em;letter-spacing:.12em;padding:3px 10px;border-radius:999px}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .pill{display:inline-block;font-size:.75em;font-weight:700;padding:2px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
 .rule summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:flex-start;min-height:44px}
@@ -69,7 +73,7 @@ textarea{min-height:140px}
 .prog{padding:12px 0;border-top:1px solid var(--line)}
 .prog:first-child{border-top:0}
 .prog b{display:block}
-nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(11,20,38,.97);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(6,1fr);background:rgba(11,20,38,.97);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
 html.hc nav.tabs{background:#000}
 nav.tabs button{background:none;border:0;cursor:pointer;color:var(--mut);min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:.72em;font-weight:600}
 nav.tabs button svg{width:24px;height:24px}
@@ -139,7 +143,7 @@ var PREP={
 };
 
 /* ---------------- shell ---------------- */
-var TABS=[["home","Home",'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>'],["rights","Rights",'<path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/>'],["prep","Prepare",'<path d="M9 4h6v3H9zM5 6h14v16H5z"/><path d="M8 12h8M8 16h6"/>'],["find","Find",'<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/>'],["ask","Ask CIF",'<path d="M4 5h16v11H8l-4 4z"/>']];
+var TABS=[["home","Home",'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>'],["rights","Rights",'<path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/>'],["prep","Prepare",'<path d="M9 4h6v3H9zM5 6h14v16H5z"/><path d="M8 12h8M8 16h6"/>'],["find","Find",'<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/>'],["watch","Webinar",'<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9l5 2-5 2z" fill="currentColor"/><path d="M8 21h8"/>'],["ask","Ask CIF",'<path d="M4 5h16v11H8l-4 4z"/>']];
 var cur="home",sub=null;
 function tabs(){$("#tabs").innerHTML=TABS.map(function(t){return '<button data-t="'+t[0]+'" class="'+(cur===t[0]?"on":"")+'" aria-current="'+(cur===t[0]?"page":"false")+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">'+t[2]+'</svg>'+t[1]+'</button>'}).join("")}
 $("#tabs").addEventListener("click",function(e){var b=e.target.closest("button");if(b)go(b.dataset.t)});
@@ -148,17 +152,16 @@ function render(){$("#main").innerHTML=(V[cur]||V.home)()+'<p class="note">CIF N
 var V={},B={};
 
 /* home */
-function nextSession(){var now=Date.now(),best=null;for(var i=0;i<21;i++){var d=new Date(now+i*864e5),dow=d.getUTCDay();var y=d.getUTCFullYear(),m=d.getUTCMonth(),dd=d.getUTCDate();var day=new Date(Date.UTC(y,m,dd)).getUTCDay();if(day!==2&&day!==4)continue;var t=Date.UTC(y,m,dd,25,0);var h=+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",hourCycle:"h23"}).format(new Date(t));t-= (h-20)*36e5;if(t+60*6e4>now){best=t;break}}return best}
+function nextSession(){var now=Date.now(),best=null;for(var i=-1;i<21;i++){var d=new Date(now+i*864e5),dow=d.getUTCDay();var y=d.getUTCFullYear(),m=d.getUTCMonth(),dd=d.getUTCDate();var day=new Date(Date.UTC(y,m,dd)).getUTCDay();if(day!==2&&day!==4)continue;var t=Date.UTC(y,m,dd,25,0);var h=+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",hourCycle:"h23"}).format(new Date(t));t-= (h-20)*36e5;if(t+60*6e4>now){best=t;break}}return best}
 V.home=function(){
  if(sub){var s=STAGES.filter(function(x){return x.id===sub})[0];if(s)return stageView(s)}
  var me=store("stage"),ns=nextSession(),h='';
+ h+=watchCard(true);
  h+='<section class="card hero"><div class="k">Free · Private · No sign-in</div><h2>Know where you stand. Know what to say.</h2><p class="mut">Choose where you or the person you care for are right now. You\'ll get the next steps, the rules that protect you, and the questions to ask.</p></section>';
  if(me){var ms=STAGES.filter(function(x){return x.id===me})[0];if(ms)h+='<a class="card tap stage" href="#home/'+ms.id+'" data-st="'+ms.id+'"><span class="n">★</span><span><span class="k">Your stage</span><b>'+esc(ms.t)+'</b></span><span class="chev" aria-hidden="true">›</span></a>'}
  h+='<h3 style="margin-top:18px">Where are you right now?</h3><div class="grid">';
  STAGES.forEach(function(s,i){h+='<a class="card tap stage" href="#home/'+s.id+'" data-st="'+s.id+'"><span class="n">'+(i+1)+'</span><span><b>'+esc(s.t)+'</b><span class="sm mut">'+esc(s.d)+'</span></span><span class="chev" aria-hidden="true">›</span></a>'});
  h+='</div><h3 style="margin-top:18px">Learn more</h3><div class="grid g2">';
- h+='<a class="card tap" href="'+SITE+'webinar.html" target="_blank" rel="noopener"><div class="k">Free webinar</div><b>The Cold Window</b><p class="sm mut" style="margin:4px 0 0">Live Tuesdays and Thursdays, 8 to 9 PM Eastern.'+(ns?' Next: '+esc(new Date(ns).toLocaleString(undefined,{weekday:"long",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}))+'.':'')+'</p></a>';
- h+='<a class="card tap" href="https://open.spotify.com/show/4t4P9DzZHL4RcZrm9hnmkS" target="_blank" rel="noopener"><div class="k">Podcast</div><b>The Cold Ischemia Foundation Podcast</b><p class="sm mut" style="margin:4px 0 0">Listen on Spotify.</p></a>';
  h+='<a class="card tap" href="'+SITE+'living-donor-guide.html" target="_blank" rel="noopener"><div class="k">Guide</div><b>Living donor guide</b><p class="sm mut" style="margin:4px 0 0">What donors go through and what is covered.</p></a>';
  h+='<a class="card tap" href="'+SITE+'bhoc.html" target="_blank" rel="noopener"><div class="k">Research</div><b>BHOC explained</b><p class="sm mut" style="margin:4px 0 0">Oxygen-carrier research, in plain language.</p></a>';
  return h+'</div>';
@@ -179,6 +182,22 @@ B.home=function(){
  var sh=$("#shareSteps");if(sh)sh.onclick=function(){var s=STAGES.filter(function(x){return x.id===sub})[0];share("Next steps: "+s.t,s.t+"\n\n"+s.steps.map(function(x,i){return (i+1)+". "+x}).join("\n")+"\n\nFrom CIF Navigator, Cold Ischemia Foundation: "+SITE+"app/")};
  bindRules();
 };
+
+
+/* webinar + podcast */
+var WEB=SITE+"webinar.html",SPOT="https://open.spotify.com/show/4t4P9DzZHL4RcZrm9hnmkS";
+function liveNow(){var ns=nextSession(),now=Date.now();return ns&&now>=ns-15*6e4&&now<ns+60*6e4}
+function when(t){return new Date(t).toLocaleString(undefined,{weekday:"long",month:"long",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"})}
+function watchCard(compact){var ns=nextSession(),live=liveNow();
+ return '<section class="card" style="border-color:rgba(216,183,90,.5)"><div class="k">Free live webinar</div><h3 style="font:900 1.3rem/1.2 PF,Georgia,serif">The Cold Window</h3>'+(live?'<p><span class="live">● LIVE NOW</span></p>':'<p class="sm mut" style="margin:0 0 8px">Every Tuesday and Thursday, 8 to 9 PM Eastern.'+(ns?' Next session: <b style="color:var(--txt)">'+esc(when(ns))+'</b>.':'')+'</p>')+
+ '<div class="btns"><a class="btn pri big2'+(compact?'':' full')+'" href="'+(live?WEB:WEB+"#signup")+'" target="_blank" rel="noopener">'+(live?"Join the live session":"Save my free seat")+'</a><a class="btn spot big2'+(compact?'':' full')+'" href="'+SPOT+'" target="_blank" rel="noopener">▶ Listen on Spotify</a></div></section>'}
+V.watch=function(){var ns=nextSession(),live=liveNow(),h='<div class="k">Watch and listen</div><h2>The Cold Window</h2><p class="mut">A free, one-hour live webinar from the Cold Ischemia Foundation, every Tuesday and Thursday from 8 to 9 PM Eastern. Ask questions while it plays and leave with your own action plan.</p>';
+ h+='<section class="card">'+(live?'<p><span class="live">● LIVE NOW</span></p><a class="btn pri full big2" href="'+WEB+'" target="_blank" rel="noopener">Join the live session</a>':'<div class="k">Next session</div><p style="margin:0"><b>'+(ns?esc(when(ns)):'See the webinar page')+'</b></p><div class="cdn" id="cdn"></div><a class="btn pri full big2" style="margin-top:8px" href="'+WEB+'#signup" target="_blank" rel="noopener">Save my free seat</a><p class="sm mut" style="margin:10px 0 0">Signing up takes 30 seconds: your name, your email, and the session you want. You get a confirmation email and can add it to your calendar with one tap.</p>')+'</section>';
+ h+='<section class="card"><h3>What you will learn</h3><ol class="steps"><li>How organs are recovered and preserved, and why hours matter.</li><li>How offers can be declined on a patient\'s behalf, and what to ask.</li><li>The waiting time rules that quietly cost people years.</li><li>Coverage and disability rules that start earlier than most people realize.</li></ol></section>';
+ h+='<section class="card"><div class="k">Podcast</div><h3>The Cold Ischemia Foundation Podcast</h3><p class="mut">Candid conversations about what really happens behind the scenes, and what you can do about it.</p><a class="btn spot full big2" href="'+SPOT+'" target="_blank" rel="noopener">▶ Listen on Spotify</a><p class="sm mut" style="margin:10px 0 0">Opens the Spotify app if you have it, or Spotify in your browser. Tap Follow to get new episodes.</p></section>';
+ return h};
+var cdTimer=null;
+B.watch=function(){var el=$("#cdn"),ns=nextSession();if(!el||!ns)return;function tick(){var s=Math.max(0,Math.floor((ns-Date.now())/1000));var d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);el.innerHTML=[[d,"days"],[hh,"hours"],[m,"min"]].map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join("")}tick();clearInterval(cdTimer);cdTimer=setInterval(function(){if(cur!=="watch")return clearInterval(cdTimer);tick()},15000)};
 
 /* rights */
 function ruleCard(r){return '<details class="card rule" id="r-'+r.id+'"><summary><span><b>'+esc(r.t)+'</b><span class="sm mut" style="display:block">'+esc(r.src)+'</span></span></summary><p style="margin-top:10px">'+esc(r.x)+'</p><div class="k" style="margin-top:8px">What to say</div><div class="say">'+esc(r.say)+'</div><p class="sm mut">Who enforces it: '+esc(r.who)+'</p><div class="btns"><button class="btn" data-copy="'+r.id+'">Copy what to say</button><a class="btn" href="'+esc(r.u)+'" target="_blank" rel="noopener">Read the source</a>'+(r.tool?'<a class="btn" href="'+esc(r.tool[1])+'" target="_blank" rel="noopener">'+esc(r.tool[0])+'</a>':'')+'</div></details>'}
