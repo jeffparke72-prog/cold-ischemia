@@ -99,7 +99,9 @@
     var on = !!reg; $('regForm').hidden = on; $('regDone').hidden = !on;
     if (on) {
       $('regName').textContent = reg.name.split(' ')[0];
-      $('regWhen').textContent = reg.session ? when(reg.session) : 'whenever suits you. A new session starts every ' + CFG.encoreEvery + ' minutes';
+      // A seat saved under an earlier schedule (an encore time, or "whenever") moves to the next live session.
+      if (!reg.session || CFG.sessions.indexOf(reg.session) < 0 || sessionWindow(reg.session)[1] < Date.now()) { var nx = nextSession(Date.now()); if (nx) { reg.session = nx; store.set('reg', reg); } }
+      $('regWhen').textContent = reg.session ? when(reg.session) + (CFG.scheduleText ? ' (we go live ' + CFG.scheduleText.replace(' · ', ' at ') + ')' : '') : (CFG.scheduleText || 'the next session');
       $('gcal').href = gcal(reg.session || nextSession(Date.now()));
       ['qName', 'qEmail'].forEach(function (id, i) { if ($(id) && !$(id).value) $(id).value = i ? reg.email : reg.name; });
     }
