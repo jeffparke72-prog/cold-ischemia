@@ -74,6 +74,8 @@
     var nx = nextEncores(now, 1)[0]; if (nx && Date.parse(nx) - now <= (CFG.encoreEvery - CFG.joinMinutes) * 60000) return nx;
     return null;
   }
+  function topic(iso) { return (CFG.topics && iso && CFG.topics[iso]) || null; }
+  function topicName(iso) { var t = topic(iso); return t ? t.title : ''; }
   function nextSession(now) { var c = [], p; for (var i = 0; i < CFG.sessions.length; i++) if (Date.parse(CFG.sessions[i]) > now) { c.push(CFG.sessions[i]); break; } var e = nextEncores(now, 1)[0]; if (e) c.push(e); c.sort(function (a, b) { return Date.parse(a) - Date.parse(b); }); return c[0] || null; }
 
   Promise.all([fetch('webinar/script.json').then(function (r) { return r.json(); }), fetch('webinar/audio/manifest.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })]).then(function (res) {
@@ -89,7 +91,7 @@
   }
   function renderSessions() {
     var now = Date.now(), first = true, prem = CFG.sessions.filter(function (iso) { return sessionWindow(iso)[1] >= now; }).slice(0, 6), enc = nextEncores(now, 3);
-    function opt(iso, tag) { var chk = first && !(first = false); return '<label class="sess"><input type="radio" name="sess" value="' + iso + '"' + (chk ? ' checked' : '') + '><span><b>' + esc(when(iso, { weekday: 'short', month: 'short', day: 'numeric' })) + '</b>' + esc(when(iso, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })) + (tag ? ' · ' + tag : '') + '</span></label>'; }
+    function opt(iso, tag) { var chk = first && !(first = false); return '<label class="sess"><input type="radio" name="sess" value="' + iso + '"' + (chk ? ' checked' : '') + '><span><b>' + esc(when(iso, { weekday: 'short', month: 'short', day: 'numeric' })) + '</b>' + esc(when(iso, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })) + (tag ? ' · ' + tag : '') + (topicName(iso) ? '<i class="stitle">' + (topic(iso).type !== 'Regular' ? '<em>' + esc(topic(iso).type) + '</em> ' : '') + esc(topicName(iso)) + '</i>' : '') + '</span></label>'; }
     var all = prem.map(function (iso) { return [iso, CFG.encoreEvery ? 'premiere' : '']; }).concat(enc.map(function (iso) { return [iso, 'encore']; })).sort(function (a, b) { return Date.parse(a[0]) - Date.parse(b[0]); });
     var h = all.map(function (x) { return opt(x[0], x[1]); }).join('');
     if (CFG.encoreEvery) h += '<label class="sess"><input type="radio" name="sess" value=""' + (first ? ' checked' : '') + '><span><b>Whenever suits me</b>A new session starts every ' + CFG.encoreEvery + ' minutes</span></label>';
@@ -101,7 +103,7 @@
       $('regName').textContent = reg.name.split(' ')[0];
       // A seat saved under an earlier schedule (an encore time, or "whenever") moves to the next live session.
       if (!reg.session || CFG.sessions.indexOf(reg.session) < 0 || sessionWindow(reg.session)[1] < Date.now()) { var nx = nextSession(Date.now()); if (nx) { reg.session = nx; store.set('reg', reg); } }
-      $('regWhen').textContent = reg.session ? when(reg.session) + (CFG.scheduleText ? ' (we go live ' + CFG.scheduleText.replace(' · ', ' at ') + ')' : '') : (CFG.scheduleText || 'the next session');
+      $('regWhen').textContent = reg.session ? (topicName(reg.session) ? '“' + topicName(reg.session) + '”, ' : '') + when(reg.session) + (CFG.scheduleText ? ' (we go live ' + CFG.scheduleText.replace(' · ', ' at ') + ')' : '') : (CFG.scheduleText || 'the next session');
       $('gcal').href = gcal(reg.session || nextSession(Date.now()));
       ['qName', 'qEmail'].forEach(function (id, i) { if ($(id) && !$(id).value) $(id).value = i ? reg.email : reg.name; });
     }
@@ -110,13 +112,13 @@
     if (!iso) return '#';
     var s = new Date(iso), e = new Date(s.getTime() + 3600000); // calendar holds the full 8 to 9 PM hour
     var f = function (d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
-    return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent('The Cold Window · Cold Ischemia Foundation webinar') + '&dates=' + f(s) + '/' + f(e) + '&details=' + encodeURIComponent('Join at ' + CFG.url) + '&location=' + encodeURIComponent(CFG.url);
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent((topicName(iso) ? topicName(iso) + ' · ' : '') + 'Cold Ischemia Foundation webinar') + '&dates=' + f(s) + '/' + f(e) + '&details=' + encodeURIComponent('Join at ' + CFG.url) + '&location=' + encodeURIComponent(CFG.url);
   }
   $('icsBtn').onclick = function () {
     var iso = (reg && reg.session) || nextSession(Date.now()); if (!iso) return;
     var s = new Date(iso), e = new Date(s.getTime() + 3600000), f = function (d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
     var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Cold Ischemia Foundation//Webinar//EN', 'BEGIN:VEVENT', 'UID:' + f(s) + '@coldischemia.foundation', 'DTSTAMP:' + f(new Date()), 'DTSTART:' + f(s), 'DTEND:' + f(e),
-      'SUMMARY:The Cold Window · Cold Ischemia Foundation webinar', 'DESCRIPTION:Join at ' + CFG.url, 'URL:' + CFG.url, 'BEGIN:VALARM', 'TRIGGER:-PT30M', 'ACTION:DISPLAY', 'DESCRIPTION:The Cold Window starts in 30 minutes', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+      'SUMMARY:' + (topicName(iso) ? topicName(iso).replace(/([,;])/g, '\\$1') + ' · ' : '') + 'Cold Ischemia Foundation webinar', 'DESCRIPTION:Join at ' + CFG.url, 'URL:' + CFG.url, 'BEGIN:VALARM', 'TRIGGER:-PT30M', 'ACTION:DISPLAY', 'DESCRIPTION:The Cold Ischemia Foundation webinar starts in 30 minutes', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })); a.download = 'the-cold-window.ics'; document.body.appendChild(a); a.click(); a.remove();
   };
   $('regForm').onsubmit = function (e) {
@@ -136,13 +138,13 @@
     $('liveBanner').hidden = !cur;
     if (cur) {
       $('liveTitle').textContent = live ? 'Live now' : 'Next session starts at ' + when(cur, { hour: 'numeric', minute: '2-digit' });
-      $('liveSub').textContent = live ? 'Session started ' + when(cur, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }) + '. You\'ll join where it is right now.' : 'The doors are open. It begins at ' + when(cur, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }) + '.';
+      $('liveSub').textContent = (topicName(cur) ? topicName(cur) + ' · ' : '') + (live ? 'Session started ' + when(cur, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }) + '. You\'ll join where it is right now.' : 'The doors are open. It begins at ' + when(cur, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }) + '.');
       $('joinBtn').textContent = live ? '▶ Join live' : 'Enter the room';
     }
     var target = nxt && (!cur || nxt !== cur) ? nxt : null;
     if (!cur && target) {
       var ms = new Date(target).getTime() - now, d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3);
-      $('cdWhen').textContent = when(target);
+      $('cdWhen').textContent = when(target) + (topicName(target) ? ' · ' + topicName(target) : '');
       $('cd').innerHTML = [[d, 'days'], [h, 'hours'], [m, 'min'], [s, 'sec']].map(function (x) { return '<div><b>' + String(x[0]).padStart(2, '0') + '</b><span>' + x[1] + '</span></div>'; }).join('');
       $('countdown').hidden = false;
     } else $('countdown').hidden = true;

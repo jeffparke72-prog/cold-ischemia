@@ -232,6 +232,12 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
 .prevbar{background:var(--teal);color:#fff;text-align:center;padding:8px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
 @media (max-width:980px){.regbox .row,.volf .row,.askp .row,.volf .chk{grid-template-columns:1fr}.cd div{min-width:0;flex:1}.cd b{font-size:28px}.askp{right:6px;bottom:6px}}
 
+.sched{padding:56px 0 24px}.sched h2{font-family:var(--head);font-size:clamp(30px,4vw,44px);margin:8px 0 6px}.sched .smo{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal2);margin:30px 0 10px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.sgrid{display:grid;gap:10px}.srow{display:grid;grid-template-columns:74px 1fr;gap:16px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--ink2)}.srow .sd{text-align:center;border-right:1px solid var(--line);padding-right:12px}.srow .sd b{display:block;font-family:var(--head);font-size:34px;line-height:1;color:var(--gold)}.srow .sd span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.srow .sk{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}.srow h4{font-family:var(--head);font-size:21px;line-height:1.2;margin:4px 0 6px}.srow p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+.srow.nxt{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}.srow.nxt .sk{color:var(--gold)}.srow.hol{background:linear-gradient(120deg,rgba(201,168,76,.14),var(--ink2) 60%)}.srow.hol .sk{color:var(--gold)}.srow.past{opacity:.45}
+.sess .stitle{display:block;font-style:normal;color:var(--txt);font-size:14px;margin-top:3px;line-height:1.3}.sess .stitle em{font-style:normal;color:var(--gold);font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:560px){.srow{grid-template-columns:56px 1fr;gap:12px;padding:14px}.srow .sd b{font-size:28px}}
 </style>
 </head>
 <body>
@@ -247,7 +253,7 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
    <div class="k">The Cold Ischemia Foundation's inaugural webinar · Free</div>
    <h1>The Cold <em>Window.</em></h1>
    <p class="lede">What really happens between a donor's last heartbeat and a patient's new beginning, and the rules, rights and hidden doors that can make your own road easier. Presented by Jeff A. Parke. Ask questions while it plays and get answers back.</p>
-   <div class="facts"><span class="fact" id="runtime">About an hour</span><span class="fact" id="runtime2">Tuesdays &amp; Thursdays · 8 PM Eastern</span><span class="fact">Live questions</span><span class="fact">Your own action plan</span><span class="fact">Sources on every slide</span></div>
+   <div class="facts"><span class="fact" id="runtime">About an hour</span><span class="fact" id="runtime2">Tuesdays &amp; Thursdays · 8 PM Eastern</span><a class="fact" href="#schedule" style="text-decoration:none">See the full schedule ↓</a><span class="fact">Live questions</span><span class="fact">Your own action plan</span><span class="fact">Sources on every slide</span></div>
    <div class="cdw" id="countdown" hidden><div class="k">Next session · <span id="cdWhen"></span></div><div class="cd" id="cd"></div></div>
    <div class="regbox" id="signup" style="scroll-margin-top:90px">
     <form id="regForm" novalidate>
@@ -280,6 +286,24 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
   <div><b>Your own plan</b>Add any tip to your action plan as you watch, and we'll email it to you at the end.</div>
  </div>
 </section>
+<section id="schedule" class="wrap sched" style="scroll-margin-top:90px">
+ <div class="k">Every Tuesday and Thursday · 8:00 to 9:00 PM Eastern</div>
+ <h2>Session schedule</h2>
+ <p class="mut">Each session has its own topic, including Christmas Eve and New Year's Eve. Pick any session in the sign-up box above, and come back to this page a few minutes before 8 PM Eastern.</p>
+ <div id="schedList"></div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded',function(){var L=window.CW_SCHEDULE||[],el=document.getElementById('schedList');if(!el||!L.length)return;
+ var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'}),next=null,h='',mo='';
+ function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+ L.forEach(function(x){if(!next&&x.date>=today)next=x.date;});
+ L.forEach(function(x){var p=x.date.split('-'),d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12)),m=d.toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'});
+  if(m!==mo){h+=(mo?'</div>':'')+'<h3 class="smo">'+m+'</h3><div class="sgrid">';mo=m;}
+  var cls='srow'+(x.date<today?' past':'')+(x.date===next?' nxt':'')+(x.type!=='Regular'?' hol':'');
+  h+='<article class="'+cls+'"><div class="sd"><b>'+d.toLocaleDateString('en-US',{day:'numeric',timeZone:'UTC'})+'</b><span>'+d.toLocaleDateString('en-US',{weekday:'short',month:'short',timeZone:'UTC'})+'</span></div><div><div class="sk">'+(x.date===next?'Next session · ':'')+(x.type!=='Regular'?esc(x.type)+' · ':'')+'8:00–9:00 PM ET</div><h4>'+esc(x.title)+'</h4><p>'+esc(x.desc)+'</p></div></article>';});
+ el.innerHTML=h+'</div>';});
+</script>
+
 
 <section id="player" aria-label="Webinar player">
  <div class="lv" style="display:flex;align-items:center;gap:12px;margin-bottom:8px"><span class="livebadge">● Live</span><span class="nowl">Now: <span id="nowLabel"></span></span></div>
@@ -325,6 +349,7 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
 <footer class="wrap foot">Cold Ischemia Foundation · Ellenton, Florida · No pharmaceutical or industry funding · Educational information, not medical or legal advice. The presenter is an animated likeness of Jeff A. Parke and the narration is a synthetic voice. Sources are listed on each slide. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></footer>
 
 <audio id="au" preload="auto"></audio>
+<script src="webinar/schedule.js?v=20261215"></script>
 <script>
 window.CW_CONFIG = {
   url: "https://coldischemia.foundation/webinar.html",
@@ -347,13 +372,14 @@ window.CW_CONFIG = {
  function at(y,m,d){var t=Date.UTC(y,m,d,W.hour+5,W.minute);return t-(nyHour(t)-W.hour)*3600000;}
  var now=new Date(),y=now.getUTCFullYear(),m=now.getUTCMonth(),d=now.getUTCDate()-7,out=[];
  for(var i=0;i<(W.weeksAhead+1)*7;i++){var c=new Date(Date.UTC(y,m,d+i));if(W.days.indexOf(c.getUTCDay())>=0)out.push(new Date(at(c.getUTCFullYear(),c.getUTCMonth(),c.getUTCDate())).toISOString().replace('.000',''));}
- CW_CONFIG.sessions=out;})();
+ var tp={};(window.CW_SCHEDULE||[]).forEach(function(x){var p=x.date.split('-');var iso=new Date(at(+p[0],+p[1]-1,+p[2])).toISOString().replace('.000','');tp[iso]=x;if(out.indexOf(iso)<0)out.push(iso);});
+ out.sort();CW_CONFIG.sessions=out;CW_CONFIG.topics=tp;})();
 // Rehearsal: webinar.html?testlive=5 simulates a session that started 5 minutes ago (negative = starts in the future).
 (function(){var t=new URLSearchParams(location.search).get('testlive');if(t!==null&&!isNaN(+t)){CW_CONFIG.sessions=[new Date(Date.now()-t*60000).toISOString()];CW_CONFIG.encoreEvery=0;}})();
 </script>
 <script src="webinar/presenter.js"></script>
 <script src="webinar/visuals.js"></script>
 <script src="webinar/kb.js"></script>
-<script src="webinar/player.js?v=20261213b"></script>
+<script src="webinar/player.js?v=20261215"></script>
 </body>
 </html>
