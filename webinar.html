@@ -238,6 +238,7 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
 .srow.nxt{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}.srow.nxt .sk{color:var(--gold)}.srow.hol{background:linear-gradient(120deg,rgba(201,168,76,.14),var(--ink2) 60%)}.srow.hol .sk{color:var(--gold)}.srow.past{opacity:.45}
 .sess .stitle{display:block;font-style:normal;color:var(--txt);font-size:14px;margin-top:3px;line-height:1.3}.sess .stitle em{font-style:normal;color:var(--gold);font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:560px){.srow{grid-template-columns:56px 1fr;gap:12px;padding:14px}.srow .sd b{font-size:28px}}
+.hero h1.ep{font-size:clamp(34px,4.6vw,58px);line-height:1.05}.hero h1.ep em{display:block;font-size:.62em;line-height:1.15;margin-top:8px}
 </style>
 </head>
 <body>
@@ -286,23 +287,6 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
   <div><b>Your own plan</b>Add any tip to your action plan as you watch, and we'll email it to you at the end.</div>
  </div>
 </section>
-<section id="schedule" class="wrap sched" style="scroll-margin-top:90px">
- <div class="k">Every Tuesday and Thursday · 8:00 to 9:00 PM Eastern</div>
- <h2>Session schedule</h2>
- <p class="mut">Each session has its own topic, including Christmas Eve and New Year's Eve. Pick any session in the sign-up box above, and come back to this page a few minutes before 8 PM Eastern.</p>
- <div id="schedList"></div>
-</section>
-<script>
-document.addEventListener('DOMContentLoaded',function(){var L=window.CW_SCHEDULE||[],el=document.getElementById('schedList');if(!el||!L.length)return;
- var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'}),next=null,h='',mo='';
- function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
- L.forEach(function(x){if(!next&&x.date>=today)next=x.date;});
- L.forEach(function(x){var p=x.date.split('-'),d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12)),m=d.toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'});
-  if(m!==mo){h+=(mo?'</div>':'')+'<h3 class="smo">'+m+'</h3><div class="sgrid">';mo=m;}
-  var cls='srow'+(x.date<today?' past':'')+(x.date===next?' nxt':'')+(x.type!=='Regular'?' hol':'');
-  h+='<article class="'+cls+'"><div class="sd"><b>'+d.toLocaleDateString('en-US',{day:'numeric',timeZone:'UTC'})+'</b><span>'+d.toLocaleDateString('en-US',{weekday:'short',month:'short',timeZone:'UTC'})+'</span></div><div><div class="sk">'+(x.date===next?'Next session · ':'')+(x.type!=='Regular'?esc(x.type)+' · ':'')+'8:00–9:00 PM ET</div><h4>'+esc(x.title)+'</h4><p>'+esc(x.desc)+'</p></div></article>';});
- el.innerHTML=h+'</div>';});
-</script>
 
 
 <section id="player" aria-label="Webinar player">
@@ -336,6 +320,24 @@ document.addEventListener('DOMContentLoaded',function(){var L=window.CW_SCHEDULE
  <div class="chips dm" id="chips"></div>
  <div class="drawer" id="drawer"></div>
 </section>
+<section id="schedule" class="wrap sched" style="scroll-margin-top:90px">
+ <div class="k">Every Tuesday and Thursday · 8:00 to 9:00 PM Eastern</div>
+ <h2>Session schedule</h2>
+ <p class="mut">Each session has its own topic, including Christmas Eve and New Year's Eve. Pick any session in the sign-up box above, and come back to this page a few minutes before 8 PM Eastern.</p>
+ <div id="schedList"></div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded',function(){var L=window.CW_SCHEDULE||[],el=document.getElementById('schedList');if(!el||!L.length)return;
+ var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'}),next=null,h='',mo='';
+ function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+ L.forEach(function(x){if(!next&&x.date>=today)next=x.date;});
+ L.forEach(function(x){var p=x.date.split('-'),d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12)),m=d.toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'});
+  if(m!==mo){h+=(mo?'</div>':'')+'<h3 class="smo">'+m+'</h3><div class="sgrid">';mo=m;}
+  var cls='srow'+(x.date<today?' past':'')+(x.date===next?' nxt':'')+(x.type!=='Regular'?' hol':'');
+  h+='<article class="'+cls+'"><div class="sd"><b>'+d.toLocaleDateString('en-US',{day:'numeric',timeZone:'UTC'})+'</b><span>'+d.toLocaleDateString('en-US',{weekday:'short',month:'short',timeZone:'UTC'})+'</span></div><div><div class="sk">'+(x.date===next?'Next session · ':'')+(x.type!=='Regular'?esc(x.type)+' · ':'')+'8:00–9:00 PM ET</div><h4>'+esc(x.title)+'</h4><p>'+esc(x.desc)+'</p></div></article>';});
+ el.innerHTML=h+'</div>';});
+</script>
+
 
 <div class="askp" id="askPanel" role="dialog" aria-label="Ask a question">
  <button class="btn sm" id="askClose" style="float:right;min-height:32px;padding:4px 10px">Close</button>
@@ -349,7 +351,7 @@ document.addEventListener('DOMContentLoaded',function(){var L=window.CW_SCHEDULE
 <footer class="wrap foot">Cold Ischemia Foundation · Ellenton, Florida · No pharmaceutical or industry funding · Educational information, not medical or legal advice. The presenter is an animated likeness of Jeff A. Parke and the narration is a synthetic voice. Sources are listed on each slide. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></footer>
 
 <audio id="au" preload="auto"></audio>
-<script src="webinar/schedule.js?v=20261215"></script>
+<script src="webinar/schedule.js?v=20261215b"></script>
 <script>
 window.CW_CONFIG = {
   url: "https://coldischemia.foundation/webinar.html",
@@ -380,6 +382,6 @@ window.CW_CONFIG = {
 <script src="webinar/presenter.js"></script>
 <script src="webinar/visuals.js"></script>
 <script src="webinar/kb.js"></script>
-<script src="webinar/player.js?v=20261215"></script>
+<script src="webinar/player.js?v=20261215b"></script>
 </body>
 </html>

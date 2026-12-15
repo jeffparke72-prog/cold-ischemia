@@ -15,11 +15,22 @@
   var params = new URLSearchParams(location.search);
   var PREVIEW = params.get('preview') === '1';
   var S, M = {}, flat = [], plan = [], total = 0;
-  var reg = store.get('reg', null), state = store.get('state', { idx: 0, seen: {}, answers: {}, tips: {}, polls: {}, plan: {} });
+  /* Each scheduled session can have its own episode in webinar/episodes/<date>/. Pick the session in progress
+     (or about to start), otherwise the next one; ?ep=YYYY-MM-DD forces one. Sessions without an episode play the default program. */
+  var EP = (function () {
+    var f = params.get('ep'); if (f && /^\d{4}-\d{2}-\d{2}$/.test(f)) return f;
+    var now = Date.now(), L = CFG.sessions || [], pick = null;
+    for (var i = 0; i < L.length; i++) { var t = Date.parse(L[i]); if (now < t + 90 * 60000) { pick = L[i]; break; } }
+    var tp = pick && CFG.topics && CFG.topics[pick];
+    return tp && tp.ep ? tp.date : '';
+  })();
+  var BASE = EP ? 'webinar/episodes/' + EP + '/' : 'webinar/';
+  var SKEY = 'state' + (EP ? '_' + EP : '');
+  var reg = store.get('reg', null), state = store.get(SKEY, { idx: 0, seen: {}, answers: {}, tips: {}, polls: {}, plan: {} });
   var mode = 'idle', idx = -1, playing = false, raf = 0, speed = 1, cc = true, vis = null, liveSession = null;
   var au = $('au');
   var pres = new CIFPresenter($('pv'), 'webinar/presenter.jpg');
-  function save() { store.set('state', state); }
+  function save() { store.set(SKEY, state); }
 
   // Works with the site's existing forms backend (cif-forms-apps-script.gs) with no redeploy:
   // questions use the "question" form, everything else the contact form. The backend emails Jeff (reply-to the viewer)
@@ -78,12 +89,21 @@
   function topicName(iso) { var t = topic(iso); return t ? t.title : ''; }
   function nextSession(now) { var c = [], p; for (var i = 0; i < CFG.sessions.length; i++) if (Date.parse(CFG.sessions[i]) > now) { c.push(CFG.sessions[i]); break; } var e = nextEncores(now, 1)[0]; if (e) c.push(e); c.sort(function (a, b) { return Date.parse(a) - Date.parse(b); }); return c[0] || null; }
 
-  Promise.all([fetch('webinar/script.json').then(function (r) { return r.json(); }), fetch('webinar/audio/manifest.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })]).then(function (res) {
+  Promise.all([fetch(BASE + 'script.json').then(function (r) { return r.json(); }), fetch(BASE + 'audio/manifest.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })]).then(function (res) {
     S = res[0]; M = res[1]; build(); initPage();
   });
 
   /* ---------- landing ---------- */
   function initPage() {
+    if (EP && S.title) {
+      var hk = document.querySelector('.hero .k'), h1 = document.querySelector('.hero h1'), le = document.querySelector('.hero .lede');
+      var d = EP.split('-'), dl = new Date(Date.UTC(+d[0], +d[1] - 1, +d[2], 12)).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
+      if (hk) hk.textContent = 'This session \u00b7 ' + dl + ' \u00b7 8 PM Eastern \u00b7 Free';
+      if (h1) { var tt = S.title.split(':'); h1.innerHTML = esc(tt[0]) + (tt[1] ? ':<em>' + esc(tt.slice(1).join(':')) + '</em>' : ''); h1.classList.add('ep'); }
+      if (le && S.subtitle) le.textContent = S.subtitle + '. Presented by Jeff A. Parke. Ask questions while it plays and get answers back.';
+      var wy = document.querySelector('.whatyou');
+      if (wy && S.learn) wy.innerHTML = S.learn.map(function (x) { return '<div><b>' + esc(x[0]) + '</b>' + esc(x[1]) + '</div>'; }).join('');
+    }
     $('runtime').textContent = 'About ' + Math.round(total / 60) + ' minutes';
     renderSessions(); renderRegistered(); tickLanding(); setInterval(tickLanding, 1000);
     buildChips();
@@ -163,7 +183,7 @@
     mode = 'live'; liveSession = iso; enterPlayer(); document.body.classList.add('live');
     if (!reg) $('lateReg').hidden = false;
     // unlock audio on this user gesture
-    try { au.src = 'webinar/audio/' + flat[0].id + '.mp3'; au.play().then(function () { au.pause(); }).catch(function () {}); } catch (e) {}
+    try { au.src = BASE + 'audio/' + flat[0].id + '.mp3'; au.play().then(function () { au.pause(); }).catch(function () {}); } catch (e) {}
     playing = true; syncLive(true); tick();
     clearInterval(startLive.t); startLive.t = setInterval(function () { syncLive(false); }, 1000);
   }
@@ -233,7 +253,7 @@
     capPlan = ss.map(function (s) { var st = acc; acc += (s.length / tl) * (sc.d - 0.5); return { t: st, s: s }; });
     $('cap').textContent = ''; markChips();
     $('nowLabel').textContent = sc.ct;
-    if (M[sc.id]) { au.src = 'webinar/audio/' + sc.id + '.mp3'; au.playbackRate = mode === 'live' ? 1 : speed; } else au.removeAttribute('src');
+    if (M[sc.id]) { au.src = BASE + 'audio/' + sc.id + '.mp3'; au.playbackRate = mode === 'live' ? 1 : speed; } else au.removeAttribute('src');
   }
   function togglePlan(id) {
     if (state.plan[id]) delete state.plan[id]; else state.plan[id] = 1; save();
@@ -364,7 +384,7 @@
       '<a class="kitc" href="kidney-transplant-centers.html" target="_blank" rel="noopener"><span class="k">Free</span><b>Programs by state</b><p>Every kidney program in your state, with phone numbers, so you can compare evaluation times and list in more than one place.</p><span class="go">Open the directory →</span></a>' +
       '<a class="kitc" href="living-donor-guide.html" target="_blank" rel="noopener"><span class="k">Free</span><b>Living donor guide</b><p>What a donor goes through, what is covered, and how to share your need without asking anyone directly.</p><span class="go">Get the guide →</span></a>' +
       '<a class="kitc" href="opo-directory.html" target="_blank" rel="noopener"><span class="k">Free</span><b>Your procurement organization</b><p>Find the OPO that serves your area, its performance tier, and who to contact.</p><span class="go">Find your OPO →</span></a>' +
-      (o && o.enabled ? '<a class="kitc" href="' + esc(o.href) + '" target="_blank" rel="noopener"><span class="k">The tool behind tonight\'s method</span><b>The Kidney Clock</b><p>Does Maria\'s backward-plan math from your own labs every time new results arrive, and adds your risk score, ready-to-send letters and a waiting-time file.</p><span class="go">See how it works →</span></a>' : '') +
+      (o && o.enabled ? '<a class="kitc" href="' + esc(o.href) + '" target="_blank" rel="noopener"><span class="k">' + esc(o.kicker || 'The tool behind tonight\'s method') + '</span><b>The Kidney Clock</b><p>' + esc(o.text || 'Does Maria\'s backward-plan math from your own labs every time new results arrive, and adds your risk score, ready-to-send letters and a waiting-time file.') + '</p><span class="go">See how it works →</span></a>' : '') +
       '</div></div>' +
       '<form class="volf" id="volForm"><h3>Stand with us</h3><p class="mut">The Foundation runs on people who refuse to look away. Tell us how you\'d like to help, and Jeff will reach out personally.</p>' +
       '<div class="row"><input id="vName" placeholder="Your name" value="' + esc(reg ? reg.name : '') + '" required><input id="vEmail" type="email" placeholder="Email" value="' + esc(reg ? reg.email : '') + '" required></div>' +

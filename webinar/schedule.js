@@ -4,7 +4,8 @@ window.CW_SCHEDULE = [
 "date": "2026-12-17",
 "title": "Parked: The Inactive List Nobody Tells You About",
 "desc": "Patients placed on inactive waitlist status without clear notice, reason, or path back, while offers pass them by. What inactive really means and the written questions that force an answer.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2026-12-22",
@@ -16,7 +17,8 @@ window.CW_SCHEDULE = [
 "date": "2026-12-24",
 "title": "Still Here: A Christmas Eve Hour for Patients and Care Partners",
 "desc": "A quiet, warm hour of reflection: the choices made this year, where the health system failed individual patients and care partners, and where it held them up. Resilience and determination through Freud, Pavlov, and Skinner. Dedicated to everyone still standing.",
-"type": "Holiday special"
+"type": "Holiday special",
+"ep": true
 },
 {
 "date": "2026-12-29",
@@ -28,7 +30,8 @@ window.CW_SCHEDULE = [
 "date": "2026-12-31",
 "title": "The Year Ahead Is Ours: Motivation, Self-Reflection, and the Individual Patient",
 "desc": "Closing the year together and opening the next: how individual patients and care partners make a real difference inside a system blindsided by metrics and averages. Practical psychology and a positive outlook for the year ahead.",
-"type": "Holiday special"
+"type": "Holiday special",
+"ep": true
 },
 {
 "date": "2027-01-05",

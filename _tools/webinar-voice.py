@@ -19,6 +19,10 @@ W = os.path.join(ROOT, 'webinar')
 OUT = os.path.join(W, 'audio')
 SPEED, FPS, GAP = 0.9, 25, 0.42
 MD = sys.argv[1] if len(sys.argv) > 1 else '/tmp/kk'
+EP = sys.argv[2] if len(sys.argv) > 2 else ''   # episode date folder under webinar/episodes, e.g. 2026-12-17
+if EP:
+    W = os.path.join(W, 'episodes', EP)
+    OUT = os.path.join(W, 'audio')
 
 SAY = [
     (r'\bOPTN\b', 'O P T N'), (r'\bBHOC\b', 'B H O C'), (r'\bESRD\b', 'E S R D'), (r'\bCMS\b', 'C M S'),
@@ -28,7 +32,7 @@ SAY = [
     (r'\bCFR\b', 'C F R'), (r'\bDCD\b', 'D C D'), (r'\bNRP\b', 'N R P'), (r'\bKDPI\b', 'K D P I'),
     (r'\bOPOs\b', 'O P Os'), (r'\bOPO\b', 'O P O'), (r'srtr\.org', 'S R T R dot org'), (r'\bSRTR\b', 'S R T R'),
     (r'OPTNComplaints@hrsa\.gov', 'O P T N complaints at hersa dot gov'),
-    (r'\bKCER\b', 'K C E R'), (r'Part B-ID', 'Part B I D'), (r'\bSHIP\b', 'Ship'), (r'\bESRD Network 7\b', 'E S R D Network seven'),
+    (r'\bIOTA\b', 'eye oh tuh'), (r'\bKCER\b', 'K C E R'), (r'Part B-ID', 'Part B I D'), (r'\bSHIP\b', 'Ship'), (r'\bESRD Network 7\b', 'E S R D Network seven'),
 ]
 def spoken(t):
     for a, b in SAY: t = re.sub(a, b, t)
