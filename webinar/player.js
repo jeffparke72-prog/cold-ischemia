@@ -95,6 +95,7 @@
 
   /* ---------- landing ---------- */
   function initPage() {
+    if (EP) { var pn = $('pname'); if (pn) pn.innerHTML = '<b>The Cold Window</b><span>Cold Ischemia Foundation</span>'; }
     if (EP && S.title) {
       var hk = document.querySelector('.hero .k'), h1 = document.querySelector('.hero h1'), le = document.querySelector('.hero .lede');
       var d = EP.split('-'), dl = new Date(Date.UTC(+d[0], +d[1] - 1, +d[2], 12)).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -320,6 +321,13 @@
       var m = M[sc.id] && M[sc.id].m, o = 0, speaking = playing && t < sc.d && !au.paused;
       if (m && speaking) o = +(m[Math.floor(au.currentTime * 25)] || 0) / 9;
       pres.setLevel(Math.pow(o, 0.85), speaking);
+      if (EP) {
+        var fem = (sc.voice || S.voice) === 'af_heart', sd = document.querySelector('.side');
+        sd.classList.add('vc'); sd.classList.toggle('vm', !fem);
+        var vl = fem ? 'Teaching voice' : 'Second voice'; if ($('vlab').textContent !== vl) $('vlab').textContent = vl;
+        var bars = $('vbars').children, lv = speaking ? Math.pow(o, 0.8) : 0;
+        for (var bi = 0; bi < bars.length; bi++) { var w = 0.35 + 0.65 * Math.abs(Math.sin(bi * 1.7 + performance.now() / 160)); bars[bi].style.height = (8 + 80 * lv * w) + 'px'; }
+      }
       var pos = mode === 'live' ? Math.max(0, liveT()) : sc.t0 + Math.min(t, sc.d);
       $('progI').style.width = Math.min(100, pos / total * 100) + '%';
       $('time').textContent = fmt(pos) + ' / ' + fmt(total);

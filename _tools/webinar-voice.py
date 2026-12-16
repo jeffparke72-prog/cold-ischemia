@@ -24,6 +24,8 @@ if EP:
     OUT = os.path.join(W, 'audio')
 
 SAY = [
+    (r'https?://(?:www\.)?coldischemia\.foundation/webinar/?', 'coldischemia dot foundation, slash webinar'), (r'https?://(?:www\.)?coldischemia\.foundation/?', 'coldischemia dot foundation'),
+    (r'https?://(?:www\.)?', ''),
     (r'(\d)\s?%', r'\1 percent'), (r'\b1-(\d)(\d)(\d)-(\d)(\d)(\d)-(\d)(\d)(\d)(\d)\b', r'one, \1 \2 \3, \4 \5 \6, \7 \8 \9 \10'),
     (r'1-866-OPTN-411', 'one, eight six six, O P T N, four one one'), (r'\bU\.S\.', 'U.S'), (r'\bet al\b\.?', 'and colleagues'),
     (r'(\d)\s?–\s?(\d)', r'\1 to \2'), (r'\bvs\.', 'versus'), (r'\be\.g\.', 'for example'), (r'\bi\.e\.', 'that is'),
@@ -63,7 +65,7 @@ def needs(ep_dir):
     mp = os.path.join(ep_dir, 'audio', 'manifest.json'); man = json.load(open(mp)) if os.path.exists(mp) else {}
     for ch in S['chapters']:
         for sc in ch['scenes']:
-            h = hashlib.sha1((voice + str(SPEED) + spoken(sc['say'])).encode()).hexdigest()[:12]
+            h = hashlib.sha1((sc.get('voice', voice) + str(SPEED) + spoken(sc['say'])).encode()).hexdigest()[:12]
             if man.get(sc['id'], {}).get('h') != h or not os.path.exists(os.path.join(ep_dir, 'audio', sc['id'] + '.mp3')):
                 return True
     return False
@@ -80,13 +82,14 @@ def main():
     for ch in S['chapters']:
         for sc in ch['scenes']:
             text = spoken(sc['say'])
-            h = hashlib.sha1((voice + str(SPEED) + text).encode()).hexdigest()[:12]
+            vv = sc.get('voice', voice)
+            h = hashlib.sha1((vv + str(SPEED) + text).encode()).hexdigest()[:12]
             f = os.path.join(OUT, sc['id'] + '.mp3')
             if man.get(sc['id'], {}).get('h') == h and os.path.exists(f):
                 continue
             parts, sr = [], 24000
             for sent in [x for x in re.split(r'(?<=[.?!])\s+', text) if x.strip()]:
-                b, sr = k.create(sent, voice=voice, speed=SPEED, lang='en-us')
+                b, sr = k.create(sent, voice=vv, speed=SPEED, lang='en-us')
                 parts += [np.asarray(b, dtype=np.float32), np.zeros(int(sr * GAP), dtype=np.float32)]
             a = np.concatenate(parts[:-1])
             pad = np.zeros(int(sr * 0.25), dtype=np.float32)

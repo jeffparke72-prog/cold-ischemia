@@ -1,0 +1,927 @@
+{
+ "title": "Infection Data Games",
+ "subtitle": "Bloodstream infection reporting in dialysis: what facilities must report, what they can hide, and how to read the numbers yourself.",
+ "voice": "af_heart",
+ "date": "2027-04-13",
+ "package": "2027-04-13-infection-data",
+ "learn": [
+  [
+   "Why this matters: the size of the harm",
+   ""
+  ],
+  [
+   "Access type: where risk concentrates",
+   ""
+  ],
+  [
+   "A short history: self-reporting with money attached",
+   ""
+  ],
+  [
+   "What facilities must report: the three dialysis events",
+   ""
+  ],
+  [
+   "The denominator: patient-months and the first two working days",
+   ""
+  ],
+  [
+   "Definitions and the 21-day rule",
+   ""
+  ]
+ ],
+ "actionPlan": "Attendee Action Plan — Infection Data Games\nThe Cold Window · Cold Ischemia Foundation · Tuesday, April 13, 2027, 8–9 PM Eastern\n*Emailed to attendees at the end of the session. One page — print it, date it, bring it.*\n\nThis week\n☐ Start a dated infection log: fever/chills, access redness/pain/swelling, blood cultures, IV antibiotic starts, ED visits, hospital admissions. Keep copies yourself.\n☐ Look up your facility on Medicare Care Compare. Note the data period first.\n☐ Five-minute worksheet: SIR _ · Observed _ · Predicted _ · Long-term catheter rate _ · Fistula rate _ · Hospitalization category _ · Readmission _ · Mortality category _ · Patient-experience stars _\n☐ Compare two nearby facilities over the same period. Note size/population differences.\n\nThis month — ask in writing (email is fine; keep the reply)\n1. Last 12 months: how many positive blood cultures, IV antimicrobial starts, and local access events did you report to NHSN? Observed and predicted counts behind our SIR?\n2. Who is responsible for NHSN reporting, what training have they completed, who verifies denominator/access-type data?\n3. How do you capture blood cultures drawn in hospitals/EDs? Who reconciles them, how often?\n4. If I report fever/redness/pain/swelling, will it be examined, documented, and copied to me? *(Patient report alone does not count for NHSN without clinician documentation.)*\n5. Are blood cultures drawn before IV antibiotics when infection is suspected? Is that audited?\n6. Current long-term catheter rate? Dated plan to reduce it? My personal access plan: next step _ owner _ date _\n7. How often does QAPI review infection data? What specific change resulted in the last year?\n8. Grievance process and timeline? How do I contact the ESRD Network and state survey agency?\n\nDeadline I set for reply: _ · Reply received: _\n\nEvery treatment\n☐ Watch hand hygiene and access care. Report symptoms early; insist on examination + documentation.\n☐ If hospitalized: tell hospital to send culture results to your dialysis facility; tell your facility you were admitted; keep copies. You are the bridge.\n\nRed flags\nZero reported infections year after year in a large catheter-heavy unit · antibiotic starts dwarf reported infections, unexplained · symptom reports not examined/charted · no named NHSN reporter · no hospital-culture process · catheter rate won't be discussed · grievance info hard to find or hints of retaliation.\n\nIf answers don't come\nContact your ESRD Network and state survey agency. Rights include grievance without retaliation (42 CFR 494.70); infection control is a federal Condition for Coverage (494.30); QAPI must be data-driven (494.110).\n\nRegister for upcoming sessions: https://www.coldischemia.foundation/webinar · Foundation: coldischemia.foundation\n*Education only, not individual medical advice. Fever, chills, or access redness/pain/swelling: contact your care team / urgent care the same day.*",
+ "planUrl": "webinar/episodes/2027-04-13/plan.html",
+ "sourcesUrl": "webinar/episodes/2027-04-13/sources.html",
+ "chapters": [
+  {
+   "id": "c01",
+   "title": "Infection Data Games",
+   "scenes": [
+    {
+     "id": "s01a",
+     "kicker": "Slide 1",
+     "title": "Infection Data Games",
+     "v": {
+      "t": "title",
+      "h": "Infection Data Games",
+      "sub": "Tuesday, April 13, 2027 · 8 PM Eastern"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Good evening, and welcome to The Cold Window, from the Cold Ischemia Foundation. Tonight is Tuesday, April thirteenth, and our title is deliberately blunt: Infection Data Games. Bloodstream infection reporting in dialysis — what facilities must report, what they can hide, and how to read the numbers yourself. We are not here to frighten you, and we are not here to sell you reassurance. We are here because infection is one of the most serious, most preventable, and most poorly explained dangers in dialysis, and because the numbers that are supposed to protect you are numbers most patients and care partners have never been taught to read. And yet almost no one sits a patient down and says: here is what counts, here is what does not count, here is where the count can break, and here are the questions you have a right to ask in writing. Tonight, we do that work."
+    },
+    {
+     "id": "s01b",
+     "kicker": "Slide 1 · continued",
+     "title": "Infection Data Games",
+     "v": {
+      "t": "title",
+      "h": "Infection Data Games",
+      "sub": "And we will do it with sources on the screen, not slogans."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "And we will do it with sources on the screen, not slogans."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "title": "How tonight works",
+   "scenes": [
+    {
+     "id": "s02a",
+     "kicker": "Slide 2",
+     "title": "How tonight works",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "Why this matters: the size of the harm",
+       "What facilities must report: the three dialysis events",
+       "What the system can miss",
+       "The money: ESRD QIP",
+       "Zero infections and the antibiotic mismatch",
+       "Who bears the risk: disparities in staph infection"
+      ]
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Three ground rules. First, this is education, not medical advice for any one person. If you have fever, chills, redness, pain, or swelling at your access, or you feel suddenly ill during or after treatment, that is not a webinar question. That is a call to your care team, urgent care, or emergency services, the same day. Do not wait for a data lesson to act on symptoms. Second, we will distinguish three different things that get blurred together in almost every conversation about dialysis quality: what a facility must report, what a facility actually reports, and what the public finally sees. Those are not the same thing, and the gaps between them are where tonight's story lives. Third, you will leave with paper. An attendee action plan will be emailed at the end of this session: a one-page checklist you can take to your facility, your nephrologist, and your care partner."
+    },
+    {
+     "id": "s02b",
+     "kicker": "Slide 2 · continued",
+     "title": "How tonight works",
+     "v": {
+      "t": "title",
+      "h": "How tonight works",
+      "sub": "Keep a pen nearby."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Keep a pen nearby."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "title": "Why this matters: the size of the harm",
+   "scenes": [
+    {
+     "id": "s03a",
+     "kicker": "Slide 3",
+     "title": "Why this matters: the size of the harm",
+     "v": {
+      "t": "quote",
+      "q": "Start with scale, because scale is what bureaucracy most wants you to forget.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Rha B. et al; CDC. Preventing Bloodstream Infections in People on Dialysis / Vital Signs",
+     "say": "Start with scale, because scale is what bureaucracy most wants you to forget. In 2020, four thousand eight hundred forty dialysis facilities reported fourteen thousand eight hundred twenty-two bloodstream infections to the CDC's National Healthcare Safety Network, known as NHSN. More than one in three — thirty-four point two percent — were caused by Staphylococcus aureus, staph. That is the CDC's Vital Signs report, published in 2023, using 2020 NHSN data and Emerging Infections Program data from 2017 to 2020. The same report found that the staph bloodstream infection rate was one hundred times higher among people on hemodialysis than among adults not on hemodialysis: four thousand two hundred forty-eight per one hundred thousand person-years, compared with forty-two. And infection is not a side issue in dialysis mortality and hospitalization. A United States Renal Data System study of Medicare beneficiaries on in-center hemodialysis found infection accounts for nearly one-fourth of hospitalizations. Among those who survived a first infection-related hospitalization, twenty-seven percent were readmitted within thirty days and survived, three percent were readmitted and died within thirty days, and four percent died without readmission. So when a facility reports its infection numbers, it is not filling out trivia for a regulator. It is reporting on one of the central ways its patients end up in hospital, in intensive care, or dead."
+    },
+    {
+     "id": "s03b",
+     "kicker": "Slide 3 · continued",
+     "title": "Why this matters: the size of the harm",
+     "v": {
+      "t": "title",
+      "h": "Why this matters: the size of the harm",
+      "sub": "Fourteen thousand eight hundred twenty-two reported infections in one year, and tonight you will learn why the word \"reported\" is doing heavy lifting in that…"
+     },
+     "voice": "am_michael",
+     "src": "Rha B. et al; CDC. Preventing Bloodstream Infections in People on Dialysis / Vital Signs",
+     "say": "Fourteen thousand eight hundred twenty-two reported infections in one year, and tonight you will learn why the word \"reported\" is doing heavy lifting in that sentence."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "title": "Access type: where risk concentrates",
+   "scenes": [
+    {
+     "id": "s04a",
+     "kicker": "Slide 4",
+     "title": "Access type: where risk concentrates",
+     "v": {
+      "t": "quote",
+      "q": "First, any fair comparison between facilities must adjust for access mix.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Rha B. et al; CDC. Preventing Bloodstream Infections in People on Dialysis / Vital Signs",
+     "say": "The single strongest, most consistent fact in this field is about vascular access — how your blood reaches the machine. The CDC protocol itself lists access types in order of increasing infection risk: arteriovenous fistula made from your own vessels, then arteriovenous graft, typically synthetic, then tunneled central line, then non-tunneled central line. In the Vital Signs analysis, vascular access through a central venous catheter carried an adjusted rate ratio of six point two for staph bloodstream infection compared with a fistula in NHSN data. In the Emerging Infections Program data, the adjusted rate ratio was four point three compared with fistula or graft. An academic audit we will discuss later found seventy-seven percent of bloodstream infections occurred in people with central venous catheters, even though catheters are only one access type among several. This matters for data games in two ways. First, any fair comparison between facilities must adjust for access mix. A facility with many catheter patients is expected to have more infections, and the scoring system we will explain does try to account for that. Second, and more important for you: a facility cannot hide behind access mix forever. If catheter use stays high month after month, year after year, that is itself a quality story. Why are patients still on catheters? Was a fistula attempted? Was there a surgical referral, a mapping study, a documented plan with dates? Or did a temporary line quietly become permanent because permanent is easier to schedule? Infection prevention does not begin with a poster about handwashing. It begins with getting the highest-risk access out of the body as safely and as promptly as medicine allows, and with honest documentation when that cannot happen."
+    },
+    {
+     "id": "s04b",
+     "kicker": "Slide 4 · continued",
+     "title": "Access type: where risk concentrates",
+     "v": {
+      "t": "title",
+      "h": "Access type: where risk concentrates",
+      "sub": "So when you read a facility's infection score later tonight, you will also ask about its catheter rate."
+     },
+     "voice": "am_michael",
+     "src": "Rha B. et al; CDC. Preventing Bloodstream Infections in People on Dialysis / Vital Signs",
+     "say": "So when you read a facility's infection score later tonight, you will also ask about its catheter rate."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "title": "A short history: self-reporting with money attached",
+   "scenes": [
+    {
+     "id": "s05a",
+     "kicker": "Slide 5",
+     "title": "A short history: self-reporting with money attached",
+     "v": {
+      "t": "quote",
+      "q": "Since 1999, the CDC has tracked dialysis infections by facility self-reporting to NHSN.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "How did we get a system where the facility counts its own infections and the count affects its own payment? Since 1999, the CDC has tracked dialysis infections by facility self-reporting to NHSN. For years, participation was largely voluntary and limited. That changed when Medicare attached consequences. In 2012, the Centers for Medicare and Medicaid Services began allocating reimbursement to outpatient dialysis facilities on the basis of participation in NHSN Dialysis Event surveillance. By the end of 2013, more than ninety-three percent of Medicare-certified hemodialysis facilities were reporting. In 2014, bloodstream infection rates began affecting facility reimbursement as a performance measure, and that year became the national baseline still used in the scoring formula we will unpack. Understand the design honestly. Self-reporting is not automatically corrupt. Hospitals self-report many safety measures, and the alternative — an outside inspector culturing every patient — does not exist. But self-reporting combined with payment and public reputation creates an incentive problem that every first-year economics student can name: when a lower number earns more money and a better public score, the temptation is not necessarily to falsify. Temptation is subtler. It is to define narrowly, to look less hard, to miss the culture drawn somewhere else, to let a busy month slide. Researchers said this plainly in print: because bloodstream infection rates affect the Quality Incentive Program and facility revenue, facilities may be incentivized to underreport infections. And a system designed with that incentive must be audited, cross-checked, and read skeptically by the people whose bodies are in the chairs. That is you."
+    },
+    {
+     "id": "s05b",
+     "kicker": "Slide 5 · continued",
+     "title": "A short history: self-reporting with money attached",
+     "v": {
+      "t": "title",
+      "h": "A short history: self-reporting with money attached",
+      "sub": "Nineteen ninety-nine, voluntary."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Nineteen ninety-nine, voluntary."
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "title": "What facilities must report: the three dialysis events",
+   "scenes": [
+    {
+     "id": "s06a",
+     "kicker": "Slide 6",
+     "title": "What facilities must report: the three dialysis events",
+     "v": {
+      "t": "quote",
+      "q": "Events must be attributed to the facility where the patient receives dialysis.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CDC. NHSN Dialysis Event Surveillance Protocol, January 2026; Thompson ND et al",
+     "say": "Now the rulebook. Under the CDC NHSN Dialysis Event Surveillance Protocol, January 2026, outpatient hemodialysis facilities report three types of dialysis events, every month, for their hemodialysis outpatients. One: intravenous antimicrobial starts — every start of an IV antibiotic or antifungal given in the outpatient setting, regardless of the reason and regardless of duration. Two: positive blood cultures — all of them. Three: pus, redness, or increased swelling at the vascular access site. Events must be attributed to the facility where the patient receives dialysis. Facilities also complete an annual Outpatient Dialysis Center Practices Survey, collected in February, and a Monthly Reporting Plan stating they are following the protocol, before data for that month can be entered. They must report every month, even if no dialysis events occur. Notice how broad the first two categories are meant to be. An IV antimicrobial start counts even if it is unrelated to the access. A positive blood culture, for the bloodstream infection measure, counts regardless of the suspected source. That breadth is intentional. It prevents a facility from reclassifying its way out of the count by arguing, after the fact, that an infection \"wasn't really ours.\" The protocol tries to close the most obvious loophole: if you started IV antibiotics or the blood culture came back positive, it goes in the system, and the analysis sorts out patterns later."
+    },
+    {
+     "id": "s06b",
+     "kicker": "Slide 6 · continued",
+     "title": "What facilities must report: the three dialysis events",
+     "v": {
+      "t": "title",
+      "h": "What facilities must report: the three dialysis events",
+      "sub": "Three events."
+     },
+     "voice": "am_michael",
+     "src": "CDC. NHSN Dialysis Event Surveillance Protocol, January 2026; Thompson ND et al",
+     "say": "Three events."
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "title": "The denominator: patient-months and the first two working days",
+   "scenes": [
+    {
+     "id": "s07a",
+     "kicker": "Slide 7",
+     "title": "The denominator: patient-months and the first two working days",
+     "v": {
+      "t": "quote",
+      "q": "The protocol requires users to complete training for each module in use.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Every rate has a numerator and a denominator, and data games can be played with either. The numerator is infections. The denominator here is patient-months, estimated in a very specific way: each month, the facility reports the number of hemodialysis outpatients and their vascular access type from the first two working days of the month. Include all hemodialysis outpatients, including transient patients. Exclude non-hemodialysis patients, home dialysis patients in this count, and inpatients. Count each patient once, by access type. But it means small facilities, and facilities with churning populations, can see scores swing for reasons that are partly arithmetic. It also means access coding on those two days matters enormously. A patient counted as fistula when they actually dialyzed through a catheter, or counted in the wrong category during a transition, changes the expected number of infections against which the facility is judged. You cannot audit that from the waiting room. What you can do is ask, in writing: who in this facility is responsible for NHSN denominator reporting, what training have they completed, and how does the facility verify access type against treatment records before submission? The protocol requires users to complete training for each module in use. A named, trained person with a verification step is a green flag. A shrug is not."
+    },
+    {
+     "id": "s07b",
+     "kicker": "Slide 7 · continued",
+     "title": "The denominator: patient-months and the first two working days",
+     "v": {
+      "t": "title",
+      "h": "The denominator: patient-months and the first two working days",
+      "sub": "First two working days."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "First two working days."
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "title": "Definitions and the 21-day rule",
+   "scenes": [
+    {
+     "id": "s08a",
+     "kicker": "Slide 8",
+     "title": "Definitions and the 21-day rule",
+     "v": {
+      "t": "quote",
+      "q": "The payment measure, however, focuses on one thing: positive blood cultures.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "From those three reported events, NHSN generates several measures with names you may hear in a quality meeting: bloodstream infection, local access site infection, access-related bloodstream infection, and vascular access infection. The payment measure, however, focuses on one thing: positive blood cultures. A bloodstream infection in this system is defined as any positive blood culture, regardless of suspected source — access or another source. Then there is the twenty-one-day rule. Twenty-one or more days must exist between two dialysis events of the same type for the second to be reported as a separate event. For IV antimicrobial starts, there must be twenty-one or more days from the end of one course to the beginning of the next start, even if different antimicrobials are used. The purpose is sensible: one prolonged illness should not be counted as five separate infections just because treatment was restarted or cultures were repeated. But every rule that prevents overcounting also creates a boundary where undercounting can hide. A relapse on day nineteen and a relapse on day twenty-three are clinically similar and administratively different. A patient who is repeatedly ill, repeatedly cultured, repeatedly treated inside short windows may generate fewer countable events than their lived experience suggests. Care partners: keep a dated log of every fever, every culture, every antibiotic start, every emergency department visit, every hospital admission, whether or not anyone tells you it \"counted.\" Your log is not NHSN. It is something NHSN can never be: a continuous record of one person's illness, kept by the person who was awake at 2 a.m. when the shaking started. When a facility's numbers look calm and your log does not, that discrepancy is a legitimate question, and you should ask it with dates in hand."
+    },
+    {
+     "id": "s08b",
+     "kicker": "Slide 8 · continued",
+     "title": "Definitions and the 21-day rule",
+     "v": {
+      "t": "title",
+      "h": "Definitions and the 21-day rule",
+      "sub": "The system counts events separated by twenty-one days."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The system counts events separated by twenty-one days."
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "title": "What the system can miss",
+   "scenes": [
+    {
+     "id": "s09a",
+     "kicker": "Slide 9",
+     "title": "What the system can miss",
+     "v": {
+      "t": "quote",
+      "q": "Do not let a single score stand in for a whole program.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CDC. NHSN Dialysis Event Surveillance Protocol, January 2026; CDC. NHSN Dialysis Event Protocol Review, September 2025 Office Hours",
+     "say": "Now the gaps, stated plainly. First gap: where the culture is drawn. Facilities following the protocol are required to report bloodstream infections for their hemodialysis outpatients, including specimens collected as an outpatient or on the day of, or the day after, hospital admission. But a blood culture drawn in a hospital, during an admission that began in an emergency department on a weekend, must travel back to the dialysis facility through human communication before it can be reported. Hospitals cannot directly report these events to NHSN Dialysis Event. They are expected to communicate to the dialysis facility, which reports. Researchers identified exactly this handoff as a significant contributor to underreporting, and noted that communication challenges between hospitals and dialysis facilities are well recognized. Second gap: patient-reported symptoms alone are not sufficient for NHSN dialysis event reporting. The September 2025 CDC office hours are explicit: NHSN requires clinical staff documentation; symptoms must be directly observed, documented, or verified by a healthcare provider. If you report redness and pain, and no clinician examines and documents it, that event may never enter the count. Your report, by itself, does not count. Their documentation counts. That is why you must insist, politely and in writing, that your symptom report be examined and charted, and ask for a copy. Third gap: scope. This is outpatient hemodialysis surveillance. Home dialysis and peritoneal dialysis infections live in other parts of the system. A facility's NHSN bloodstream score does not describe every infection risk in every modality it offers. Do not let a single score stand in for a whole program."
+    },
+    {
+     "id": "s09b",
+     "kicker": "Slide 9 · continued",
+     "title": "What the system can miss",
+     "v": {
+      "t": "title",
+      "h": "What the system can miss",
+      "sub": "Three gaps to remember."
+     },
+     "voice": "am_michael",
+     "src": "CDC. NHSN Dialysis Event Surveillance Protocol, January 2026; CDC. NHSN Dialysis Event Protocol Review, September 2025 Office Hours",
+     "say": "Three gaps to remember."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "title": "The SIR: observed versus predicted",
+   "scenes": [
+    {
+     "id": "s10a",
+     "kicker": "Slide 10",
+     "title": "The SIR: observed versus predicted",
+     "v": {
+      "t": "quote",
+      "q": "A ratio without its two numbers is a headline without a story.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Lin MY et al",
+     "say": "The number you will actually see is called the Standardized Infection Ratio, the SIR. It is a ratio: number of observed bloodstream infections divided by number of predicted bloodstream infections. Observed means positive blood cultures the facility reported to NHSN in the period. Predicted is calculated from national aggregate data: the 2014 national BSI rates, stratified by vascular access type, multiplied by the facility's patient-months in each access category, then summed. If the SIR is greater than one, more infections were observed than predicted. Equal to one, the same as predicted. Less than one, fewer than predicted. Zero means no reported infections in the period — which, as you will see, should prompt a question, not automatic applause. The CDC's own worked example: four observed infections, two point two eight predicted, SIR equals one point seven five. That facility reported seventy-five percent more infections than predicted for its size and access mix. It is not adjusted for everything about your patients — age, diabetes, immune status, poverty, transport time, staffing ratios. In its classic form, the prediction rests heavily on access type and patient-months, using a 2014 baseline. CMS has finalized updates to the bloodstream infection measure for a future payment year, moving the baseline and revising risk adjustment, which tells you the custodians of the measure themselves know the old model needed work. When anyone quotes you an SIR, your follow-up questions are: observed how many, predicted how many, over what period, and with what access mix? A ratio without its two numbers is a headline without a story."
+    },
+    {
+     "id": "s10b",
+     "kicker": "Slide 10 · continued",
+     "title": "The SIR: observed versus predicted",
+     "v": {
+      "t": "title",
+      "h": "The SIR: observed versus predicted",
+      "sub": "Observed divided by predicted."
+     },
+     "voice": "am_michael",
+     "src": "Lin MY et al",
+     "say": "Observed divided by predicted."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "title": "The national trend, and why improvement and underreporting can coexist",
+   "scenes": [
+    {
+     "id": "s11a",
+     "kicker": "Slide 11",
+     "title": "The national trend, and why improvement and underreporting can coexist",
+     "v": {
+      "t": "quote",
+      "q": "Because the intravenous antibiotic initiation rate was unchanged while reported infections fell.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CDC. Surveillance Summary of Bloodstream Infections in Outpatient Hemodialysis…; Lin MY et al",
+     "say": "Nationally, the reported trend looks like progress. CDC's surveillance summary for 2014 to 2019 shows the dialysis bloodstream infection SIR falling from one point zero zero four in 2014, to zero point nine three five in 2015, zero point eight seven three in 2016, zero point eight zero seven in 2017, zero point six nine nine in 2018, and zero point six zero four in 2019, all against that 2014 baseline. A roughly forty percent decline in the ratio over six years. A commentary in the Clinical Journal of the American Society of Nephrology noted a large, nearly fifty percent decline in bloodstream and localized access infection rates from 2006 to 2014, reflecting improved practices such as reduced central catheter use. But the same commentary raised the suspicion that has never gone away: underreporting. Why? Because the intravenous antibiotic initiation rate was unchanged while reported infections fell. Because in 2014, twenty-nine thousand five hundred sixteen bloodstream infections plus thirty-eight thousand three hundred ten pus, redness, and swelling events accounted for fewer than half of one hundred forty-nine thousand seven hundred twenty-two antimicrobial starts. And because thirteen percent of facilities reported no bloodstream infections at all in 2014. Hold both truths at once, because adults can. Care probably improved. Counting probably remained incomplete. A falling SIR built on incomplete counting overstates progress and, worse, directs help away from facilities whose honest reporting makes them look worse than quiet neighbors."
+    },
+    {
+     "id": "s11b",
+     "kicker": "Slide 11 · continued",
+     "title": "The national trend, and why improvement and underreporting can coexist",
+     "v": {
+      "t": "title",
+      "h": "The national trend, and why improvement and underreporting can coexist",
+      "sub": "If antibiotic starts stay flat while infections supposedly plummet, ask why."
+     },
+     "voice": "am_michael",
+     "src": "CDC. Surveillance Summary of Bloodstream Infections in Outpatient Hemodialysis…; Lin MY et al",
+     "say": "If antibiotic starts stay flat while infections supposedly plummet, ask why."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "title": "The money: ESRD QIP",
+   "scenes": [
+    {
+     "id": "s12a",
+     "kicker": "Slide 12",
+     "title": "The money: ESRD QIP",
+     "v": {
+      "t": "quote",
+      "q": "For Payment Year 2027, CMS describes twelve measures in five domains.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS. ESRD QIP Payment Year 2027 Fact Sheet / Program Details; Thompson ND et al",
+     "say": "Follow the money, carefully and without exaggeration. The End-Stage Renal Disease Quality Incentive Program, the QIP, is Medicare's pay-for-performance program for outpatient dialysis. It reduces payments to facilities that do not meet performance standards, up to a maximum of two percent of payment for services in the payment year. For Payment Year 2027, CMS describes twelve measures in five domains. The Safety domain is ten percent of the Total Performance Score and consists of one clinical measure: the NHSN Bloodstream Infection in Hemodialysis Patients measure. The lower the SIR, the better the score. Facilities that do not submit twelve months of data in accordance with the CDC protocol receive zero points for this measure. Quarterly reporting in NHSN is required. The performance period for Payment Year 2027 is calendar year 2025 — a two-year lag between the care and the payment consequence, which is typical of these programs and worth remembering when someone waves a current score at you. The minimum Total Performance Score to avoid a payment reduction in Payment Year 2027 was set at fifty-one. And notably, the separate NHSN Dialysis Event Reporting measure — which rewarded reporting more months of data — was removed beginning Payment Year 2027, on the logic that reporting completeness was already high. That tension is not a conspiracy theory. It is printed in the program design. Patients deserve a system where complete counting is audited independently, so that a facility never profits from a missing culture."
+    },
+    {
+     "id": "s12b",
+     "kicker": "Slide 12 · continued",
+     "title": "The money: ESRD QIP",
+     "v": {
+      "t": "title",
+      "h": "The money: ESRD QIP",
+      "sub": "Two percent at stake."
+     },
+     "voice": "am_michael",
+     "src": "CMS. ESRD QIP Payment Year 2027 Fact Sheet / Program Details; Thompson ND et al",
+     "say": "Two percent at stake."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "title": "Care Compare: reading the public face",
+   "scenes": [
+    {
+     "id": "s13a",
+     "kicker": "Slide 13",
+     "title": "Care Compare: reading the public face",
+     "v": {
+      "t": "quote",
+      "q": "A low SIR with high hospitalization is a question, not a comfort.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS Provider Data Catalog — Dialysis facilities datasets; CMS. Care Compare on Medicare.gov Data Update (January 2024 refresh) and Provider Data…",
+     "say": "What can your family actually see? Medicare's Care Compare website — the successor to Dialysis Facility Compare — publishes dialysis quality data and star ratings, and CMS's Provider Data Catalog holds the downloadable datasets behind it, including the standardized infection ratio, hospitalization and readmission measures, fistula and long-term catheter measures, and patient experience from the in-center hemodialysis survey. First, check the period. Public data lag. A refresh may carry clinical data from a year or more earlier, and QIP datasets follow their own schedule. The facility you are judging today may have changed medical directors, nurse managers, and staffing twice since the period on screen. Second, read the infection measure alongside hospitalization, readmission, mortality category, catheter rate, and fistula rate. A low SIR with high hospitalization is a question, not a comfort. A low SIR with a very high long-term catheter rate is a bigger question, because catheter patients are expected to generate more infections; if the predicted count is high and the observed count is implausibly low, completeness deserves scrutiny. Third, respect small numbers. A small facility may have a predicted count below one, making its SIR unstable or not reported. \"Not available\" is information too — ask why."
+    },
+    {
+     "id": "s13b",
+     "kicker": "Slide 13 · continued",
+     "title": "Care Compare: reading the public face",
+     "v": {
+      "t": "title",
+      "h": "Care Compare: reading the public face",
+      "sub": "Care Compare, then the downloadable data, then your own questions."
+     },
+     "voice": "am_michael",
+     "src": "CMS Provider Data Catalog — Dialysis facilities datasets; CMS. Care Compare on Medicare.gov Data Update (January 2024 refresh) and Provider Data…",
+     "say": "Care Compare, then the downloadable data, then your own questions."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "title": "The MRSA study: eighty-one percent missing",
+   "scenes": [
+    {
+     "id": "s14a",
+     "kicker": "Slide 14",
+     "title": "The MRSA study: eighty-one percent missing",
+     "v": {
+      "t": "quote",
+      "q": "The Emerging Infections Program covered selected counties in nine states, not the whole nation.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Thompson ND et al; Rha B. et al",
+     "say": "Now the study that should be read aloud in every quality committee in America. Researchers compared two CDC surveillance systems for 2013: NHSN Dialysis Event, reported by outpatient dialysis facilities, and the Emerging Infections Program, an active, laboratory- and population-based system that served as the reference standard. They focused on methicillin-resistant Staphylococcus aureus — MRSA — bloodstream infections among chronic hemodialysis patients. The finding: eighty-one percent of MRSA bloodstream infection cases identified through the Emerging Infections Program were not reported as MRSA bloodstream infections to NHSN Dialysis Event. When the researchers broadened the criteria to include additional NHSN events — staph bloodstream infections without confirmed resistance, and IV vancomycin starts — four hundred ten cases, fifty-nine percent, were still missing from NHSN data. Of six hundred ninety-four MRSA bloodstream infections identified by the Emerging Infections Program, commentary summarized, only eleven percent matched to an MRSA bloodstream infection in NHSN, another eleven percent matched to a staph bloodstream infection, and nineteen percent matched an antibiotic start. If representative, that would suggest roughly sixty percent of bloodstream infections were not being reported. Now, the caveats, because we promised them. This was 2013, early in mandatory reporting. The Emerging Infections Program covered selected counties in nine states, not the whole nation. Reporting has likely improved since. But the mechanism the study exposed has not been abolished by time: infections identified in hospitals were not systematically captured, because hospitals could not report directly and communication to dialysis facilities failed. Incomplete antibiotic susceptibility data added another layer. Ask your facility how that bridge works. Who calls the hospital? Who receives discharge cultures? How often is the list reconciled?"
+    },
+    {
+     "id": "s14b",
+     "kicker": "Slide 14 · continued",
+     "title": "The MRSA study: eighty-one percent missing",
+     "v": {
+      "t": "title",
+      "h": "The MRSA study: eighty-one percent missing",
+      "sub": "Eighty-one percent not reported as MRSA."
+     },
+     "voice": "am_michael",
+     "src": "Thompson ND et al; Rha B. et al",
+     "say": "Eighty-one percent not reported as MRSA."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "title": "Zero infections and the antibiotic mismatch",
+   "scenes": [
+    {
+     "id": "s15a",
+     "kicker": "Slide 15",
+     "title": "Zero infections and the antibiotic mismatch",
+     "v": {
+      "t": "quote",
+      "q": "Signal one: thirteen percent of facilities reported no bloodstream infections in 2014.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Two more signals from the first truly national NHSN report, 2014 data from six thousand five facilities, ninety-four percent of Medicare-licensed outpatient dialysis facilities. Signal one: thirteen percent of facilities reported no bloodstream infections in 2014. Zero. In a population where staph bloodstream infection runs at one hundred times the rate of adults not on dialysis, a full year with zero positive blood cultures in a facility treating dozens or hundreds of patients, many with catheters, is not impossible for a small, excellent, fistula-heavy unit. As a pattern across thirteen percent of the nation, it strains belief, and researchers said so. Signal two: the antibiotic mismatch we mentioned. One hundred forty-nine thousand seven hundred twenty-two antimicrobial starts, against twenty-nine thousand five hundred sixteen bloodstream infections and thirty-eight thousand three hundred ten local access events. Fewer than half. But combined with an unchanged antibiotic initiation rate during a period of supposedly steep infection decline, it asks a question no honest system should fear: if patients kept needing IV antibiotics at the same rate, what exactly was declining — infections, or the recording of infections? That question has a patient-level version you can ask anywhere: how many IV antimicrobial starts did this facility report last year, how many positive blood cultures, and how do those two numbers relate? A facility that tracks its own data will answer without flinching. A facility that only knows its SIR has outsourced its conscience to a ratio."
+    },
+    {
+     "id": "s15b",
+     "kicker": "Slide 15 · continued",
+     "title": "Zero infections and the antibiotic mismatch",
+     "v": {
+      "t": "title",
+      "h": "Zero infections and the antibiotic mismatch",
+      "sub": "Zero can mean excellence."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Zero can mean excellence."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "title": "The audit: even reported infections were often wrong",
+   "scenes": [
+    {
+     "id": "s16a",
+     "kicker": "Slide 16",
+     "title": "The audit: even reported infections were often wrong",
+     "v": {
+      "t": "quote",
+      "q": "Inaccurate reporting is another, and it may be more common.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Underreporting is one failure. Inaccurate reporting is another, and it may be more common. In 2021, researchers published an audit of an eleven-facility, hospital-owned academic dialysis program, comparing one calendar year, 2016, of NHSN bloodstream infection reporting against original microbiology culture data. Ninety-one bloodstream infection events had been submitted, associated with one hundred two positive blood cultures. Forty-three percent were access-related. Seventy-seven percent occurred in patients with central venous catheters. Staph species predominated. Then the audit finding: only sixty-four percent of cultures were reported accurate and complete. Thirty-six percent were incomplete, inaccurate, or reported a bloodstream culture when a different infection type had occurred. The most common error was incomplete reporting, affecting twenty-two point five percent of cultures. And six point seven percent were erroneously reported: wound cultures submitted as bloodstream infection cultures. Sit with that. In an academic program — the kind of place with infection preventionists, trainees, and quality infrastructure — more than one in three submitted pathogen records did not match the laboratory truth. The authors noted this was, to their knowledge, the first audit of NHSN dialysis bloodstream events using original culture data, and that the high error rate has significant implications for facility and wider infection control efforts. Data quality is not clerical fussiness. In infection control, data quality is the early-warning system."
+    },
+    {
+     "id": "s16b",
+     "kicker": "Slide 16 · continued",
+     "title": "The audit: even reported infections were often wrong",
+     "v": {
+      "t": "title",
+      "h": "The audit: even reported infections were often wrong",
+      "sub": "Sixty-four percent accurate and complete."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Sixty-four percent accurate and complete."
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "title": "The games, named carefully",
+   "scenes": [
+    {
+     "id": "s17a",
+     "kicker": "Slide 17",
+     "title": "The games, named carefully",
+     "v": {
+      "t": "quote",
+      "q": "Sloppy coding can move a score without a single patient getting safer.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Tonight's title promises games, so let us name the vulnerabilities precisely, without accusing every facility of playing them. Vulnerability one: not culturing. A bloodstream infection in this measure is a positive blood culture. No culture, no count. A febrile patient treated empirically with IV antibiotics, without blood cultures drawn first, generates an antimicrobial start but no bloodstream infection. Good medicine cultures before antibiotics whenever possible. Ask what the facility's protocol is, and whether compliance is audited. Vulnerability two: the hospital handoff. A culture drawn on admission that never reaches the dialysis unit never reaches NHSN. The fix is a named reconciliation process; the game is letting the gap persist because it flatters the score. Vulnerability three: documentation thresholds. Patient-reported redness that no clinician examines and documents does not become a local access event. The fix is examine, document, copy the patient. Vulnerability four: denominator and access coding. The first-two-days snapshot and access classification shape the predicted count. Sloppy coding can move a score without a single patient getting safer. Vulnerability five: the twenty-one-day boundary and event attribution — which facility, which month, separate event or same illness. Each boundary is defensible in design and exploitable in practice. Vulnerability six: selective transparency. Quoting a star rating or a single SIR while withholding observed counts, predicted counts, antibiotic starts, and catheter rates. That is marketing, not disclosure. That is precisely why external audit, laboratory-based cross-checks, and patient questions matter. Systems drift toward what is rewarded. Patients must insist that completeness be rewarded at least as much as lowness."
+    },
+    {
+     "id": "s17b",
+     "kicker": "Slide 17 · continued",
+     "title": "The games, named carefully",
+     "v": {
+      "t": "title",
+      "h": "The games, named carefully",
+      "sub": "We are not saying your facility does these things."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "We are not saying your facility does these things."
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "title": "Who bears the risk: disparities in staph infection",
+   "scenes": [
+    {
+     "id": "s18a",
+     "kicker": "Slide 18",
+     "title": "Who bears the risk: disparities in staph infection",
+     "v": {
+      "t": "quote",
+      "q": "Infection data are not distributed evenly, and neither is infection itself.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Rha B. et al; CDC Newsroom, Feb 6, 2023",
+     "say": "Infection data are not distributed evenly, and neither is infection itself. The CDC Vital Signs report found the highest unadjusted staph bloodstream infection rates among non-Hispanic Black and Hispanic or Latino patients on hemodialysis. Hispanic patients on dialysis had a forty percent higher risk of staph bloodstream infection than White patients between 2017 and 2020. The analysis linked NHSN and Emerging Infections Program data to the Social Vulnerability Index, the United States Renal Data System, and Census data, examining race, ethnicity, and social determinants of health. Higher infection rates in Black and Hispanic dialysis patients sit at the intersection of access type, timing of referral, facility resources, geography, insurance, transportation, and the accumulated weight of a system that too often meets people late, in crisis, with a catheter, in an emergency department. A catheter placed in crisis is sometimes unavoidable. A catheter that remains because follow-up surgery is delayed, transportation fails, or no one owns the plan is a system outcome, and it will show up later as an infection statistic with a person's name underneath it. But context must never become an excuse for a facility to accept preventable infections in the very patients already bearing the most. Equity means more prevention resources where risk is highest, not lower expectations dressed up as understanding."
+    },
+    {
+     "id": "s18b",
+     "kicker": "Slide 18 · continued",
+     "title": "Who bears the risk: disparities in staph infection",
+     "v": {
+      "t": "title",
+      "h": "Who bears the risk: disparities in staph infection",
+      "sub": "When you compare facilities, compare their populations honestly."
+     },
+     "voice": "am_michael",
+     "src": "Rha B. et al; CDC Newsroom, Feb 6, 2023",
+     "say": "When you compare facilities, compare their populations honestly."
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "title": "What good looks like: infection control and QAPI",
+   "scenes": [
+    {
+     "id": "s19a",
+     "kicker": "Slide 19",
+     "title": "What good looks like: infection control and QAPI",
+     "v": {
+      "t": "quote",
+      "q": "A facility hiding behind confidentiality for every operational question is telling you something.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS. State Operations Manual Appendix H — Guidance to Surveyors: ESRD Facilities",
+     "say": "Federal rules already require the structure of good practice. The Conditions for Coverage for ESRD facilities, 42 CFR Part 494, include a condition on infection control, section 494.30, incorporating CDC guidance; patients' rights, section 494.70; and quality assessment and performance improvement — QAPI — section 494.110. CMS's modernized rule emphasized patient rights, a facility-level grievance process, a QAPI program tracking performance in patient health outcomes, updated CDC infection-control procedures, and thirty days' written notice before involuntary discharge. So what does good look like from a chair? Hands cleaned, visibly, every time, without you having to ask. Access care with meticulous aseptic technique, masks where protocol requires, no shortcuts when the unit is behind schedule. Cultures drawn before antibiotics when infection is suspected. A catheter-reduction plan with names and dates. A medical director who can discuss the facility's infection data without delegating every answer. A QAPI program where infection rates, hospitalizations, and grievances are reviewed on a defined schedule and acted upon, not merely logged. And a culture — in the human sense — where a technician who spots a breach can stop the line without punishment, and a patient who reports redness is examined, thanked, and documented. A facility proud of its system will describe it. A facility hiding behind confidentiality for every operational question is telling you something."
+    },
+    {
+     "id": "s19b",
+     "kicker": "Slide 19 · continued",
+     "title": "What good looks like: infection control and QAPI",
+     "v": {
+      "t": "title",
+      "h": "What good looks like: infection control and QAPI",
+      "sub": "Infection control is a federal condition of participation, not a favor."
+     },
+     "voice": "am_michael",
+     "src": "CMS. State Operations Manual Appendix H — Guidance to Surveyors: ESRD Facilities",
+     "say": "Infection control is a federal condition of participation, not a favor."
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "title": "Questions to demand in writing",
+   "scenes": [
+    {
+     "id": "s20a",
+     "kicker": "Slide 20",
+     "title": "Questions to demand in writing",
+     "v": {
+      "t": "quote",
+      "q": "Ask these in writing — email is fine — and keep the reply.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Here is the slide to photograph. Ask these in writing — email is fine — and keep the reply. One: For the last twelve months, how many positive blood cultures, IV antimicrobial starts, and local access site events did this facility report to NHSN, and what were the observed and predicted counts behind our SIR? Two: Who is responsible for NHSN reporting here, what training have they completed, and who verifies denominator and access-type data before submission? Three: How does this facility capture blood cultures drawn in hospitals or emergency departments, who reconciles them, and how often? Four: What is the protocol when a patient reports fever, redness, pain, or swelling, and will my report be examined, documented, and copied to me? Five: Are blood cultures drawn before IV antibiotics whenever infection is suspected, and is that audited? Six: What is our current long-term catheter rate, and what is the dated plan to reduce it? Seven: How often does QAPI review infection data, and what specific change resulted in the last year? Eight: If I file a grievance about infection control, what is the process, what is the timeline, and how do I contact the ESRD Network and the state survey agency? That last question matters because your rights include external grievance routes, and facilities must inform you of them. Ask calmly. Ask once, in writing, with a reasonable deadline. If the answer is evasive, ask again, and copy your nephrologist. If the answer never comes, that silence is data too, and the ESRD Network exists for exactly that moment."
+    },
+    {
+     "id": "s20b",
+     "kicker": "Slide 20 · continued",
+     "title": "Questions to demand in writing",
+     "v": {
+      "t": "title",
+      "h": "Questions to demand in writing",
+      "sub": "Eight questions."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Eight questions."
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "title": "Reading the numbers yourself: a five-minute worksheet",
+   "scenes": [
+    {
+     "id": "s21a",
+     "kicker": "Slide 21",
+     "title": "Reading the numbers yourself: a five-minute worksheet",
+     "v": {
+      "t": "quote",
+      "q": "Step three: beside it, write the long-term catheter rate and fistula rate.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Let us make you dangerous in the best sense: able to read a facility's numbers in five minutes. Step one: find the facility on Medicare Care Compare. Note the data period before anything else. Step two: record the bloodstream infection category and SIR if shown, then go to the downloadable data for the standardized infection ratio and its confidence limits if available. Step three: beside it, write the long-term catheter rate and fistula rate. High catheter use plus a suspiciously low SIR equals a completeness question. Step four: write hospitalization, readmission, and mortality categories. Infection, hospitalization, and death travel together; if they point in different directions, ask why. A worked example, using the CDC's own numbers: observed four, predicted two point two eight, SIR one point seven five. Translation: seventy-five percent more reported infections than predicted for that access mix and size. Then your questions: four infections in how many patients? With what access? What organisms? What changed afterward? The ratio starts the conversation. The observed count, the organisms, and the response finish it."
+    },
+    {
+     "id": "s21b",
+     "kicker": "Slide 21 · continued",
+     "title": "Reading the numbers yourself: a five-minute worksheet",
+     "v": {
+      "t": "title",
+      "h": "Reading the numbers yourself: a five-minute worksheet",
+      "sub": "Period, SIR, observed, predicted, catheter rate, hospitalization, comparison, conversation."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Period, SIR, observed, predicted, catheter rate, hospitalization, comparison, conversation."
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "title": "Red flags and green flags",
+   "scenes": [
+    {
+     "id": "s22a",
+     "kicker": "Slide 22",
+     "title": "Red flags and green flags",
+     "v": {
+      "t": "quote",
+      "q": "A facility that cannot state its observed and predicted infection counts.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Red flags first. A facility that cannot state its observed and predicted infection counts. Zero reported infections across a long period in a large, catheter-heavy unit, with no explanation. Antibiotic starts that dwarf reported infections, unexplained. Symptom reports waved away without examination or documentation. No named person responsible for NHSN reporting. No process for hospital cultures. A catheter rate nobody will discuss and no dated reduction plan. Grievance information that is hard to find, or a hint that complaining could affect your chair time. That last one is serious: patients have the right to file grievances without retaliation, and involuntary discharge requires thirty days' written notice under the rule CMS described. Green flags: staff who clean hands and access sites as if you are watching, because they assume you are. A nurse manager who knows the SIR, the observed count, and the last organism that caused a problem. Cultures before antibiotics as routine, not exception. A medical director visible in the unit. A QAPI story with a specific change and a date. Written answers to written questions, on time. And the simplest green flag of all: they treat your care partner as part of the care team, not as a visitor to be managed."
+    },
+    {
+     "id": "s22b",
+     "kicker": "Slide 22 · continued",
+     "title": "Red flags and green flags",
+     "v": {
+      "t": "title",
+      "h": "Red flags and green flags",
+      "sub": "Red flags are patterns, not single bad days."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Red flags are patterns, not single bad days."
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "title": "Your action plan",
+   "scenes": [
+    {
+     "id": "s23a",
+     "kicker": "Slide 23",
+     "title": "Your action plan",
+     "v": {
+      "t": "quote",
+      "q": "Look up your facility on Care Compare and complete the five-minute worksheet.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Tonight's action plan, which will be emailed to attendees, fits on one page. This week: start or update your dated infection log — symptoms, cultures, antibiotics, emergency visits, admissions. Look up your facility on Care Compare and complete the five-minute worksheet. This month: send the eight questions in writing and calendar the reply deadline. Ask for your access plan in writing, especially if you have a catheter: what is the next step, who owns it, by what date. At every treatment: watch hand hygiene and access care, report symptoms early, and insist your report is examined and documented. If you are hospitalized: tell the hospital team to send culture results to your dialysis facility, tell your dialysis facility you were admitted, and keep copies yourself. You are, too often, the only reliable bridge between institutions. Build the bridge out of paper. If answers do not come: contact your ESRD Network and your state survey agency. You do not need permission to use your rights. And share this session with one other patient or care partner. Data games thrive when each patient sits alone with a number they cannot read. They end when a waiting room full of people can read it together."
+    },
+    {
+     "id": "s23b",
+     "kicker": "Slide 23 · continued",
+     "title": "Your action plan",
+     "v": {
+      "t": "title",
+      "h": "Your action plan",
+      "sub": "Log, look up, write, ask, watch, bridge, escalate, share."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Log, look up, write, ask, watch, bridge, escalate, share."
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "title": "Closing",
+   "scenes": [
+    {
+     "id": "s24a",
+     "kicker": "Slide 24",
+     "title": "Closing",
+     "v": {
+      "t": "quote",
+      "q": "You have done nothing wrong by asking how the count is made.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "We began with fourteen thousand eight hundred twenty-two reported bloodstream infections in a single year, and with the discovery that \"reported\" is a word that conceals as much as it reveals. Eighty-one percent of MRSA bloodstream infections missing from facility reporting in the early national comparison. Thirteen percent of facilities reporting zero. Thirty-six percent of submitted pathogen records inaccurate or incomplete in an academic audit. A payment system that rewards a low number, built on self-reporting, with a hospital handoff held together by goodwill and fax machines. None of that means every facility is dishonest, or that progress is fake. It means the burden of proof belongs on the system, not on the patient. You have done nothing wrong by asking how the count is made. You are the reason the count exists. The Cold Window meets Tuesdays and Thursdays, eight to nine Eastern, free, and you can register at coldischemia.foundation slash webinar. Bring a care partner next time. Bring your worksheet. Bring your questions in writing. And if you want a deeper tool for thinking about time, waiting, and decision-making in kidney care, The Kidney Clock is available through the link on this closing slide — low-pressure, entirely optional, and never a condition of anything we teach. Thank you for being here, thank you to the care partners who carry this work daily, and good night."
+    },
+    {
+     "id": "s24b",
+     "kicker": "Slide 24 · continued",
+     "title": "Closing",
+     "v": {
+      "t": "title",
+      "h": "Closing",
+      "sub": "coldischemia.foundation."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "coldischemia.foundation."
+    }
+   ]
+  },
+  {
+   "id": "cqa",
+   "title": "Your questions, answered",
+   "scenes": [
+    {
+     "id": "qaa",
+     "kicker": "Questions",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Use the Ask a question button at any time"
+     },
+     "voice": "af_heart",
+     "src": "Dalrymple LS et al",
+     "say": "Now, your questions. Use the Ask a question button on your screen at any time; every question goes to the Foundation, and you will get an answer by email. While you type, here are the questions people ask most often about tonight’s topic."
+    },
+    {
+     "id": "qab",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "My facility has an SIR of zero."
+     },
+     "voice": "am_michael",
+     "src": "Dalrymple LS et al",
+     "say": "My facility has an SIR of zero. Should I be reassured?"
+    },
+    {
+     "id": "qac",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Ask for observed and predicted counts, period, facility size, and catheter rate."
+     },
+     "voice": "af_heart",
+     "src": "Dalrymple LS et al",
+     "say": "Ask for observed and predicted counts, period, facility size, and catheter rate. Zero in a small fistula-heavy unit over a short period can be genuine. Zero year after year in a large catheter-heavy unit matches the pattern researchers flagged in 2014, when thirteen percent of facilities reported no bloodstream infections. Reassurance should come with numbers attached. Is my facility falsifying data?"
+    },
+    {
+     "id": "qad",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Tonight's evidence shows system-wide underreporting and inaccuracy, especially in early years and at the hospital handoff."
+     },
+     "voice": "am_michael",
+     "src": "Dalrymple LS et al",
+     "say": "Tonight's evidence shows system-wide underreporting and inaccuracy, especially in early years and at the hospital handoff. It does not prove any individual facility falsified anything. Ask the eight written questions, compare antibiotic starts with positive cultures, and judge the quality of the answer. If answers are refused, use the ESRD Network. I reported redness and nothing was charted. What do I do?"
+    },
+    {
+     "id": "qae",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Seek urgent care for worsening symptoms; do not wait on paperwork."
+     },
+     "voice": "af_heart",
+     "src": "Dalrymple LS et al",
+     "say": "Patient-reported symptoms alone do not count for NHSN without clinician documentation, which is exactly why documentation matters. Ask, in writing, for examination and charting, request a copy, log the date and who you told, and escalate through the grievance process if it recurs. Seek urgent care for worsening symptoms; do not wait on paperwork. Why is the baseline still 2014?"
+    },
+    {
+     "id": "qaf",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "The classic SIR predicted count uses 2014 national rates stratified by access type."
+     },
+     "voice": "am_michael",
+     "src": "Dalrymple LS et al",
+     "say": "The classic SIR predicted count uses 2014 national rates stratified by access type. CMS has finalized updates for a future payment year, moving the baseline and revising risk adjustment. Until that applies to the score you are reading, remember you are being compared with 2014 practice, which flatters modern scores as care improves. Should I switch facilities over a high SIR?"
+    },
+    {
+     "id": "qag",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Bring the worksheet to your nephrologist."
+     },
+     "voice": "af_heart",
+     "src": "Dalrymple LS et al",
+     "say": "Not on one ratio alone. Check period, observed and predicted counts, catheter and fistula rates, hospitalization and mortality categories, patient experience, distance, and your own experience of care. Bring the worksheet to your nephrologist. A high SIR with honest reporting and a credible improvement plan may be safer than a zero that nobody can explain. What can a care partner actually do?"
+    },
+    {
+     "id": "qah",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Documented continuity changes outcomes and, when needed, wins grievances."
+     },
+     "voice": "am_michael",
+     "src": "Dalrymple LS et al",
+     "say": "Keep the dated log, attend care-plan meetings, send the written questions as the patient's representative, bridge hospital and dialysis records with copies, and watch access care. Care partners are the continuity the system lacks. Documented continuity changes outcomes and, when needed, wins grievances.",
+     "offer": true
+    }
+   ]
+  }
+ ],
+ "offer": {
+  "enabled": true,
+  "href": "https://payhip.com/b/c3HCL"
+ }
+}

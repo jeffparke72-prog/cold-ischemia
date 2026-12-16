@@ -1,0 +1,933 @@
+{
+ "title": "The Data They Collect on You",
+ "subtitle": "Registries, quality reporting, and research built on patient data patients never see, never consent to meaningfully, and cannot correct.",
+ "voice": "af_heart",
+ "date": "2027-06-10",
+ "package": "2027-06-10-data-they-collect",
+ "learn": [
+  [
+   "One Patient, Many Files",
+   ""
+  ],
+  [
+   "The Scale of the File",
+   ""
+  ],
+  [
+   "Form CMS-2728: Your First Federal File",
+   ""
+  ],
+  [
+   "EQRS: The Monthly Clinical Feed",
+   ""
+  ],
+  [
+   "The Forms That Follow You to the End",
+   ""
+  ],
+  [
+   "NHSN: Your Infections, Reported to CDC",
+   ""
+  ]
+ ],
+ "actionPlan": "Attendee Action Plan — \"The Data They Collect on You\"\nThe Cold Window · Thu June 10, 2027 · Cold Ischemia Foundation · coldischemia.foundation/webinar\n*Emailed to attendees at the end of the session. One page — keep it with your treatment folder.*\n\nThis week (30 minutes total)\n☐ Request your records electronically from your dialysis facility and, if listed/transplanted, your transplant center — the full designated record set. Specifically ask for a copy of Form CMS-2728 and any registry forms in your chart. HIPAA: usually within 30 days, reasonable cost-based fee.\n☐ Request an accounting of disclosures (6 years). Know the limit: treatment/payment/operations disclosures are excluded — what remains can still show research/oversight disclosures.\n☐ Photograph your facility's Performance Score Certificate (must be displayed prominently) and check its scores on Care Compare (Medicare.gov). If listed, check your program's SRTR program-specific report.\n\nThis month\n☐ Ask in writing: \"Show me my most recent monthly EQRS clinical submission. What registry records exist about me (EQRS, USRDS, OPTN, SRTR), how long are they retained, and how do I access and correct them?\" Keep the reply — or the refusal.\n☐ Transplant patients/candidates: write to the OPTN contractor's published privacy contact under Privacy Act System of Records 09-15-0055; ask whether a record about you exists and how to access/contest it.\n☐ Fix errors: file a HIPAA amendment request for anything wrong (provider must act in 60 days + one 30-day extension). If denied, submit a statement of disagreement — it becomes part of the record. Ask whether the correction propagates to the registries.\n\nOngoing\n☐ Keep a data log: date · request · who answered · what arrived. Bring it to appointments; share it with your care partner.\n☐ Answer ICH CAHPS honestly if surveyed — voluntary for you, mandatory for qualifying facilities, publicly reported.\n☐ If records are stalled without a lawful reason, note dates/names: information blocking is a regulated practice (21st Century Cures Act); complaints can go to HHS Office for Civil Rights / OIG.\n\nRemember\nMandatory reporting (EQRS, OPTN, NHSN) is a facility/program obligation — do not refuse dialysis, listing, or forms your Medicare eligibility depends on. The demand is visibility, correction, retention limits, and plain-language notice.\nNext sessions: Tuesdays & Thursdays 8–9 PM Eastern — https://www.coldischemia.foundation/webinar",
+ "planUrl": "webinar/episodes/2027-06-10/plan.html",
+ "sourcesUrl": "webinar/episodes/2027-06-10/sources.html",
+ "chapters": [
+  {
+   "id": "c01",
+   "title": "The Data They Collect on You",
+   "scenes": [
+    {
+     "id": "s01a",
+     "kicker": "Slide 1",
+     "title": "The Data They Collect on You",
+     "v": {
+      "t": "title",
+      "h": "The Data They Collect on You",
+      "sub": "Thursday, June 10, 2027 · 8 PM Eastern"
+     },
+     "voice": "af_heart",
+     "src": "Session framing; USRDS 2025 Annual Data Report.*",
+     "say": "Good evening, and welcome to The Cold Window. Tonight's session is called \"The Data They Collect on You.\" That title is deliberate. It is not \"data and innovation.\" It is not \"the promise of big data.\" It is about you — the person in the dialysis chair, the person on the waiting list, the person living with a transplant — and the files that are built about you, in systems you will probably never log into, under rules you were probably never shown, for purposes that range from the necessary to the commercial. Some of that collection saves lives. Organ matching cannot work without data. Infection surveillance cannot work without data. We will say that plainly tonight, because a conservative, evidence-based argument does not need exaggeration. But necessity is not the same as consent, and a legal permission is not the same as a patient ever being told, in plain language, what left the building."
+    },
+    {
+     "id": "s01b",
+     "kicker": "Slide 1 · continued",
+     "title": "The Data They Collect on You",
+     "v": {
+      "t": "title",
+      "h": "The Data They Collect on You",
+      "sub": "Tonight we follow your data from the first form to the research file."
+     },
+     "voice": "am_michael",
+     "src": "Session framing; USRDS 2025 Annual Data Report.*",
+     "say": "Here is the question to hold for the next hour. If a researcher, a regulator, a dialysis company, and a transplant program can all describe you in detail from their files, why is it so hard for you to see the same description, check it for errors, and correct it? Tonight we follow your data from the first form to the research file. Where it goes. Who can request it. What HIPAA actually protects, and where HIPAA stops. And what you can demand back, starting this week, without a lawyer and without permission from anyone's public-relations department."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "title": "How Tonight Works",
+   "scenes": [
+    {
+     "id": "s02a",
+     "kicker": "Slide 2",
+     "title": "How Tonight Works",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "One Patient, Many Files",
+       "EQRS: The Monthly Clinical Feed",
+       "ICH CAHPS: Your Voice, Also as Data",
+       "SRTR: Monthly Transfer, Identifiers Included",
+       "Medicare Claims: The Billing Biography",
+       "De-identified: Where HIPAA Ends"
+      ]
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Three ground rules. First, United States evidence only, and a source line on every content slide. If we give you a number, you can trace it. If we give you an opinion, we will label it as the Foundation's position, not dress it up as a study. Second, we will distinguish three things that are constantly blurred: data the government requires facilities to report, data used for research under a waiver or a data-use agreement, and de-identified data that can move in commercial markets once HIPAA no longer applies. Those are different doors, with different locks. Treating them as one scandal makes for a good slogan and a bad argument. Third, your questions go in writing in the chat. We take them at the end, and unanswered questions get a written follow-up. Nobody has to disclose their own medical history in public to ask about a system."
+    },
+    {
+     "id": "s02b",
+     "kicker": "Slide 2 · continued",
+     "title": "How Tonight Works",
+     "v": {
+      "t": "title",
+      "h": "How Tonight Works",
+      "sub": "The least the system owes them is a window into them."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "One more promise. We will not tell you to refuse dialysis, refuse listing, or sabotage a form your Medicare eligibility depends on. That would be reckless. The demand tonight is narrower and stronger: see the file, check the file, correct the file, and be told before your life becomes somebody else's dataset. Patients built these registries with their bodies and their years. The least the system owes them is a window into them."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "title": "One Patient, Many Files",
+   "scenes": [
+    {
+     "id": "s03a",
+     "kicker": "Slide 3",
+     "title": "One Patient, Many Files",
+     "v": {
+      "t": "quote",
+      "q": "Start with the map, because most patients imagine one medical record.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS EQRS Guidelines (rev. Nov 2026); HHS SRTR Privacy Impact Assessment; USRDS Researcher's Guide 2025.*",
+     "say": "Start with the map, because most patients imagine one medical record. There is no one record. There is your clinic chart. There is the ESRD Quality Reporting System — EQRS, the successor to CROWNWeb — where your dialysis facility enters admissions, discharges, clinical data, vaccinations, and federal forms. There is the United States Renal Data System, USRDS, which builds the national picture of kidney failure and supplies Standard Analysis Files to researchers. If you are listed or transplanted, there is the Organ Procurement and Transplantation Network, OPTN, which holds candidate, recipient, donor, and follow-up forms, and the Scientific Registry of Transplant Recipients, SRTR, which receives OPTN data monthly and turns it into program reports and research files. Add Medicare claims. Add CDC infection surveillance through the National Healthcare Safety Network. Add the patient-experience survey. One patient. Many files. Each with its own keeper, its own retention rule, and its own door for you — if there is a door at all."
+    },
+    {
+     "id": "s03b",
+     "kicker": "Slide 3 · continued",
+     "title": "One Patient, Many Files",
+     "v": {
+      "t": "title",
+      "h": "One Patient, Many Files",
+      "sub": "Notice who is missing from that map: you, as a user."
+     },
+     "voice": "am_michael",
+     "src": "CMS EQRS Guidelines (rev. Nov 2026); HHS SRTR Privacy Impact Assessment; USRDS Researcher's Guide 2025.*",
+     "say": "Notice who is missing from that map: you, as a user. Facilities log in. Researchers apply. Regulators audit. Programs preview their scores. The patient, the source of every field, is the one person with no dashboard. That is not a technology problem. The technology plainly exists. It is a choice about who the system was designed for, and tonight we name it as a choice."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "title": "The Scale of the File",
+   "scenes": [
+    {
+     "id": "s04a",
+     "kicker": "Slide 4",
+     "title": "The Scale of the File",
+     "v": {
+      "t": "quote",
+      "q": "At the end of 2023, 831,192 people were receiving treatment for ESRD.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "USRDS 2025 Annual Data Report, Introduction — https://usrds-adr.niddk.nih.gov/2025/introduction*",
+     "say": "Scale first, from the USRDS 2025 Annual Data Report. In 2023, 131,564 people started treatment for end-stage renal disease in the United States. At the end of 2023, 831,192 people were receiving treatment for ESRD. At the end of 2024, 273,041 people were living with a kidney transplant — about one-third of the ESRD population. Every one of those people is a registry record, and most are several. These are not volunteers in a study who signed a consent form with a study number and a phone number for questions. They are people who needed dialysis to live, or a transplant to live better, and whose reporting was a condition of the facility treating them, not a favour they were asked for."
+    },
+    {
+     "id": "s04b",
+     "kicker": "Slide 4 · continued",
+     "title": "The Scale of the File",
+     "v": {
+      "t": "title",
+      "h": "The Scale of the File",
+      "sub": "Without it, nobody could prove disparities, plan capacity, or catch a failing program."
+     },
+     "voice": "am_michael",
+     "src": "USRDS 2025 Annual Data Report, Introduction — https://usrds-adr.niddk.nih.gov/2025/introduction*",
+     "say": "That distinction matters. When a healthy volunteer joins a trial, consent is the price of admission for the researcher. When a kidney patient starts dialysis, data submission is the price of admission for the clinic — and the patient is rarely even told the meter is running. We are not arguing the national count should not exist. Without it, nobody could prove disparities, plan capacity, or catch a failing program. We are arguing that 831,192 people deserve to know they are counted, how, and by whom."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "title": "Form CMS-2728: Your First Federal File",
+   "scenes": [
+    {
+     "id": "s05a",
+     "kicker": "Slide 5",
+     "title": "Form CMS-2728: Your First Federal File",
+     "v": {
+      "t": "quote",
+      "q": "Your federal file usually begins with Form CMS-2728, the ESRD Medical Evidence Report.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "USRDS Researcher's Guide 2022/2025; CMS-2728 Federal Register notice, Dec 15, 2022.*",
+     "say": "Your federal file usually begins with Form CMS-2728, the ESRD Medical Evidence Report. The dialysis or transplant provider must submit it within 45 days of treatment initiation. It registers you at the onset of ESRD, establishes or reclassifies Medicare eligibility, and records demographics, insurance, primary cause of kidney failure, dialysis type and access, laboratory values, comorbidities, functional status, and whether you had nephrology care before you crashed into dialysis. Read that list again. Cause of failure. Comorbidities. Functional status. Insurance. That is a biography in checkboxes, completed at the worst month of many patients' lives, often from a chart the patient has never seen, by staff the patient may have just met."
+    },
+    {
+     "id": "s05b",
+     "kicker": "Slide 5 · continued",
+     "title": "Form CMS-2728: Your First Federal File",
+     "v": {
+      "t": "title",
+      "h": "Form CMS-2728: Your First Federal File",
+      "sub": "If the first file is wrong, everything built on it inherits the error."
+     },
+     "voice": "am_michael",
+     "src": "USRDS Researcher's Guide 2022/2025; CMS-2728 Federal Register notice, Dec 15, 2022.*",
+     "say": "And here is the part nobody explains at the chair. That form does not stay in a drawer. CMS shares this data with USRDS, and USRDS links it with OPTN data, Social Security mortality data, and Medicare records to report the costs, causes, and outcomes of kidney failure in America. A form you may have signed while exhausted, or never seen at all, becomes the foundation record researchers use for decades. So our first practical demand is simple: every patient gets a copy of their own 2728, automatically, and a chance to dispute the cause-of-failure code and comorbidity boxes before they harden into history. If the first file is wrong, everything built on it inherits the error."
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "title": "EQRS: The Monthly Clinical Feed",
+   "scenes": [
+    {
+     "id": "s06a",
+     "kicker": "Slide 6",
+     "title": "EQRS: The Monthly Clinical Feed",
+     "v": {
+      "t": "quote",
+      "q": "EQRS is, in CMS's own words, a cloud-based data collection system mandated by CMS.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS EQRS Patient Registry Data Management Guidelines, rev. Nov 2026; EQRS CY2025 submission deadlines.*",
+     "say": "After the first form comes the feed. EQRS is, in CMS's own words, a cloud-based data collection system mandated by CMS. Medicare-certified dialysis facilities must enter clinical data for all ESRD patients — hemodialysis data, vascular access data for every hemodialysis patient, peritoneal dialysis data — on a monthly submission schedule, with the month closing roughly two months after the reporting month ends. Admissions go in within five days. Discharges within five days of last treatment. Vaccinations when they occur. Peritoneal dialysis infections within thirty days of a peritonitis event. This is not an annual snapshot. It is a standing monthly report on your body: your access, your labs, your treatments, your infections, your vaccines."
+    },
+    {
+     "id": "s06b",
+     "kicker": "Slide 6 · continued",
+     "title": "EQRS: The Monthly Clinical Feed",
+     "v": {
+      "t": "title",
+      "h": "EQRS: The Monthly Clinical Feed",
+      "sub": "Facilities audit their batch submissions before deadlines, because missing data risks a payment reduction."
+     },
+     "voice": "am_michael",
+     "src": "CMS EQRS Patient Registry Data Management Guidelines, rev. Nov 2026; EQRS CY2025 submission deadlines.*",
+     "say": "Ask yourself when you last saw that monthly submission. Not your lab printout — the actual federal record your facility sent, in the fields CMS chose, with the values your facility entered. Most patients have never seen it, because no rule requires anyone to show it to them. Facilities audit their batch submissions before deadlines, because missing data risks a payment reduction. Who audits it for accuracy on behalf of the patient? Nobody. The deadline protects the payment. Nothing protects the person the data describes."
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "title": "The Forms That Follow You to the End",
+   "scenes": [
+    {
+     "id": "s07a",
+     "kicker": "Slide 7",
+     "title": "The Forms That Follow You to the End",
+     "v": {
+      "t": "quote",
+      "q": "You appear there as a count, which is exactly how systems learn to see you.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS EQRS Guidelines, rev. Nov 2026; CMS-2744A form and instructions.*",
+     "say": "Two more forms complete the dialysis picture. Form CMS-2744 is the annual facility survey: patient counts, additions and losses, treatments, training days, staffing, Medicare and vocational rehabilitation status. You appear there as a count, which is exactly how systems learn to see you. Form CMS-2746 is the ESRD Death Notification, submitted within fourteen days of a patient's death, recording the date and cause of death. The facility last responsible for your ongoing care completes it regardless of where you died. So the federal file that began within forty-five days of your first treatment closes with a form about your death, filed within two weeks, that your family will almost certainly never see."
+    },
+    {
+     "id": "s07b",
+     "kicker": "Slide 7 · continued",
+     "title": "The Forms That Follow You to the End",
+     "v": {
+      "t": "title",
+      "h": "The Forms That Follow You to the End",
+      "sub": "We raise the death form not for shock, but for accuracy."
+     },
+     "voice": "am_michael",
+     "src": "CMS EQRS Guidelines, rev. Nov 2026; CMS-2744A form and instructions.*",
+     "say": "We raise the death form not for shock, but for accuracy. Cause of death on that form feeds the mortality statistics that drive policy, program judgment, and research conclusions. If it is coded carelessly — and anyone who has watched a busy unit knows careless coding happens — the record of how you died is wrong in the national data forever, and your family has no routine way to check it. A system careful enough to demand the form in fourteen days should be careful enough to let the family verify it."
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "title": "NHSN: Your Infections, Reported to CDC",
+   "scenes": [
+    {
+     "id": "s08a",
+     "kicker": "Slide 8",
+     "title": "NHSN: Your Infections, Reported to CDC",
+     "v": {
+      "t": "quote",
+      "q": "Infection data travels a separate road.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CDC NHSN Dialysis Event Protocol and CMS ESRD QIP Rule FAQ — https://www.cdc.gov/nhsn/faqs/dialysis/faq-esrd-qip.html*",
+     "say": "Infection data travels a separate road. Dialysis facilities report dialysis events to the CDC's National Healthcare Safety Network, NHSN, under a defined protocol: intravenous antimicrobial starts, positive blood cultures, and pus, redness, or increased swelling at the vascular access site. Facilities must report every month, even if no events occurred, and a facility that does not submit twelve consecutive months of data under the protocol receives zero points for the bloodstream-infection measure in the quality program. The measure itself is a standardized infection ratio — observed bloodstream infections compared with predicted infections, stratified by vascular access type."
+    },
+    {
+     "id": "s08b",
+     "kicker": "Slide 8 · continued",
+     "title": "NHSN: Your Infections, Reported to CDC",
+     "v": {
+      "t": "title",
+      "h": "NHSN: Your Infections, Reported to CDC",
+      "sub": "Surveillance of patients without visibility for patients is the pattern of this entire evening."
+     },
+     "voice": "am_michael",
+     "src": "CDC NHSN Dialysis Event Protocol and CMS ESRD QIP Rule FAQ — https://www.cdc.gov/nhsn/faqs/dialysis/faq-esrd-qip.html*",
+     "say": "Let us be fair: this surveillance exists because bloodstream infections kill dialysis patients, and catheter-related infection is a real, preventable harm. We support counting infections. What we do not support is the patient learning about their own reported infection history last, or never. If your positive blood culture becomes a facility's ratio, you should be able to see that it was reported, how it was classified, and whether the access type recorded was the access you actually had. Surveillance of patients without visibility for patients is the pattern of this entire evening."
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "title": "ICH CAHPS: Your Voice, Also as Data",
+   "scenes": [
+    {
+     "id": "s09a",
+     "kicker": "Slide 9",
+     "title": "ICH CAHPS: Your Voice, Also as Data",
+     "v": {
+      "t": "quote",
+      "q": "Even your opinion becomes a dataset.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "ICH CAHPS Survey Fact Sheet, Dec 2023 — https://ICHCAHPS.org/Portals/0/Docs/ICHCAHPSSurveyFactSheet.pdf*",
+     "say": "Even your opinion becomes a dataset. The In-Center Hemodialysis Consumer Assessment of Healthcare Providers and Systems survey — ICH CAHPS — is conducted twice a year, in spring and fall. More than 7,200 in-center facilities typically participate, approximately 100,000 patients respond each survey period, and the mail survey contains 62 questions covering nephrologist communication, quality of center care and operations, and whether information was provided to you. Results are reported on Care Compare each April and October, and a facility needs at least thirty completed surveys across two periods for its results to be publicly reported."
+    },
+    {
+     "id": "s09b",
+     "kicker": "Slide 9 · continued",
+     "title": "ICH CAHPS: Your Voice, Also as Data",
+     "v": {
+      "t": "title",
+      "h": "ICH CAHPS: Your Voice, Also as Data",
+      "sub": "When the system says \"patient voice,\" check which patients, in which chairs, answering whose questions, on whose schedule."
+     },
+     "voice": "am_michael",
+     "src": "ICH CAHPS Survey Fact Sheet, Dec 2023 — https://ICHCAHPS.org/Portals/0/Docs/ICHCAHPSSurveyFactSheet.pdf*",
+     "say": "Sixty-two questions about whether anyone communicated with you, while the data systems we have described all evening communicate nothing back to you. There is an irony the industry should sit with. And notice the boundary: this is an in-center hemodialysis survey. Home dialysis and peritoneal dialysis patients, whose experience of data burden and abandonment is often the sharpest, are outside the main patient-experience instrument. When the system says \"patient voice,\" check which patients, in which chairs, answering whose questions, on whose schedule."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "title": "The QIP Scorecard: Your Data, Their Payment",
+   "scenes": [
+    {
+     "id": "s10a",
+     "kicker": "Slide 10",
+     "title": "The QIP Scorecard: Your Data, Their Payment",
+     "v": {
+      "t": "quote",
+      "q": "For reporting measures, points turn on whether the facility provided the required data.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS ESRD Quality Incentive Program — https://www.cms.gov/medicare/quality/end-stage-renal-disease-esrd-quality-incentive-program*",
+     "say": "Now follow the money, because data collection is never only about knowledge. The ESRD Quality Incentive Program, created by Congress in the Medicare Improvements for Patients and Providers Act of 2008, links a portion of dialysis payment directly to performance on quality measures. CMS scores each facility, produces a Total Performance Score, and reduces payments to facilities that do not meet performance standards — by up to two percent. For clinical measures, CMS compares a facility both with national values and with its own prior performance. For reporting measures, points turn on whether the facility provided the required data. Your labs, your access, your infections, your hospitalizations, your survey answers: aggregated, risk-adjusted, and converted into a payment adjustment."
+    },
+    {
+     "id": "s10b",
+     "kicker": "Slide 10 · continued",
+     "title": "The QIP Scorecard: Your Data, Their Payment",
+     "v": {
+      "t": "title",
+      "h": "The QIP Scorecard: Your Data, Their Payment",
+      "sub": "We are against a scorecard the scored-upon cannot inspect."
+     },
+     "voice": "am_michael",
+     "src": "CMS ESRD Quality Incentive Program — https://www.cms.gov/medicare/quality/end-stage-renal-disease-esrd-quality-incentive-program*",
+     "say": "Two percent sounds small until you multiply it across every treatment, every patient, every month, for a year. Then you understand why facilities chase the measures — and why a patient can feel like a denominator with a pulse. We are not against paying for quality. We are against a scorecard the scored-upon cannot inspect. A facility receives preview and final Performance Score Reports through EQRS in July and December, with time to review its rates before public reporting. Where is the patient's preview report? Where is the thirty-day window for the person whose hospitalization moved the ratio to say, \"that admission was miscoded\"? The facility gets due process. The patient gets a chair."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "title": "Care Compare: Public Scores, Private Inputs",
+   "scenes": [
+    {
+     "id": "s11a",
+     "kicker": "Slide 11",
+     "title": "Care Compare: Public Scores, Private Inputs",
+     "v": {
+      "t": "quote",
+      "q": "The public can judge the facility.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS Public Reporting & Certificates — https://www.cms.gov/medicare/quality/end-stage-renal-disease-esrd-quality-incentive-program/public-reporting-certificates*",
+     "say": "The public face of all this reporting is Care Compare on Medicare.gov, where CMS posts each facility's Total Performance Score and its score on each individual measure. Facilities must also display a Performance Score Certificate, in a prominent location, within fifteen business days of its release. That transparency is real, and patients choosing a facility should use it. But notice its direction. The output is public. The inputs — your monthly clinical record, your event classifications, your survey responses in aggregate — remain inside systems you cannot enter. The public can judge the facility. The patient cannot audit the evidence."
+    },
+    {
+     "id": "s11b",
+     "kicker": "Slide 11 · continued",
+     "title": "Care Compare: Public Scores, Private Inputs",
+     "v": {
+      "t": "title",
+      "h": "Care Compare: Public Scores, Private Inputs",
+      "sub": "A patient who fears being labelled difficult will soften a survey answer."
+     },
+     "voice": "am_michael",
+     "src": "CMS Public Reporting & Certificates — https://www.cms.gov/medicare/quality/end-stage-renal-disease-esrd-quality-incentive-program/public-reporting-certificates*",
+     "say": "That asymmetry produces a predictable distortion. A facility that fears a measure will manage the measure. A patient who fears being labelled difficult will soften a survey answer. And nobody in the chain is rewarded for asking whether the underlying field was true. Conservative reform does not mean abolishing public reporting; it means completing it. Publish the score, yes — and give every patient a plain-language copy of what was submitted about them, so the score rests on records the recorded have actually seen."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "title": "OPTN: The Transplant File",
+   "scenes": [
+    {
+     "id": "s12a",
+     "kicker": "Slide 12",
+     "title": "OPTN: The Transplant File",
+     "v": {
+      "t": "quote",
+      "q": "Donor registration forms capture donor demographics, comorbidities, infectious status, and cause of death.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Axelrod et al., Big Data in Organ Transplantation, Am J Transplant — https://www.amjtransplant.org/article/S1600-6135(22)25547-6/fulltext*",
+     "say": "Cross to transplantation, where the file gets deeper because the stakes are allocation itself. Since 1987, the OPTN has collected data on all transplant recipients and waitlist registrants for solid organ transplantation, and on all living and deceased organ donors. The Transplant Candidate Registration form captures demographics, prior transplant history, height, weight, blood type, comorbidities, and organ-specific clinical detail at listing. The Transplant Recipient Registration form captures pre-transplant clinical data, infectious disease status, cold ischemia time, procedure type, early rejection, discharge labs, and immunosuppressive medications. The Transplant Recipient Follow-up form then tracks vital status, cause of death, graft status, education, and employment at follow-up. Donor registration forms capture donor demographics, comorbidities, infectious status, and cause of death."
+    },
+    {
+     "id": "s12b",
+     "kicker": "Slide 12 · continued",
+     "title": "OPTN: The Transplant File",
+     "v": {
+      "t": "title",
+      "h": "OPTN: The Transplant File",
+      "sub": "This is not a waiting-list ticket stub; it is a longitudinal biography held by a national network."
+     },
+     "voice": "am_michael",
+     "src": "Axelrod et al., Big Data in Organ Transplantation, Am J Transplant — https://www.amjtransplant.org/article/S1600-6135(22)25547-6/fulltext*",
+     "say": "Employment. Education. Infectious status. Cause of death. This is not a waiting-list ticket stub; it is a longitudinal biography held by a national network. Much of it is plainly necessary — matching organs safely demands exactly this kind of detail, and no serious person proposes allocating kidneys by lottery and good intentions. But necessity at collection does not answer the questions that follow: how long is it kept, who else receives it, and how does the candidate see and correct their own registration? A wrong comorbidity or a stale functional-status entry is not a clerical footnote when it can shape how a program, a researcher, or an allocation model sees you."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "title": "SRTR: Monthly Transfer, Identifiers Included",
+   "scenes": [
+    {
+     "id": "s13a",
+     "kicker": "Slide 13",
+     "title": "SRTR: Monthly Transfer, Identifiers Included",
+     "v": {
+      "t": "quote",
+      "q": "OPTN data does not sit still.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "HHS Privacy Impact Assessments, SRTR and OPTN (2025–2026) — https://www.hhs.gov/sites/default/files/pia-hrsa-national-organ-procurement-transplantation-network.pdf*",
+     "say": "OPTN data does not sit still. Data in the SRTR registry are provided monthly by the OPTN, submitted by transplant centers, histocompatibility laboratories, and organ procurement organizations. The federal privacy assessment for SRTR lists what the registry receives: Social Security number, first and last names, state and zip code of residence, ethnicity and race, sex, date of birth, citizenship, highest education level, source of payment, blood type, and detailed medical information — supplemented by CMS end-stage renal disease data and the Limited Access Death Master File for death ascertainment. The OPTN privacy assessment adds address, histocompatibility information, immunosuppressive medication, health coverage, employment, and education, and states that the records are currently unscheduled and retained indefinitely pending a disposition schedule approved by the National Archives."
+    },
+    {
+     "id": "s13b",
+     "kicker": "Slide 13 · continued",
+     "title": "SRTR: Monthly Transfer, Identifiers Included",
+     "v": {
+      "t": "title",
+      "h": "SRTR: Monthly Transfer, Identifiers Included",
+      "sub": "If a private company told you that, you would ask questions."
+     },
+     "voice": "am_michael",
+     "src": "HHS Privacy Impact Assessments, SRTR and OPTN (2025–2026) — https://www.hhs.gov/sites/default/files/pia-hrsa-national-organ-procurement-transplantation-network.pdf*",
+     "say": "Retained indefinitely. Sit with those two words. Not \"for the duration of your listing.\" Not \"until your graft fails or you die, plus a defined period.\" Indefinitely, pending a schedule. We are not claiming your name is posted on a website; it is not, and SRTR states no personally identifiable information is hosted on its public site. We are claiming something documented and harder to wave away: identified records about candidates, recipients, and donors move monthly between federal contractors, are enriched from other federal files, and have no approved end date. If a private company told you that, you would ask questions. A federal registry should face the same questions."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "title": "Research Files: SAFs and STAR Files",
+   "scenes": [
+    {
+     "id": "s14a",
+     "kicker": "Slide 14",
+     "title": "Research Files: SAFs and STAR Files",
+     "v": {
+      "t": "quote",
+      "q": "From those registries, research files are built and released.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "SRTR Data Requests — https://srtr.hrsa.gov/requesting-data/data-requests/ ; OPTN Data Request Instructions — https://hrsa.unos.org/DataRequestInstructions*",
+     "say": "From those registries, research files are built and released. SRTR responds to reasonable public requests for data to support bona fide research under the OPTN Final Rule, and releases patient-level Standard Analysis Files under a signed data use agreement that must be renewed every three years. Simple aggregated requests that take under two hours of staff time are handled as information requests; complex requests are charged at 125 dollars per hour. On the OPTN side, STAR files — Standard Transplant Analysis and Research files — are limited datasets containing patient-level information about recipients, deceased and living donors, and waiting-list candidates back to October 1, 1987, updated quarterly, released under a data use agreement. Patient-identified datasets require HRSA approval, a data use agreement, a security plan, a research plan, and an approved institutional review board."
+    },
+    {
+     "id": "s14b",
+     "kicker": "Slide 14 · continued",
+     "title": "Research Files: SAFs and STAR Files",
+     "v": {
+      "t": "title",
+      "h": "Research Files: SAFs and STAR Files",
+      "sub": "A researcher with a protocol can obtain patient-level records reaching back to 1987."
+     },
+     "voice": "am_michael",
+     "src": "SRTR Data Requests — https://srtr.hrsa.gov/requesting-data/data-requests/ ; OPTN Data Request Instructions — https://hrsa.unos.org/DataRequestInstructions*",
+     "say": "Those safeguards are real, and we will not pretend otherwise. A data use agreement is not a handshake, and an IRB is not nothing. But notice the direction of access once again. A researcher with a protocol can obtain patient-level records reaching back to 1987. The patient in those records cannot obtain their own registry extract through any comparable, advertised, patient-facing route. The system built an application process for studying you. It did not build one for showing you. That is the gap this Foundation exists to close."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "title": "USRDS: Four Million Patient Records",
+   "scenes": [
+    {
+     "id": "s15a",
+     "kicker": "Slide 15",
+     "title": "USRDS: Four Million Patient Records",
+     "v": {
+      "t": "quote",
+      "q": "The kidney registry's research scale deserves its own slide.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "USRDS Researcher's Guide 2025 — https://www.niddk.nih.gov/-/media/Files/USRDS/For-Researchers/2025/USRDS_Researcher_Guide_2025.pdf*",
+     "say": "The kidney registry's research scale deserves its own slide. The USRDS 2025 Researcher's Guide reports Standard Analysis Files containing 4,040,067 patient records, 4,064,904 medical-evidence records, and 11,350,060 treatment-history records. USRDS provides these files to researchers inside and outside its Coordinating Center, and its Annual Data Report is the standard reference on kidney disease in the United States. Again, the value is genuine: without USRDS, claims about incidence, mortality, modality, and transplantation would be guesswork, and guesswork in this field usually serves whoever already holds power."
+    },
+    {
+     "id": "s15b",
+     "kicker": "Slide 15 · continued",
+     "title": "USRDS: Four Million Patient Records",
+     "v": {
+      "t": "title",
+      "h": "USRDS: Four Million Patient Records",
+      "sub": "When a paper is published from these files, the acknowledgment thanks the data system."
+     },
+     "voice": "am_michael",
+     "src": "USRDS Researcher's Guide 2025 — https://www.niddk.nih.gov/-/media/Files/USRDS/For-Researchers/2025/USRDS_Researcher_Guide_2025.pdf*",
+     "say": "But four million patient records also means four million people, most of whom never consented to research in any meaningful sense, because the collection was mandatory reporting tied to treatment and Medicare eligibility. When a paper is published from these files, the acknowledgment thanks the data system. It does not thank you, and it does not report back to you what was learned from your years on dialysis. A mature research culture would treat the registry population as a constituency owed findings, corrections, and respect — not as raw material that happens to breathe."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "title": "Medicare Claims: The Billing Biography",
+   "scenes": [
+    {
+     "id": "s16a",
+     "kicker": "Slide 16",
+     "title": "Medicare Claims: The Billing Biography",
+     "v": {
+      "t": "quote",
+      "q": "CMS charges fees to recoup the cost of making the data available.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS Research Identifiable File Data Use Agreement Policy Guide — https://www.cms.gov/files/document/research-identifiable-file-data-use-agreement-policies.pdf*",
+     "say": "Alongside the registries sits the claims record: every billed treatment, hospitalization, procedure, and service, assembled into CMS research files. CMS maintains identifiable data files, limited data set files, and public use files. Research Identifiable Files may contain protected health information and personally identifiable information, and requesting organizations must enter a data use agreement with CMS, work through the Research Data Assistance Center, document a HIPAA waiver of authorization, and pass review by the CMS Data Disclosure Board for compliance with HIPAA, the Privacy Act, and CMS data policy. CMS charges fees to recoup the cost of making the data available."
+    },
+    {
+     "id": "s16b",
+     "kicker": "Slide 16 · continued",
+     "title": "Medicare Claims: The Billing Biography",
+     "v": {
+      "t": "title",
+      "h": "Medicare Claims: The Billing Biography",
+      "sub": "Convenience for researchers cannot be the end of the ethical conversation."
+     },
+     "voice": "am_michael",
+     "src": "CMS Research Identifiable File Data Use Agreement Policy Guide — https://www.cms.gov/files/document/research-identifiable-file-data-use-agreement-policies.pdf*",
+     "say": "A waiver of authorization. That phrase should be taught to every kidney patient, because it is the legal hinge of this whole evening. It means an institutional review board or privacy board decided the research could not practicably be conducted if every patient had to be asked — so nobody was asked. Sometimes that judgment is correct; asking four million people, many deceased, is not practicable, and important research would die. But a system that waives your authorization for its convenience owes you, at minimum, transparency about the waiver: what studies, what files, what findings. Convenience for researchers cannot be the end of the ethical conversation."
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "title": "HIPAA: What It Actually Permits",
+   "scenes": [
+    {
+     "id": "s17a",
+     "kicker": "Slide 17",
+     "title": "HIPAA: What It Actually Permits",
+     "v": {
+      "t": "quote",
+      "q": "HIPAA is real, but it is not what the waiting-room poster implies.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "HHS OCR, HIPAA Privacy Rule and Research — https://www.hhs.gov/sites/default/files/ocr/privacy/hipaa/understanding/special/research/research.pdf*",
+     "say": "Now the law patients are quoted at the front desk. HIPAA is real, but it is not what the waiting-room poster implies. Covered entities may use and disclose protected health information without your authorization for treatment, payment, and health care operations. Research use is permitted with your authorization, or without it under defined conditions, including an IRB or privacy board waiver, preparatory-to-research representations, limited data sets under a data use agreement, and de-identified data, which may always be used for research. HIPAA also permits disclosures required by law and for public-health and health-oversight purposes — which is the legal road much mandatory registry reporting travels."
+    },
+    {
+     "id": "s17b",
+     "kicker": "Slide 17 · continued",
+     "title": "HIPAA: What It Actually Permits",
+     "v": {
+      "t": "title",
+      "h": "HIPAA: What It Actually Permits",
+      "sub": "HIPAA is a set of permitted flows with safeguards, not a vault with your key."
+     },
+     "voice": "am_michael",
+     "src": "HHS OCR, HIPAA Privacy Rule and Research — https://www.hhs.gov/sites/default/files/ocr/privacy/hipaa/understanding/special/research/research.pdf*",
+     "say": "So when a staff member says, \"HIPAA prevents us from showing you that,\" be skeptical, and when anyone says, \"HIPAA means nothing about you can move without your signature,\" be equally skeptical. HIPAA is a set of permitted flows with safeguards, not a vault with your key. The honest sentence is this: a great deal of your information moves lawfully without your specific consent, because Congress and regulators decided treatment, payment, operations, oversight, and waived research should not wait for signatures. You may agree or disagree with that balance. But you cannot defend rights you have been misled about, in either direction."
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "title": "Your HIPAA Rights — and Their Edges",
+   "scenes": [
+    {
+     "id": "s18a",
+     "kicker": "Slide 18",
+     "title": "Your HIPAA Rights — and Their Edges",
+     "v": {
+      "t": "quote",
+      "q": "Your rights inside HIPAA are specific, and you should use them precisely.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "HHS Model Notice of Privacy Practices — https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/privacy-practices-health-plan/index.html*",
+     "say": "Your rights inside HIPAA are specific, and you should use them precisely. You may inspect and obtain a copy of your health and claims records, usually within thirty days, for a reasonable cost-based fee. You may ask the provider to correct records you believe are incorrect or incomplete; the provider must act within sixty days, with one thirty-day extension, and if it denies your amendment it must explain why in writing, and you may submit a statement of disagreement that becomes part of the record. You may request an accounting of disclosures for six years prior — but disclosures for treatment, payment, and health care operations are excluded, which removes the largest flows from the list. You may ask to limit what is shared, but the provider is generally not required to agree, except in the narrow self-pay circumstance."
+    },
+    {
+     "id": "s18b",
+     "kicker": "Slide 18 · continued",
+     "title": "Your HIPAA Rights — and Their Edges",
+     "v": {
+      "t": "title",
+      "h": "Your HIPAA Rights — and Their Edges",
+      "sub": "Accounting: six years, minus the main roads your data actually travels."
+     },
+     "voice": "am_michael",
+     "src": "HHS Model Notice of Privacy Practices — https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/privacy-practices-health-plan/index.html*",
+     "say": "Read those edges carefully, because they define the real battlefield. Access: strong, use it. Amendment: a right to ask, not a right to prevail — but your statement of disagreement travels with the record, and that matters. Accounting: six years, minus the main roads your data actually travels. Restriction: mostly a request the system may decline. And none of these rights, by themselves, hands you your EQRS submission, your OPTN registration extract, or your USRDS record in a patient-friendly form. HIPAA governs the covered entity's record set. The registry file lives elsewhere, under other authorities. That is why tonight's action plan sends you to more than one door."
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "title": "De-identified: Where HIPAA Ends",
+   "scenes": [
+    {
+     "id": "s19a",
+     "kicker": "Slide 19",
+     "title": "De-identified: Where HIPAA Ends",
+     "v": {
+      "t": "quote",
+      "q": "The other method is expert determination that re-identification risk is very small.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "45 CFR 164.514; The Century Foundation, Strengthening Protection of Patient Medical Data — https://tcf.org/content/report/strengthening-protection-patient-medical-data/*",
+     "say": "The most important boundary in American health-data law is de-identification. Properly de-identified health information is no longer protected health information, and the HIPAA Privacy Rule does not limit how it is disclosed. One method, safe harbor, removes eighteen categories of identifiers — names, small geography, dates beyond the year, contact details, Social Security and record numbers, and the rest — with no actual knowledge that what remains could identify someone. The other method is expert determination that re-identification risk is very small. By contrast, selling identifiable protected health information generally requires your written authorization stating the disclosure will result in payment. Remove the identifiers correctly, and that authorization requirement falls away with HIPAA itself."
+    },
+    {
+     "id": "s19b",
+     "kicker": "Slide 19 · continued",
+     "title": "De-identified: Where HIPAA Ends",
+     "v": {
+      "t": "title",
+      "h": "De-identified: Where HIPAA Ends",
+      "sub": "We have no evidence that OPTN, SRTR, or USRDS sell your identified record, and we will not claim they do."
+     },
+     "voice": "am_michael",
+     "src": "45 CFR 164.514; The Century Foundation, Strengthening Protection of Patient Medical Data — https://tcf.org/content/report/strengthening-protection-patient-medical-data/*",
+     "say": "Here we must be exact, because credibility is our currency. We have no evidence that OPTN, SRTR, or USRDS sell your identified record, and we will not claim they do. The documented concern is the wider ecosystem: a Century Foundation report describes anonymized patient data routinely sold and traded to third parties in for-profit commerce unrelated to treatment, flowing from pharmacies, insurers, labs, and record systems to data miners, with re-identification risk growing as datasets are linked. A federal advisory committee heard the same warning about registries: data collected for specific purposes can trickle downstream, be mixed with large datasets, and sit almost completely outside regulatory requirements once de-identified. Kidney patients, with rare combinations of diagnosis, modality, transplant history, geography, and dates, should understand that \"de-identified\" describes a legal status, not a physical guarantee."
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "title": "The Consent Gap, Stated Honestly",
+   "scenes": [
+    {
+     "id": "s20a",
+     "kicker": "Slide 20",
+     "title": "The Consent Gap, Stated Honestly",
+     "v": {
+      "t": "quote",
+      "q": "Tier one, mandatory reporting: EQRS clinical data, federal forms, OPTN registration, NHSN events.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS EQRS Guidelines; HHS OCR Research guidance; SRTR/OPTN data-request policies (above).*",
+     "say": "So where does that leave consent? Three tiers. Tier one, mandatory reporting: EQRS clinical data, federal forms, OPTN registration, NHSN events. Your facility must report; your meaningful consent is not the mechanism, and refusing treatment to stop the reporting is not a sane option. Tier two, waived or agreement-based research: registry and claims files released under data use agreements, IRB waivers, and federal disclosure review. Safeguards exist; your individual authorization does not. Tier three, de-identified commercial flow: outside HIPAA, governed by contracts, state law in places, and Federal Trade Commission authority over unfair or deceptive practices, rather than by your signature. In none of the three tiers were most kidney patients ever given a plain-language explanation and a real choice."
+    },
+    {
+     "id": "s20b",
+     "kicker": "Slide 20 · continued",
+     "title": "The Consent Gap, Stated Honestly",
+     "v": {
+      "t": "title",
+      "h": "The Consent Gap, Stated Honestly",
+      "sub": "Our answer is that impractical consent does not excuse absent transparency."
+     },
+     "voice": "am_michael",
+     "src": "CMS EQRS Guidelines; HHS OCR Research guidance; SRTR/OPTN data-request policies (above).*",
+     "say": "The industry answer is that consent at scale is impractical, and for tier one and much of tier two, that is partly true. Our answer is that impractical consent does not excuse absent transparency. If you cannot ask four million people, you can still tell every living patient, at dialysis initiation and at listing, in one page: these are the registries, these are the fields, this is the retention, these are the research routes, this is how you see and dispute your record. That page does not exist as a universal patient right today. Demanding it is not anti-research. It is the minimum respect owed to the population that makes the research possible."
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "title": "Errors Travel Further Than Corrections",
+   "scenes": [
+    {
+     "id": "s21a",
+     "kicker": "Slide 21",
+     "title": "Errors Travel Further Than Corrections",
+     "v": {
+      "t": "quote",
+      "q": "A vascular access type recorded wrong in the month an infection is reported.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS EQRS Guidelines; Quality Insights EQRS data-collection guidance; HHS HIPAA amendment right (above).*",
+     "say": "Now consider error, because every dataset we have described is only as honest as its weakest field. A cause of kidney failure coded from an incomplete chart. A comorbidity checkbox ticked, or missed. A vascular access type recorded wrong in the month an infection is reported. Employment or education carried forward on a follow-up form long after life changed. Race and ethnicity recorded by observation rather than self-report — a practice EQRS guidance has had to address by documenting whether race and ethnicity were self-reported, reported by family, or declined. Each error is small. Linked across EQRS, USRDS, OPTN, SRTR, and claims, small errors become risk adjustment, program judgment, allocation research, and published conclusions about people like you."
+    },
+    {
+     "id": "s21b",
+     "kicker": "Slide 21 · continued",
+     "title": "Errors Travel Further Than Corrections",
+     "v": {
+      "t": "title",
+      "h": "Errors Travel Further Than Corrections",
+      "sub": "You can amend your clinic chart under HIPAA and still leave the registry extract untouched."
+     },
+     "voice": "am_michael",
+     "src": "CMS EQRS Guidelines; Quality Insights EQRS data-collection guidance; HHS HIPAA amendment right (above).*",
+     "say": "And the correction path is fragmented exactly where the data path is integrated. You can amend your clinic chart under HIPAA and still leave the registry extract untouched. You can win a statement of disagreement in one record set while the research file already released carries the original field. Nobody sends you a notice saying your record was included in a study, so nobody invites you to check the fields that study relied on. A conservative system — one that distrusts unchecked power and unchecked data alike — would build correction propagation: fix it at the source, flag it downstream, and tell the patient it was done. Until then, your job is to create the paper trail yourself, in writing, at every door."
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "title": "What You Can Actually Get Back",
+   "scenes": [
+    {
+     "id": "s22a",
+     "kicker": "Slide 22",
+     "title": "What You Can Actually Get Back",
+     "v": {
+      "t": "quote",
+      "q": "Second, an accounting of disclosures, knowing its treatment-payment-operations exclusion, because what remains can still reveal research and oversight…",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Federal Register, OPTN/SRTR System of Records 09-15-0055, Aug 1, 2022; HHS OIG/ASTP-ONC Information Blocking Enforcement Alert, Sep 4, 2025.*",
+     "say": "Enough diagnosis. Here is what you can actually obtain. First, your clinic and transplant-center records under HIPAA access — request the designated record set, electronically, and specifically ask for copies of Form CMS-2728 and any death-notification or registry forms held in your chart. Second, an accounting of disclosures, knowing its treatment-payment-operations exclusion, because what remains can still reveal research and oversight disclosures. Third, for the transplant registry, the OPTN/SRTR system is a federal Privacy Act system of records, number 09-15-0055, with record access procedures for individuals to request whether a record about them exists and to seek access; the OPTN contractor's privacy contact is published in the system notice. Fourth, public outputs: your facility's Care Compare scores and Performance Score Certificate, and SRTR program-specific reports for transplant programs, so you can judge the institutions judging you."
+    },
+    {
+     "id": "s22b",
+     "kicker": "Slide 22 · continued",
+     "title": "What You Can Actually Get Back",
+     "v": {
+      "t": "title",
+      "h": "What You Can Actually Get Back",
+      "sub": "Use the law that exists while demanding the transparency that does not."
+     },
+     "voice": "am_michael",
+     "src": "Federal Register, OPTN/SRTR System of Records 09-15-0055, Aug 1, 2022; HHS OIG/ASTP-ONC Information Blocking Enforcement Alert, Sep 4, 2025.*",
+     "say": "Add the information-blocking rule to your toolkit. The 21st Century Cures Act defines information blocking as a practice likely to interfere with access, exchange, or use of electronic health information, except as required by law or covered by an exception, and federal agencies issued a joint enforcement alert in September 2025 calling stopping it a top priority. If a provider stalls your electronic records without a lawful exception, that is no longer just poor service; it is a regulated practice with a complaint path. Use the law that exists while demanding the transparency that does not."
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "title": "Questions in Writing",
+   "scenes": [
+    {
+     "id": "s23a",
+     "kicker": "Slide 23",
+     "title": "Questions in Writing",
+     "v": {
+      "t": "quote",
+      "q": "One: show me my CMS-2728 and my most recent monthly EQRS clinical submission.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Questions derived from CMS, HHS, OPTN/SRTR sources cited tonight.*",
+     "say": "Before the action plan, the questions we want you to put in writing — to your facility, your transplant program, and your representatives. One: show me my CMS-2728 and my most recent monthly EQRS clinical submission. Two: what registry records exist about me — EQRS, USRDS, OPTN, SRTR — and what is the patient access route for each? Three: how long are my identified registry records retained, and under what approved schedule? Four: has my information been disclosed for research under a waiver, and will you provide the accounting HIPAA allows? Five: if a field about me is wrong, what is your correction process, and does the correction propagate to the registries?"
+    },
+    {
+     "id": "s23b",
+     "kicker": "Slide 23 · continued",
+     "title": "Questions in Writing",
+     "v": {
+      "t": "title",
+      "h": "Questions in Writing",
+      "sub": "If a facility can produce your submission in a day, say so; good practice should be named and copied."
+     },
+     "voice": "am_michael",
+     "src": "Questions derived from CMS, HHS, OPTN/SRTR sources cited tonight.*",
+     "say": "Put those questions in the chat tonight as well, because the pattern of answers — and non-answers — is itself evidence. If a facility can produce your submission in a day, say so; good practice should be named and copied. If you are told HIPAA forbids showing you your own form, write down who said it and when, because that claim deserves scrutiny. Patients comparing notes, carefully and in writing, is how a scattered population becomes a constituency no registry can ignore."
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "title": "Your Action Plan",
+   "scenes": [
+    {
+     "id": "s24a",
+     "kicker": "Slide 24",
+     "title": "Your Action Plan",
+     "v": {
+      "t": "quote",
+      "q": "Your action plan is being emailed to attendees, and it fits on one page because it has to survive contact with a dialysis schedule. This week: request your…",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Attendee action plan (emailed); HHS HIPAA rights; CMS Care Compare.*",
+     "say": "Your action plan is being emailed to attendees, and it fits on one page because it has to survive contact with a dialysis schedule. This week: request your records electronically, including your 2728; request an accounting of disclosures; and photograph your facility's Performance Score Certificate and check its Care Compare scores. This month: if you are listed or transplanted, write to the OPTN contractor's privacy contact under the Privacy Act system notice and ask what record exists about you and how to access and contest it; file HIPAA amendment requests for anything wrong, and statements of disagreement where you are refused. Ongoing: keep a data log — date, request, who answered, what arrived — and bring it to your care partner, your social worker, and your next appointment."
+    },
+    {
+     "id": "s24b",
+     "kicker": "Slide 24 · continued",
+     "title": "Your Action Plan",
+     "v": {
+      "t": "title",
+      "h": "Your Action Plan",
+      "sub": "None of this requires refusing care, and none of it requires trusting us."
+     },
+     "voice": "am_michael",
+     "src": "Attendee action plan (emailed); HHS HIPAA rights; CMS Care Compare.*",
+     "say": "None of this requires refusing care, and none of it requires trusting us. It requires treating your file as part of your treatment, because the system already does. Your access type is a measure. Your infection is a ratio. Your survival is a program report. Your death will be a form filed in fourteen days. The only question is whether you will be a participant in that record or merely its subject. Choose participant, and make them put the refusal in writing if they disagree."
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "title": "Closing",
+   "scenes": [
+    {
+     "id": "s25a",
+     "kicker": "Slide 25",
+     "title": "Closing",
+     "v": {
+      "t": "quote",
+      "q": "The Cold Ischemia Foundation is an independent care-partner advocacy platform.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "coldischemia.foundation; https://www.coldischemia.foundation/webinar*",
+     "say": "The Cold Ischemia Foundation is an independent care-partner advocacy platform. We take no funding from the drug, dialysis, hospital, insurer, or advocacy groups we scrutinize, which is why we can say plainly tonight that mandatory registries must come with patient visibility, correction rights that propagate, retention limits with approved schedules, and plain-language notice before a life becomes a dataset. Join us Tuesdays and Thursdays, 8 to 9 PM Eastern, at coldischemia.foundation, and register at coldischemia.foundation/webinar. If you want a deeper guide to the waiting years, The Kidney Clock is linked on this closing slide — low-pressure, take it or leave it. Now, your written questions."
+    }
+   ]
+  },
+  {
+   "id": "cqa",
+   "title": "Your questions, answered",
+   "scenes": [
+    {
+     "id": "qaa",
+     "kicker": "Questions",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Use the Ask a question button at any time"
+     },
+     "voice": "af_heart",
+     "src": "HIPAA de-identification / sale rules: 45 CFR 164.502, 164.508, 164.514 (18 safe-harbor…; CMS-2728 Federal Register notice (Dec 15, 2022):",
+     "say": "Now, your questions. Use the Ask a question button on your screen at any time; every question goes to the Foundation, and you will get an answer by email. While you type, here are the questions people ask most often about tonight’s topic."
+    },
+    {
+     "id": "qab",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Do not refuse treatment over it."
+     },
+     "voice": "af_heart",
+     "src": "HIPAA de-identification / sale rules: 45 CFR 164.502, 164.508, 164.514 (18 safe-harbor…; CMS-2728 Federal Register notice (Dec 15, 2022):",
+     "say": "Can I opt out of USRDS or OPTN? Not in any practical, advertised way while receiving dialysis or seeking a transplant, because reporting is a facility and program obligation tied to Medicare certification and OPTN membership, not a patient enrollment you signed. Do not refuse treatment over it. Instead, demand visibility and correction, and support policy that adds patient notice, access, and retention limits to mandatory collection. (CMS EQRS Guidelines; OPTN Final Rule data provisions.) Is my name being sold?"
+    },
+    {
+     "id": "qac",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Identifiable protected health information generally cannot be sold without your written authorization stating payment will result."
+     },
+     "voice": "am_michael",
+     "src": "HIPAA de-identification / sale rules: 45 CFR 164.502, 164.508, 164.514 (18 safe-harbor…; CMS-2728 Federal Register notice (Dec 15, 2022):",
+     "say": "Identifiable protected health information generally cannot be sold without your written authorization stating payment will result. De-identified data sits outside HIPAA and can be traded commercially, which is documented in the wider health-data market. We have no evidence the federal kidney and transplant registries sell identified records, and anyone claiming otherwise should produce evidence. (45 CFR 164.502, 164.508, 164.514; Century Foundation report.) How do I see my OPTN record?"
+    },
+    {
+     "id": "qad",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "The clinic says HIPAA stops them showing me the 2728."
+     },
+     "voice": "af_heart",
+     "src": "HIPAA de-identification / sale rules: 45 CFR 164.502, 164.508, 164.514 (18 safe-harbor…; CMS-2728 Federal Register notice (Dec 15, 2022):",
+     "say": "Start with your transplant program's records under HIPAA, then use the Privacy Act route in the OPTN/SRTR system of records notice, 09-15-0055, writing to the OPTN contractor's published privacy contact to ask whether a record about you exists and how to access and contest it. Keep copies and dates; if refused, ask for the legal basis in writing. (Federal Register, Aug 1, 2022.) The clinic says HIPAA stops them showing me the 2728. True?"
+    },
+    {
+     "id": "qae",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "HIPAA gives you access to protected health information in the designated record set, usually within thirty days."
+     },
+     "voice": "am_michael",
+     "src": "HIPAA de-identification / sale rules: 45 CFR 164.502, 164.508, 164.514 (18 safe-harbor…; CMS-2728 Federal Register notice (Dec 15, 2022):",
+     "say": "Treat that claim with skepticism. HIPAA gives you access to protected health information in the designated record set, usually within thirty days. If the form is held in your chart, ask for it in writing under your access right; if they refuse, ask which HIPAA provision they rely on, and consider a complaint to HHS Office for Civil Rights. (HHS HIPAA access guidance.) Should I answer the ICH CAHPS survey?"
+    },
+    {
+     "id": "qaf",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Yes, honestly. It is voluntary for respondents, mandatory for qualifying facilities, reported publicly on Care Compare, and one of the few structured…"
+     },
+     "voice": "af_heart",
+     "src": "HIPAA de-identification / sale rules: 45 CFR 164.502, 164.508, 164.514 (18 safe-harbor…; CMS-2728 Federal Register notice (Dec 15, 2022):",
+     "say": "Yes, honestly. It is voluntary for respondents, mandatory for qualifying facilities, reported publicly on Care Compare, and one of the few structured patient-voice instruments in dialysis. Answer as if the next patient choosing that facility will read the aggregate — because they will. (ICH CAHPS Fact Sheet, Dec 2023.) What single reform would you pass first?"
+    },
+    {
+     "id": "qag",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Notice first, because every other right depends on knowing the file exists. (Foundation position.)"
+     },
+     "voice": "am_michael",
+     "src": "HIPAA de-identification / sale rules: 45 CFR 164.502, 164.508, 164.514 (18 safe-harbor…; CMS-2728 Federal Register notice (Dec 15, 2022):",
+     "say": "A patient registry receipt: at dialysis initiation and at transplant listing, one plain-language page naming every registry, the fields collected, retention, research routes, and the access and correction process — plus an automatic copy of the 2728 and candidate registration. Notice first, because every other right depends on knowing the file exists. (Foundation position.)",
+     "offer": true
+    }
+   ]
+  }
+ ],
+ "offer": {
+  "enabled": true,
+  "href": "https://payhip.com/b/c3HCL"
+ }
+}

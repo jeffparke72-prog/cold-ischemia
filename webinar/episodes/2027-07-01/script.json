@@ -1,0 +1,849 @@
+{
+ "title": "Perfusion Plus BHOC: The Combination Nobody Is Testing Fast Enough",
+ "subtitle": "Oxygen carriers with machine perfusion: preservation time, transport distance, and what longer safe preservation does to allocation and access.",
+ "voice": "af_heart",
+ "date": "2027-07-01",
+ "package": "2027-07-01-perfusion-plus-bhoc",
+ "learn": [
+  [
+   "The discard crisis: 29.3 percent",
+   ""
+  ],
+  [
+   "What cold ischemia does to a kidney",
+   ""
+  ],
+  [
+   "Static cold storage: ice is not a strategy",
+   ""
+  ],
+  [
+   "Hypothermic machine perfusion: the proven foundation",
+   ""
+  ],
+  [
+   "The oxygen gap inside cold perfusion",
+   ""
+  ],
+  [
+   "Oxygenated cold perfusion: the COMPARE trial",
+   ""
+  ]
+ ],
+ "actionPlan": "Attendee Action Plan — \"Perfusion Plus BHOC\"\nThe Cold Window · Thursday, July 1, 2027 · Cold Ischemia Foundation\n*Emailed to attendees at the end of the session. One page. Keep the replies you receive.*\n\nThe one number to remember: In 2024, 29.3% of deceased-donor kidneys recovered for transplant in the US were never transplanted (OPTN/SRTR 2024 Annual Data Report). For KDPI ≥85% kidneys: 69.5%.\n\nThis week — ask in writing (keep the answers)\nSend these five questions to your transplant center. Email counts. Save the reply with your transplant records. Care partners: put your name on it too.\n\n☐ 1. For which kidneys do you use hypothermic machine perfusion? Do you use oxygenated perfusion?\n☐ 2. What were your acceptance rates last year for high-KDPI (≥85%) and donation-after-circulatory-death kidneys?\n☐ 3. When a kidney offered for me is declined, will you tell me why — including accumulated cold ischemia time?\n☐ 4. Are you in any preservation / perfusion / oxygen-carrier (BHOC) study? How would I be considered?\n☐ 5. What would need to change for you to accept a kidney preserved longer and transported farther?\n\nKnow where you stand\n☐ Ask how cold time and distance affect offers made for you.\n☐ Confirm your acceptance criteria (e.g., higher-KDPI kidneys) reflect your informed preference — not a default you never chose.\n☐ If you are highly sensitized or rural, ask how wider sharing + better preservation would change your chances, and what your center is doing about it.\n\nKnow the evidence — and its limits\n☐ Hypothermic machine perfusion: proven to cut delayed graft function (Moers, NEJM 2009; Cochrane 2024) and cost-saving — yet unevenly used.\n☐ Oxygenated cold perfusion (COMPARE, Lancet 2020): primary endpoint missed; fewer severe complications (11% vs 16%) and graft failures (3% vs 10%) on secondary outcomes. Needs a bigger trial.\n☐ BHOC in human kidneys: 14 discarded kidneys, 6 hours on a pump, oxygenated as well as red blood cells, no tissue damage (Massachusetts General, Am J Transplant 2019). Not proven in transplanted kidneys. Pig studies warn about methemoglobin. Anyone claiming more is ahead of the evidence.\n☐ HBOC-201 is not FDA-approved for routine US use — expanded access only. Perfusion use requires a clinical-trial pathway.\n\nThis month\n☐ Share tonight's sources with one other patient or care partner.\n☐ Bring the 29.3% figure to any meeting where officials say the system is working. Ask what is being funded to test perfusion + oxygen carriers in recipients.\n☐ Register for the next free session (Tue/Thu 8–9 PM Eastern): https://www.coldischemia.foundation/webinar\n\n---\nCold Ischemia Foundation · Ellenton, Florida · Independent care-partner advocacy — no funding from drug, dialysis, hospital, or insurer groups. Nobody funds our silence. · coldischemia.foundation",
+ "planUrl": "webinar/episodes/2027-07-01/plan.html",
+ "sourcesUrl": "webinar/episodes/2027-07-01/sources.html",
+ "chapters": [
+  {
+   "id": "c01",
+   "title": "Perfusion Plus BHOC",
+   "scenes": [
+    {
+     "id": "s01a",
+     "kicker": "Slide 1",
+     "title": "Perfusion Plus BHOC",
+     "v": {
+      "t": "title",
+      "h": "Perfusion Plus BHOC",
+      "sub": "The Combination Nobody Is Testing Fast Enough · Thursday, July 1, 2027 · 8 PM Eastern"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Good evening, and welcome to The Cold Window, the free Tuesday and Thursday webinar from the Cold Ischemia Foundation. Tonight is Thursday, July 1, 2027, and our subject is a combination this industry keeps circling without testing fast enough: machine perfusion plus BHOC, a bovine hemoglobin-based oxygen carrier. Not perfusion in general. Not oxygen carriers in general. The combination — a pump that moves fluid through a donor kidney, and a molecule that actually carries oxygen in that fluid, the way red blood cells do, without needing a blood bank to supply it. That pairing could change how long a kidney can be preserved, how far it can travel, and how many kidneys now thrown away could instead go to a person who is waiting."
+    },
+    {
+     "id": "s01b",
+     "kicker": "Slide 1 · continued",
+     "title": "Perfusion Plus BHOC",
+     "v": {
+      "t": "title",
+      "h": "Perfusion Plus BHOC",
+      "sub": "His wife, Marie Parke, was his care partner through all three transplants."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Let us set the terms before anyone sells you a miracle. The Cold Ischemia Foundation is an independent care-partner advocacy platform based in Ellenton, Florida. Its founder, Jeff A. Parke, is a three-time kidney transplant recipient. His wife, Marie Parke, was his care partner through all three transplants. The Foundation takes no funding from drug, dialysis, hospital, or insurer groups. Nobody funds our silence. So tonight we will grade the industry the way families live it: on individuals, not averages. And we will be just as hard on a technology we want to succeed as on a bureaucracy we want to reform. Hope is not evidence. Tonight you get both, labeled separately."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "title": "Tonight's agenda and ground rules",
+   "scenes": [
+    {
+     "id": "s02a",
+     "kicker": "Slide 2",
+     "title": "Tonight's agenda and ground rules",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "The discard crisis: 29.3 percent",
+       "Hypothermic machine perfusion: the proven foundation",
+       "Timing matters: a brief oxygen rinse is not enough",
+       "The human evidence: discarded kidneys at Massachusetts General",
+       "Designing the combination: cold, warm, and in between",
+       "Who benefits first"
+      ]
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Here is the hour. First, the crisis that makes preservation matter: in 2024, 29.3 percent of deceased-donor kidneys recovered for transplant in the United States were never transplanted. Second, what cold does to a kidney, and why ice alone was never going to solve it. Third, what machine perfusion has actually proven, hypothermic and normothermic, and where the oxygen gap remains. Fourth, what BHOC is, what the published evidence shows in discarded human kidneys and in animals, and — just as important — what it does not show. Fifth, what longer, better preservation would mean for transport distance, allocation, and the people who wait longest."
+    },
+    {
+     "id": "s02b",
+     "kicker": "Slide 2 · continued",
+     "title": "Tonight's agenda and ground rules",
+     "v": {
+      "t": "title",
+      "h": "Tonight's agenda and ground rules",
+      "sub": "Where a study was done in pigs, we will say pigs."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Then the hard part: the regulatory path, the trial that must be run, who would benefit first, and what patients and care partners should demand in writing from their centers, from organ procurement organizations, and from policymakers. Every factual claim tonight carries a source on the slide. Where a study was done in pigs, we will say pigs. Where kidneys were discarded human kidneys that were never transplanted, we will say exactly that. Where a trial was European rather than American, we will say so, because you cannot demand honesty from an industry while practicing selective honesty yourself. Hold us to that standard all hour."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "title": "The discard crisis: 29.3 percent",
+   "scenes": [
+    {
+     "id": "s03a",
+     "kicker": "Slide 3",
+     "title": "The discard crisis: 29.3 percent",
+     "v": {
+      "t": "quote",
+      "q": "Start with the number that should stop every comfortable conversation in transplant.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "OPTN/SRTR 2024 Annual Data Report: Overview of US Solid Organ Transplantation — 50,481…; OPTN/SRTR 2024 Annual Data Report: Kidney (Am J Transplant 2026) — nonuse 29.3%…",
+     "say": "Start with the number that should stop every comfortable conversation in transplant. According to the OPTN/SRTR 2024 Annual Data Report, 29.3 percent of deceased-donor kidneys recovered for transplant in the United States in 2024 were not transplanted — up from 18.2 percent in 2013. That is the highest nonuse rate of any organ. For kidneys with a Kidney Donor Profile Index of 85 percent or higher, nonuse was 69.5 percent. For kidneys from donors aged sixty-five or older, 68.9 percent. For kidneys donated after circulatory death, 36.4 percent. These are not kidneys nobody recovered. These are kidneys a donor family gave, a surgical team recovered, and then the system failed to place."
+    },
+    {
+     "id": "s03b",
+     "kicker": "Slide 3 · continued",
+     "title": "The discard crisis: 29.3 percent",
+     "v": {
+      "t": "title",
+      "h": "The discard crisis: 29.3 percent",
+      "sub": "When a recovered kidney is discarded, that is not an abstract efficiency loss."
+     },
+     "voice": "am_michael",
+     "src": "OPTN/SRTR 2024 Annual Data Report: Overview of US Solid Organ Transplantation — 50,481…; OPTN/SRTR 2024 Annual Data Report: Kidney (Am J Transplant 2026) — nonuse 29.3%…",
+     "say": "Now put a person next to that percentage, because averages hide people. In 2024, 50,481 patients were added to the kidney waiting list, and 28,492 kidney transplants were performed. Behind every one of those additions is a patient on dialysis and, very often, a care partner reorganizing a life around treatment schedules, transportation, diet, medications, and fear. When a recovered kidney is discarded, that is not an abstract efficiency loss. It is a specific gift, from a specific family, in the worst week of their lives, that never reached a specific waiting person. Some discarded kidneys truly cannot be used safely. Nobody serious disputes that. But a system discarding nearly three in ten recovered kidneys while tens of thousands wait does not get to call itself optimized. It gets to explain itself."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "title": "What cold ischemia does to a kidney",
+   "scenes": [
+    {
+     "id": "s04a",
+     "kicker": "Slide 4",
+     "title": "What cold ischemia does to a kidney",
+     "v": {
+      "t": "quote",
+      "q": "To understand why preservation technology matters, you have to understand the injury it is fighting.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Cold Ischemia Time, KDPI, and Kidney Transplant Outcomes: A Cohort Study",
+     "say": "To understand why preservation technology matters, you have to understand the injury it is fighting. Cold ischemia time is the interval between recovery of the kidney and its reperfusion in the recipient, during which the organ is cooled but has no blood flow. Cooling slows metabolism; it does not stop it. Published reviews put residual graft metabolism during hypothermic preservation at roughly ten percent of normal. That remaining metabolism still consumes energy. Without oxygen, cells cannot efficiently make ATP, the energy currency that runs the pumps keeping sodium, potassium, and calcium where they belong. ATP falls, pumps fail, cells swell, acid builds up, and mitochondria — the structures that make ATP — are damaged in ways that explode into injury when warm blood returns. That second hit has a name: ischemia-reperfusion injury."
+    },
+    {
+     "id": "s04b",
+     "kicker": "Slide 4 · continued",
+     "title": "What cold ischemia does to a kidney",
+     "v": {
+      "t": "title",
+      "h": "What cold ischemia does to a kidney",
+      "sub": "The American cohort evidence shows what longer cold time costs."
+     },
+     "voice": "am_michael",
+     "src": "Cold Ischemia Time, KDPI, and Kidney Transplant Outcomes: A Cohort Study",
+     "say": "The American cohort evidence shows what longer cold time costs. In a United States study of deceased-donor kidney transplants from 2000 to 2018, delayed graft function — needing dialysis in the first week after transplant — rose from 20.9 percent when cold ischemia time was sixteen hours or less, to 28.1 percent at sixteen to twenty-four hours, 32.4 percent at twenty-four to thirty-two hours, and 37.5 percent at thirty-two to forty hours. Primary nonfunction, the kidney that never works, rose from 0.6 percent to over 2 percent across those same bands. Notice the honesty in that study, because we will practice it too: the authors concluded the effect of cold time, while real, is modest compared with donor quality measured by KDPI, and that prolonged cold time alone should not be the predominant reason to decline a kidney, especially below KDPI 85. Cold time injures. It does not explain every discard. Both things are true."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "title": "Static cold storage: ice is not a strategy",
+   "scenes": [
+    {
+     "id": "s05a",
+     "kicker": "Slide 5",
+     "title": "Static cold storage: ice is not a strategy",
+     "v": {
+      "t": "quote",
+      "q": "It is simple, cheap, and familiar.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "For decades, the default preservation method has been static cold storage: flush the kidney with preservation solution, seal it in a bag, surround it with ice, and ship it. It is simple, cheap, and familiar. It is also passive. Nothing circulates. Nothing removes waste products. Nothing delivers oxygen. Nothing tells the receiving team how the kidney is actually doing, beyond how it looked at recovery and what a biopsy slice suggested. The kidney sits in the cold, metabolizing at that residual rate, accumulating injury, while allocation phone calls, transport logistics, operating room schedules, and recipient preparation consume the very hours the organ can least afford."
+    },
+    {
+     "id": "s05b",
+     "kicker": "Slide 5 · continued",
+     "title": "Static cold storage: ice is not a strategy",
+     "v": {
+      "t": "title",
+      "h": "Static cold storage: ice is not a strategy",
+      "sub": "Treating it as an endpoint is a choice, and choices have authors."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Understand what static cold storage asks of everyone downstream. It asks the allocation system to be fast, because every hour costs function. It asks centers to decide on incomplete information, because a kidney on ice cannot demonstrate that it works. And it asks patients to accept that geography is destiny, because an organ that degrades by the hour cannot be shared as widely as an organ that is actively preserved. When defenders of the status quo say preservation is a solved problem, ask them a simple question: solved for whom? Not for the patient whose center declined a kidney at hour twenty-six because the cold time looked too long. Not for the donor family whose gift rode in a cooler and then went to disposal. Ice was a beginning. Treating it as an endpoint is a choice, and choices have authors."
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "title": "Hypothermic machine perfusion: the proven foundation",
+   "scenes": [
+    {
+     "id": "s06a",
+     "kicker": "Slide 6",
+     "title": "Hypothermic machine perfusion: the proven foundation",
+     "v": {
+      "t": "quote",
+      "q": "One-year graft survival was 94 percent versus 90 percent.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Moers C et al",
+     "say": "The first major step beyond ice is hypothermic machine perfusion: a device pumps cold preservation solution continuously through the kidney's vasculature during storage and transport. In the United States, devices such as the LifePort Kidney Transporter, cleared by the Food and Drug Administration in 2003, and XVIVO's Kidney Assist Transport, cleared in January 2022, are in clinical use. The pivotal randomized trial, Moers and colleagues in the New England Journal of Medicine in 2009, assigned one kidney from each of 336 deceased donors to machine perfusion and the paired kidney to cold storage. Delayed graft function occurred in 70 machine-perfused recipients versus 89 cold-storage recipients, an adjusted odds ratio of 0.57. One-year graft survival was 94 percent versus 90 percent."
+    },
+    {
+     "id": "s06b",
+     "kicker": "Slide 6 · continued",
+     "title": "Hypothermic machine perfusion: the proven foundation",
+     "v": {
+      "t": "title",
+      "h": "Hypothermic machine perfusion: the proven foundation",
+      "sub": "A patient should not need luck about which procurement team recovered their kidney."
+     },
+     "voice": "am_michael",
+     "src": "Moers C et al",
+     "say": "That trial was international, not American, and we label it that way. But its conclusion has been tested since, including in the 2024 Cochrane systematic review of machine perfusion versus static cold storage, which found that continuous hypothermic machine perfusion reduces delayed graft function, improves graft survival, and is cost-saving in United States and European settings. Read that again: cost-saving. Not a luxury technology that only rich centers can justify. A technology that pays for itself by preventing dialysis, complications, and graft loss — and still, adoption is uneven, kidney by kidney, center by center, organ procurement organization by organ procurement organization. That unevenness is the first scandal inside tonight's topic. Before we even reach oxygen carriers, America has not fully deployed the preservation improvement it already proved. A patient should not need luck about which procurement team recovered their kidney."
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "title": "The oxygen gap inside cold perfusion",
+   "scenes": [
+    {
+     "id": "s07a",
+     "kicker": "Slide 7",
+     "title": "The oxygen gap inside cold perfusion",
+     "v": {
+      "t": "quote",
+      "q": "Standard hypothermic perfusion solution carries almost no oxygen.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Here is the gap that brings us to oxygen. Standard hypothermic perfusion solution carries almost no oxygen. The pump moves fluid, washes out waste, and applies gentle pressure, but the fluid itself is not delivering meaningful oxygen to tissue that is still metabolizing at roughly ten percent of its normal rate. Mitochondria starved of oxygen cannot rebuild ATP. So the kidney arrives at transplant energy-depleted, and the moment warm, oxygenated blood rushes back in, damaged mitochondria generate reactive oxygen species and inflammatory signals. Researchers call the resulting cascade ischemia-reperfusion injury, and it contributes to delayed graft function, rejection risk, and long-term scarring."
+    },
+    {
+     "id": "s07b",
+     "kicker": "Slide 7 · continued",
+     "title": "The oxygen gap inside cold perfusion",
+     "v": {
+      "t": "title",
+      "h": "The oxygen gap inside cold perfusion",
+      "sub": "Hypothermic oxygenated machine perfusion — HOPE — adds oxygen to the cold perfusate, either dissolved directly or through a membrane oxygenator."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "This is why oxygen delivery during preservation is not a decorative extra. It is the missing input. Think of it in plain terms a care partner would use: we cooled the kidney to slow it down, we put it on a pump to keep fluid moving, and then we forgot to feed it the one thing its cells burn to stay alive. Hypothermic oxygenated machine perfusion — HOPE — adds oxygen to the cold perfusate, either dissolved directly or through a membrane oxygenator. The biological rationale is that even in the cold, supplied oxygen lets mitochondria resume ATP production, so the kidney meets reperfusion with energy reserves instead of an energy debt. Rationale is not proof. So next, the proof, including where it falls short."
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "title": "Oxygenated cold perfusion: the COMPARE trial",
+   "scenes": [
+    {
+     "id": "s08a",
+     "kicker": "Slide 8",
+     "title": "Oxygenated cold perfusion: the COMPARE trial",
+     "v": {
+      "t": "quote",
+      "q": "If we stopped there, the honest headline would be: primary endpoint missed.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Jochmans I et al",
+     "say": "The strongest clinical test of oxygenated hypothermic perfusion is the COMPARE trial, published in The Lancet in 2020. It was a randomized, double-blind, paired, phase 3 trial in nineteen European transplant centers — European, we say plainly — in kidneys donated after circulatory death from donors aged fifty or older. One kidney from each donor received oxygenated hypothermic machine perfusion; the other received standard hypothermic perfusion without oxygen. Among 106 transplanted pairs, the primary outcome, estimated glomerular filtration rate at twelve months, was 50.5 versus 46.7 milliliters per minute, a difference that was not statistically significant, with a p-value of 0.12. If we stopped there, the honest headline would be: primary endpoint missed."
+    },
+    {
+     "id": "s08b",
+     "kicker": "Slide 8 · continued",
+     "title": "Oxygenated cold perfusion: the COMPARE trial",
+     "v": {
+      "t": "title",
+      "h": "Oxygenated cold perfusion: the COMPARE trial",
+      "sub": "Severe complications were fewer with oxygenated perfusion: 11 percent versus 16 percent."
+     },
+     "voice": "am_michael",
+     "src": "Jochmans I et al",
+     "say": "But stopping there would hide what else the trial found, and families deserve the whole record. Severe complications were fewer with oxygenated perfusion: 11 percent versus 16 percent. Graft failure was lower: 3 of 106 kidneys, about 3 percent, versus 11 of 106, about 10 percent, a hazard ratio of 0.27. Those are secondary outcomes, and secondary outcomes must be handled with discipline — they generate conviction to test further, not permission to declare victory. Here is the disciplined reading: continuous oxygenation throughout cold preservation appears safe, did not significantly improve twelve-month filtration in the primary analysis, and showed fewer severe complications and fewer graft failures that demand confirmation. That is a reason to run the next trial faster and bigger, including in the United States. It is not a reason to shrug and return to ice."
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "title": "Timing matters: a brief oxygen rinse is not enough",
+   "scenes": [
+    {
+     "id": "s09a",
+     "kicker": "Slide 9",
+     "title": "Timing matters: a brief oxygen rinse is not enough",
+     "v": {
+      "t": "quote",
+      "q": "Now the counterweight, because tonight is not an advertisement.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Now the counterweight, because tonight is not an advertisement. A separate randomized study of expanded-criteria kidneys from brain-dead donors tested short, end-ischemic oxygenated perfusion — a brief period of oxygenated perfusion after static cold storage, just before implantation. It changed nothing: one-year graft survival was 92.1 percent versus 93.3 percent, with no significant differences in delayed graft function, primary nonfunction, filtration rate, or acute rejection. The 2024 Cochrane review reached a parallel conclusion for normothermic perfusion used the same way: one hour of end-ischemic normothermic perfusion after cold transport did not improve outcomes over cold storage alone."
+    },
+    {
+     "id": "s09b",
+     "kicker": "Slide 9 · continued",
+     "title": "Timing matters: a brief oxygen rinse is not enough",
+     "v": {
+      "t": "title",
+      "h": "Timing matters: a brief oxygen rinse is not enough",
+      "sub": "Design the intervention the way the biology demands, then test that design."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The lesson is about dose and timing, and it is a lesson this field keeps relearning at patients' expense. Oxygen is not magic dust you sprinkle on an organ in the final hour after a day of cold, oxygen-free storage. If oxygen protects mitochondria, it likely has to be there during the preservation interval when injury accumulates, not as a ceremonial rinse at the end. That distinction — continuous versus brief, early versus late — is exactly why the combination matters: a transportable perfusion device, running from recovery to implantation, carrying an oxygen carrier that does not run out, clot, or require a blood bank. Design the intervention the way the biology demands, then test that design. Testing a weak version and declaring the idea dead is not rigor. It is theater."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "title": "Normothermic perfusion: warm, alive, demanding",
+   "scenes": [
+    {
+     "id": "s10a",
+     "kicker": "Slide 10",
+     "title": "Normothermic perfusion: warm, alive, demanding",
+     "v": {
+      "t": "quote",
+      "q": "The promise is assessment and repair, not just preservation.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Holzner ML et al",
+     "say": "At the other end of the temperature spectrum is normothermic machine perfusion: perfusing the kidney at or near body temperature, around thirty-seven degrees Celsius, so the organ metabolizes, makes urine, and can be assessed in something close to physiologic conditions. The promise is assessment and repair, not just preservation. A team can watch flow, urine output, and clearance, and judge whether a marginal kidney actually works before committing a recipient to surgery. American experience is growing. A 2026 American Journal of Transplantation study of a centralized normothermic perfusion service reported that of 104 kidneys that had exhausted standard allocation — kidneys the system had effectively given up on — 94, or ninety percent, were rescued for transplant after two hours of normothermic assessment."
+    },
+    {
+     "id": "s10b",
+     "kicker": "Slide 10 · continued",
+     "title": "Normothermic perfusion: warm, alive, demanding",
+     "v": {
+      "t": "title",
+      "h": "Normothermic perfusion: warm, alive, demanding",
+      "sub": "Look closer at that study, because it teaches both hope and humility."
+     },
+     "voice": "am_michael",
+     "src": "Holzner ML et al",
+     "say": "Look closer at that study, because it teaches both hope and humility. Those rescued kidneys had much longer cold ischemia times than comparison kidneys, a median of 37.6 hours versus 22.1 hours, yet delayed graft function was lower in the normothermic group, 26.3 percent versus 60.2 percent on weighted analysis, and overall graft survival was similar. That is observational evidence, not a randomized trial, and two randomized trials of normothermic perfusion against cold storage did not demonstrate benefit. We say so. But a ninety percent rescue rate for allocation-exhausted kidneys is not nothing. It suggests assessment itself saves organs, because centers decline what they cannot evaluate. Warm perfusion's problem is logistics: at body temperature, the kidney's oxygen demand is full, not ten percent. It needs a real oxygen carrier, continuously, reliably. Which brings us to the bottleneck nobody talks about at conferences: blood."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "title": "The red-cell bottleneck",
+   "scenes": [
+    {
+     "id": "s11a",
+     "kicker": "Slide 11",
+     "title": "The red-cell bottleneck",
+     "v": {
+      "t": "quote",
+      "q": "Normothermic perfusion, as usually practiced, requires red blood cells in the perfusate to carry oxygen.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Aburawi MM, Fontan FM et al",
+     "say": "Normothermic perfusion, as usually practiced, requires red blood cells in the perfusate to carry oxygen. Packed red blood cells are scarce, have a short shelf life, require blood-bank coordination and compatibility, cost money, and can hemolyze — break apart — in pump circuits, releasing contents that injure the very organ you are trying to protect. The Massachusetts General Hospital team that studied oxygen carriers in human kidneys named these impediments directly: scarce availability, high utilization cost, short shelf life, hemolysis in centrifugal and rotary pump systems, and infection and inflammatory risks from blood components. Every unit of blood used to perfuse a kidney on a machine is also a unit not available to a bleeding patient in an operating room."
+    },
+    {
+     "id": "s11b",
+     "kicker": "Slide 11 · continued",
+     "title": "The red-cell bottleneck",
+     "v": {
+      "t": "title",
+      "h": "The red-cell bottleneck",
+      "sub": "We have kidneys being discarded at a rate of nearly three in ten."
+     },
+     "voice": "am_michael",
+     "src": "Aburawi MM, Fontan FM et al",
+     "say": "So picture the system we have built. We have pumps that can preserve and assess kidneys. We have kidneys being discarded at a rate of nearly three in ten. We have patients waiting years on dialysis. And between the pump and the patient stands a logistics chain dependent on donated human blood, with its expiration dates, its typing, its transport, and its competing demands. That is not a law of nature. That is an engineering constraint waiting for an engineering answer. An off-the-shelf oxygen carrier — shelf-stable, no typing, no crossmatch, ready when the organ is recovered at three in the morning in a hospital without a large blood bank — would remove that constraint. That is the specific promise of BHOC. Now we examine whether the evidence earns that promise."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "title": "What BHOC actually is",
+   "scenes": [
+    {
+     "id": "s12a",
+     "kicker": "Slide 12",
+     "title": "What BHOC actually is",
+     "v": {
+      "t": "quote",
+      "q": "BHOC stands for bovine hemoglobin-based oxygen carrier.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "New Applications of HBOC-201: A 25-Year Review of the Literature",
+     "say": "BHOC stands for bovine hemoglobin-based oxygen carrier. The best-studied product in this class is HBOC-201, sold under the name Hemopure, made by HbO2 Therapeutics in Pennsylvania. It is purified bovine — cow — hemoglobin, polymerized with glutaraldehyde so the molecules are large enough to stay in circulation rather than being rapidly cleared, suspended in a modified lactated Ringer's solution at about thirteen grams of hemoglobin per deciliter, comparable to whole blood. It requires no blood typing or crossmatching. In the United States, it is not approved by the Food and Drug Administration for routine human use. It is available only through FDA expanded access, primarily for patients with life-threatening anemia who cannot or will not receive transfusion. It has been approved for human use in South Africa since 2001. Those regulatory facts matter, and we will return to them."
+    },
+    {
+     "id": "s12b",
+     "kicker": "Slide 12 · continued",
+     "title": "What BHOC actually is",
+     "v": {
+      "t": "title",
+      "h": "What BHOC actually is",
+      "sub": "Polymerizing it addresses the toxicity of free hemoglobin fragments."
+     },
+     "voice": "am_michael",
+     "src": "New Applications of HBOC-201: A 25-Year Review of the Literature",
+     "say": "Why bovine hemoglobin at all? Because hemoglobin is the molecule evolution built to carry oxygen, and bovine hemoglobin releases oxygen to tissue readily. Polymerizing it addresses the toxicity of free hemoglobin fragments. But hear the limits in the same breath. Outside red blood cells, hemoglobin scavenges nitric oxide, which can constrict blood vessels and raise pressures. It also oxidizes over time into methemoglobin, a form that cannot carry oxygen. In a patient, those effects demand monitoring. In an organ on a perfusion machine, the calculus changes: the carrier circulates through the kidney, not through a person's heart and brain, and the organ can be flushed before implantation. That ex vivo distinction — treating the organ, not infusing the patient — is the most important sentence in tonight's talk. The safety questions do not vanish. They change shape, and they become testable."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "title": "The human evidence: discarded kidneys at Massachusetts General",
+   "scenes": [
+    {
+     "id": "s13a",
+     "kicker": "Slide 13",
+     "title": "The human evidence: discarded kidneys at Massachusetts General",
+     "v": {
+      "t": "quote",
+      "q": "Seven kidneys received perfusate supplemented with HBOC-201; seven received packed red blood cells.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Aburawi MM, Fontan FM et al; Ex-Vivo Kidney Perfusion With Hemoglobin-Based Oxygen Carriers, Red Blood Cells, or No…",
+     "say": "Now the strongest BHOC evidence in human kidneys, stated with its limits attached. In a study published in the American Journal of Transplantation in 2019, Aburawi, Fontan, and colleagues at Massachusetts General Hospital and Harvard Medical School took fourteen human kidneys that had been declined for transplantation by all centers — discarded kidneys — and perfused them normothermically for six hours at thirty-seven degrees. Seven kidneys received perfusate supplemented with HBOC-201; seven received packed red blood cells. Vascular flow was comparable between groups. Oxygen consumption was comparable. Reconstitution of tissue ATP, the energy store, was comparable. Lactic acid levels were significantly higher in the red-cell group. Histology was comparable, with no evidence of damage caused by the oxygen carrier."
+    },
+    {
+     "id": "s13b",
+     "kicker": "Slide 13 · continued",
+     "title": "The human evidence: discarded kidneys at Massachusetts General",
+     "v": {
+      "t": "title",
+      "h": "The human evidence: discarded kidneys at Massachusetts General",
+      "sub": "The question is why, years later, that trial has not been run at the speed patients need."
+     },
+     "voice": "am_michael",
+     "src": "Aburawi MM, Fontan FM et al; Ex-Vivo Kidney Perfusion With Hemoglobin-Based Oxygen Carriers, Red Blood Cells, or No…",
+     "say": "The authors' conclusion was measured: a hemoglobin-based oxygen carrier can offer a logistically more convenient, off-the-shelf alternative to packed red blood cells in normothermic machine perfusion of human kidneys. Measured is right. Fourteen kidneys. Discarded kidneys. Six hours. None of them transplanted into a person, so no recipient outcomes, no delayed graft function rates, no graft survival. Anyone who tells you BHOC is proven to improve transplant outcomes is ahead of the evidence, and you should ask what they are selling. But anyone who tells you there is no human evidence at all is also wrong. There is direct evidence that a bovine carrier can oxygenate a human kidney on a pump, sustain its metabolism, and rebuild its energy stores as well as human blood does, without visible tissue damage. That is the foundation a clinical trial stands on. The question is why, years later, that trial has not been run at the speed patients need."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "title": "The animal evidence that cuts the other way",
+   "scenes": [
+    {
+     "id": "s14a",
+     "kicker": "Slide 14",
+     "title": "The animal evidence that cuts the other way",
+     "v": {
+      "t": "quote",
+      "q": "In porcine — pig — kidney normothermic perfusion, results have been mixed to negative.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Aburawi MM, Fontan FM et al; Ex-Vivo Kidney Perfusion With Hemoglobin-Based Oxygen Carriers, Red Blood Cells, or No…",
+     "say": "Honesty requires the studies that complicate the story. In porcine — pig — kidney normothermic perfusion, results have been mixed to negative. A 2024 Journal of Surgical Research study perfused pig kidneys for six hours with no oxygen carrier, with red blood cells, or with HBOC-201. Perfusion without any carrier showed lower oxygen consumption and higher lactate, confirming that an oxygen carrier is necessary at warm temperatures. But cumulative urine production and creatinine clearance were significantly higher with red blood cells than with HBOC-201, and methemoglobin — the oxidized, useless form — rose to forty-five percent after six hours in the HBOC-201 group. The authors concluded HBOC-201 could substitute for red cells but is probably less suitable for prolonged normothermic perfusion."
+    },
+    {
+     "id": "s14b",
+     "kicker": "Slide 14 · continued",
+     "title": "The animal evidence that cuts the other way",
+     "v": {
+      "t": "title",
+      "h": "The animal evidence that cuts the other way",
+      "sub": "The authors concluded that product was inferior in their model."
+     },
+     "voice": "am_michael",
+     "src": "Aburawi MM, Fontan FM et al; Ex-Vivo Kidney Perfusion With Hemoglobin-Based Oxygen Carriers, Red Blood Cells, or No…",
+     "say": "A second porcine study, published in Antioxidants in 2022, tested HBOC-301, a related veterinary product, with and without vitamin C to counter methemoglobin formation. Kidneys in the carrier groups had lower blood flow, rising resistance, lower creatinine clearance, and higher markers of tissue damage than red-cell groups, and vitamin C did not rescue the difference. The authors concluded that product was inferior in their model. We present these studies in full because a foundation that hides unfavorable animal data has become the thing it criticizes. What do they teach? That formulation matters, dose matters, temperature matters, duration matters, and methemoglobin accumulation is a real engineering problem to solve, not a detail to wave away. They do not erase the human discarded-kidney data. They define the questions a serious trial must answer: which carrier, at what concentration, at what temperature, for how long, with what methemoglobin control."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "title": "Safety history: intravenous use is not ex vivo use",
+   "scenes": [
+    {
+     "id": "s15a",
+     "kicker": "Slide 15",
+     "title": "Safety history: intravenous use is not ex vivo use",
+     "v": {
+      "t": "quote",
+      "q": "Hemoglobin-based oxygen carriers were developed as blood substitutes for infusion into patients.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Aburawi MM, Fontan FM et al; Ex-Vivo Kidney Perfusion With Hemoglobin-Based Oxygen Carriers, Red Blood Cells, or No…",
+     "say": "Behind every oxygen-carrier conversation stands a safety history that must be faced, not footnoted. Hemoglobin-based oxygen carriers were developed as blood substitutes for infusion into patients. A meta-analysis of thirteen randomized trials, cited in the HBOC-201 literature, found increased risk of death and myocardial infarction with this class when given intravenously, and the Food and Drug Administration suspended HBOC trials in the United States. Reported adverse effects include vasoconstriction from nitric-oxide scavenging, blood-pressure elevation, myocardial infarction, gastrointestinal symptoms, and methemoglobinemia. That history is why no such product is approved for routine use in this country, and why expanded access is limited to life-threatening anemia when transfusion is impossible or refused."
+    },
+    {
+     "id": "s15b",
+     "kicker": "Slide 15 · continued",
+     "title": "Safety history: intravenous use is not ex vivo use",
+     "v": {
+      "t": "title",
+      "h": "Safety history: intravenous use is not ex vivo use",
+      "sub": "The carrier's job is to oxygenate an isolated organ on a machine."
+     },
+     "voice": "am_michael",
+     "src": "Aburawi MM, Fontan FM et al; Ex-Vivo Kidney Perfusion With Hemoglobin-Based Oxygen Carriers, Red Blood Cells, or No…",
+     "say": "Now the distinction that changes the risk analysis, without erasing it. Perfusing a kidney ex vivo is not transfusing a patient. The carrier's job is to oxygenate an isolated organ on a machine. Before implantation, the kidney can be flushed, and residual carrier exposure to the recipient would be a fraction of an intravenous dose — a fraction that must be measured, not assumed. The recipient's heart, brain, and gut are not the perfusion circuit. That is a fundamentally different exposure, and regulators and researchers should evaluate it as such. But different is not automatically safe. Residual carrier in the graft, effects on the kidney's own vasculature during perfusion, and methemoglobin load all require direct measurement in any trial. Families have heard too many assurances. What they are owed is data: measured residual levels, measured recipient outcomes, published whether flattering or not."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "title": "Designing the combination: cold, warm, and in between",
+   "scenes": [
+    {
+     "id": "s16a",
+     "kicker": "Slide 16",
+     "title": "Designing the combination: cold, warm, and in between",
+     "v": {
+      "t": "quote",
+      "q": "There are three plausible architectures, and tonight's argument is that all three deserve structured testing rather than conference-panel speculation.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "So how should perfusion plus BHOC actually be combined? There are three plausible architectures, and tonight's argument is that all three deserve structured testing rather than conference-panel speculation. First, hypothermic oxygenated perfusion with a carrier: cold temperatures cut oxygen demand to roughly ten percent, so a carrier's oxygen load lasts longer, methemoglobin formation may slow, and the proven benefits of cold machine perfusion gain an oxygen supply. Second, normothermic perfusion with a carrier: full metabolic activity, real assessment of urine production and clearance, repair pathways active — but full oxygen demand and the methemoglobin problem at its worst. Third, a subnormothermic bridge, in the range between cold and warm, where metabolism is partly active, assessment is partly possible, and oxygen demand is moderate."
+    },
+    {
+     "id": "s16b",
+     "kicker": "Slide 16 · continued",
+     "title": "Designing the combination: cold, warm, and in between",
+     "v": {
+      "t": "title",
+      "h": "Designing the combination: cold, warm, and in between",
+      "sub": "What does not exist is the adequately powered, recipient-outcome trial of the combination."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Each architecture answers a different clinical question. Cold plus carrier asks: can we preserve longer and transport farther without injury accumulating? Warm plus carrier asks: can we assess and recondition marginal kidneys well enough to transplant organs now discarded? The bridge asks whether we can get assessment and preservation in one transportable system. Notice what none of these questions requires: a breakthrough molecule that does not exist. The pumps exist and are FDA-cleared. The carrier exists and has human ex vivo data. The discarded kidneys to study exist, tragically, by the thousands. What does not exist is the adequately powered, recipient-outcome trial of the combination. That absence is not a scientific inevitability. It is a funding, regulatory, and institutional-priority decision. Decisions can be revisited when patients make the cost of delay impossible to ignore."
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "title": "Preservation time and transport distance",
+   "scenes": [
+    {
+     "id": "s17a",
+     "kicker": "Slide 17",
+     "title": "Preservation time and transport distance",
+     "v": {
+      "t": "quote",
+      "q": "Time, and therefore distance, and therefore choice.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "What would longer, better preservation actually buy? Time, and therefore distance, and therefore choice. Under static cold storage, every hour of transport is an hour of accumulating injury, and American data show delayed graft function climbing with cold time. A kidney recovered in one region may be declined by a distant center not because it is a bad kidney, but because the clock arithmetic does not work: allocation calls, flight schedules, operating-room availability, and a recipient who must be prepared. Better preservation loosens that arithmetic. If a kidney can be perfused with oxygen for twenty-four hours and arrive in the condition it left in — or better, assessed and reconditioned — then the best-matched recipient in a wider geography becomes reachable, and a declined kidney gets more chances before it becomes a discarded kidney."
+    },
+    {
+     "id": "s17b",
+     "kicker": "Slide 17 · continued",
+     "title": "Preservation time and transport distance",
+     "v": {
+      "t": "title",
+      "h": "Preservation time and transport distance",
+      "sub": "Anyone quoting you a number tonight is inventing it."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Be precise about what we are not claiming. No published study proves BHOC perfusion extends safe preservation to any specific number of hours in transplanted human kidneys. Anyone quoting you a number tonight is inventing it. What the evidence does support is the chain of logic: cold time injures, oxygenated perfusion protects mitochondria in the cold, carriers oxygenate human kidneys on pumps, and assessment rescues allocation-exhausted organs. Each link is sourced. The chain as a whole is the hypothesis that must now be tested in recipients. And consider the human meaning of distance. A highly sensitized patient, whose antibodies reject almost every donor, may wait years for a compatible kidney that could appear anywhere in the country. For that patient, preservation time is not logistics. It is the difference between a match that can reach them and a match that expires in a cooler two states away."
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "title": "Allocation consequences: KAS250 and the acceptance cliff",
+   "scenes": [
+    {
+     "id": "s18a",
+     "kicker": "Slide 18",
+     "title": "Allocation consequences: KAS250 and the acceptance cliff",
+     "v": {
+      "t": "quote",
+      "q": "Allocation policy has already made preservation more important, not less.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Implications of Accumulated Cold Time for US Kidney Transplantation Offer Acceptance",
+     "say": "Allocation policy has already made preservation more important, not less. In March 2021, the United States implemented KAS250, a distance-based kidney allocation system intended to reduce geographic disparities by sharing kidneys more broadly, within 250 nautical miles of the donor hospital. Preliminary analyses reported higher transplant rates, but also increased cold ischemia time — median nineteen hours versus seventeen — and a modestly increased discard rate, twenty-three percent versus twenty-one, with delayed graft function also rising. Broader sharing is the right moral direction. But sharing organs more widely while preserving them with ice is asking logistics to outrun biology."
+    },
+    {
+     "id": "s18b",
+     "kicker": "Slide 18 · continued",
+     "title": "Allocation consequences: KAS250 and the acceptance cliff",
+     "v": {
+      "t": "title",
+      "h": "Allocation consequences: KAS250 and the acceptance cliff",
+      "sub": "Equity that arrives damaged, or not at all, is a press release."
+     },
+     "voice": "am_michael",
+     "src": "Implications of Accumulated Cold Time for US Kidney Transplantation Offer Acceptance",
+     "say": "The acceptance data show where the cliff is. In an analysis of 3.33 million provisional acceptances in OPTN data from 2018 to 2019, each additional two hours of cold ischemia time reduced the odds of acceptance, and the effect was steepest for the kidneys that need help most: for kidneys with KDPI above eighty-five, each additional two hours was associated with acceptance odds ratios of 0.58 for nonlocal offers and 0.65 for local offers. Translate that out of statistics. A high-KDPI kidney offered far away with hours already on the clock is a kidney centers refuse, and refusal repeated becomes discard. Better preservation attacks that refusal at its root: if cold time no longer means accumulating damage, the acceptance calculation changes. Allocation reform without preservation reform is half a reform. Patients were promised equity. Equity that arrives damaged, or not at all, is a press release."
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "title": "Who benefits first",
+   "scenes": [
+    {
+     "id": "s19a",
+     "kicker": "Slide 19",
+     "title": "Who benefits first",
+     "v": {
+      "t": "quote",
+      "q": "Kidneys that have already accumulated cold time through repeated declines.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "If the combination works, who benefits first? Not the easy cases. A young, standard-criteria kidney transplanted locally within hours gains the least, because it was never in danger. The first beneficiaries are the kidneys and patients at the margins, where the current system fails. Kidneys donated after circulatory death, which suffer warm ischemic injury before recovery and are discarded at 36.4 percent, and which were exactly the population in which oxygenated cold perfusion showed fewer graft failures. High-KDPI kidneys, discarded at 69.5 percent, where assessment on a pump could separate the usable from the truly unusable instead of condemning by score. Kidneys from older donors. Kidneys that have already accumulated cold time through repeated declines."
+    },
+    {
+     "id": "s19b",
+     "kicker": "Slide 19 · continued",
+     "title": "Who benefits first",
+     "v": {
+      "t": "title",
+      "h": "Who benefits first",
+      "sub": "A system that only works for easy organs and easy patients is not a system."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "And the patients: the highly sensitized, who need national reach. The rural patient, whose center is far from donor hospitals and whose offers die in transit time. The older patient who would gladly accept a higher-KDPI kidney now rather than wait years for a perfect one that may never come — a choice that should be theirs, made with honest data, not pre-decided by a discard statistic. The care partner who has organized years of life around dialysis and deserves every legitimate chance to end that vigil. Grade the industry on individuals, not averages. The average transplant outcome can look excellent while the marginal kidney and the marginal patient — the ones this technology serves — are quietly written off. A system that only works for easy organs and easy patients is not a system. It is a filter."
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "title": "The regulatory path: device plus drug",
+   "scenes": [
+    {
+     "id": "s20a",
+     "kicker": "Slide 20",
+     "title": "The regulatory path: device plus drug",
+     "v": {
+      "t": "quote",
+      "q": "The oxygen carrier is the harder half.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "New Applications of HBOC-201: A 25-Year Review of the Literature",
+     "say": "What stands between the evidence and the patient? Regulation, in two parts. The perfusion devices have a path that has already been walked: hypothermic kidney perfusion systems are FDA-cleared as Class II devices through the 510(k) process — LifePort in 2003, Kidney Assist Transport in January 2022, and newer systems since. The oxygen carrier is the harder half. HBOC-201 is an investigational drug in the United States, available only through expanded access, with no FDA approval for routine human use. Using it in a perfusion circuit for an organ that will be implanted in a recipient would require an investigational new drug pathway, with safety data on residual exposure, methemoglobin, and recipient outcomes."
+    },
+    {
+     "id": "s20b",
+     "kicker": "Slide 20 · continued",
+     "title": "The regulatory path: device plus drug",
+     "v": {
+      "t": "title",
+      "h": "The regulatory path: device plus drug",
+      "sub": "Every year of delay has a body count measured in waiting-list deaths and removals."
+     },
+     "voice": "am_michael",
+     "src": "New Applications of HBOC-201: A 25-Year Review of the Literature",
+     "say": "That pathway is demanding, and it should be. Nobody at this Foundation wants untested products rushed into recipients; patients have paid for that mistake before, in this very drug class. But demanding is not the same as impossible, and slow is not the same as careful. Expanded-access use since 2014 has generated human safety experience with this carrier in life-threatening anemia. The ex vivo exposure is smaller and measurable. The devices are cleared. The discarded-kidney data exist. What is missing is a sponsor, a protocol, and a regulator engaged early with a clear evidentiary bar — and patients at the table when that bar is set, because patients bear both the risk of the trial and the certainty of the wait. Every year of delay has a body count measured in waiting-list deaths and removals. Caution that ignores that count is not caution. It is one-sided accounting."
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "title": "The trial that must be run, and what patients should demand",
+   "scenes": [
+    {
+     "id": "s21a",
+     "kicker": "Slide 21",
+     "title": "The trial that must be run, and what patients should demand",
+     "v": {
+      "t": "quote",
+      "q": "Patient and care-partner representation in design, because the people who wait are stakeholders, not recruitment material.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "So here is the trial this Foundation believes should be run, and the standards patients should demand of anyone who runs it. A randomized trial, ideally paired-kidney where feasible, of perfusion plus oxygen carrier against current best preservation, in the kidneys where benefit is plausible: donation after circulatory death, high KDPI, extended cold time. Endpoints that matter to recipients, not just to laboratories: delayed graft function, primary nonfunction, graft survival at one and three years, severe complications, and — measured directly — residual carrier and methemoglobin exposure in recipients. Pre-registered protocol. Published results regardless of outcome. Patient and care-partner representation in design, because the people who wait are stakeholders, not recruitment material."
+    },
+    {
+     "id": "s21b",
+     "kicker": "Slide 21 · continued",
+     "title": "The trial that must be run, and what patients should demand",
+     "v": {
+      "t": "title",
+      "h": "The trial that must be run, and what patients should demand",
+      "sub": "A center that cannot answer those questions is asking for your trust without earning it."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "And here is what you demand in the meantime, in writing, from your own center and your organ procurement organization. Do you use hypothermic machine perfusion, and for which kidneys? Do you use oxygenated perfusion? What is your center's acceptance pattern for high-KDPI and circulatory-death kidneys, and how does it compare with your peers? When a kidney offered for me is declined, will you tell me why, including cold time? Are you participating in any preservation or oxygen-carrier trial, and if not, why not? A center that cannot answer those questions is asking for your trust without earning it. Jeff and Marie Parke built this Foundation on a simple conviction: the people inside this system — patients and care partners — are entitled to the same data, the same honesty, and the same urgency as the professionals who run it. Nobody funds our silence, and nobody should fund yours."
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "title": "The combination nobody is testing fast enough",
+   "scenes": [
+    {
+     "id": "s22a",
+     "kicker": "Slide 22",
+     "title": "The combination nobody is testing fast enough",
+     "v": {
+      "t": "quote",
+      "q": "Nearly three in ten recovered kidneys in America are never transplanted.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Let us bring the hour together. Nearly three in ten recovered kidneys in America are never transplanted. Cold time injures kidneys, and broader allocation has lengthened cold time. Hypothermic machine perfusion is proven to reduce delayed graft function and improve graft survival, and it is cost-saving, yet unevenly used. Adding oxygen to cold perfusion showed fewer severe complications and fewer graft failures in the best randomized test, with a primary endpoint that missed — a result that calls for a bigger trial, not abandonment. Normothermic assessment rescued ninety percent of allocation-exhausted kidneys in one American series, but warm perfusion needs an oxygen carrier, and human blood is a bottleneck. A bovine carrier oxygenated discarded human kidneys as well as red blood cells did, without tissue damage, while pig studies warn about methemoglobin and formulation. Every link is sourced. The combination trial is missing."
+    },
+    {
+     "id": "s22b",
+     "kicker": "Slide 22 · continued",
+     "title": "The combination nobody is testing fast enough",
+     "v": {
+      "t": "title",
+      "h": "The combination nobody is testing fast enough",
+      "sub": "Years of life, for named individuals the averages never show you."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "That missing trial is tonight's indictment and tonight's invitation. Indictment, because the components exist, the need is measured in discarded organs and waiting lives, and the pace of testing reflects institutional comfort more than patient urgency. Invitation, because this is fixable: fund the trial, design it with patients, run it in the kidneys that need it, publish whatever it finds. If perfusion plus BHOC fails that test, we will say so on this webinar, with the same volume we used tonight. If it succeeds, kidneys that would have been discarded will go to people who would have kept waiting, and some care partner will get years of life back. That is what is at stake. Not a molecule. Not a machine. Years of life, for named individuals the averages never show you. Demand the test. Demand it in writing. Demand it fast enough to matter."
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "title": "Questions to ask in writing",
+   "scenes": [
+    {
+     "id": "s23a",
+     "kicker": "Slide 23",
+     "title": "Questions to ask in writing",
+     "v": {
+      "t": "quote",
+      "q": "We take questions in writing, and tonight we also give you questions to take away — questions to ask your transplant center, your organ procurement…",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "We take questions in writing, and tonight we also give you questions to take away — questions to ask your transplant center, your organ procurement organization, and your elected representatives, in writing, so the answers exist on the record. One: for which kidneys do you use hypothermic machine perfusion, and do you use oxygenated perfusion? Two: what were your center's discard and acceptance rates for high-KDPI and circulatory-death kidneys last year? Three: when an organ offered for me is declined, will I be told the reason, including accumulated cold time? Four: are you enrolled in any preservation, perfusion, or oxygen-carrier study, and how would I be considered? Five: what would need to change for you to accept a kidney preserved longer and transported farther?"
+    },
+    {
+     "id": "s23b",
+     "kicker": "Slide 23 · continued",
+     "title": "Questions to ask in writing",
+     "v": {
+      "t": "title",
+      "h": "Questions to ask in writing",
+      "sub": "The human evidence is fourteen discarded kidneys perfused for six hours, never transplanted."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Now ready answers to the questions we expect tonight. Is BHOC approved for transplant use in the United States? No. HBOC-201 is investigational, available only through FDA expanded access for life-threatening anemia; its use in organ perfusion would require a clinical trial pathway. Has BHOC been proven to improve transplant outcomes? No. The human evidence is fourteen discarded kidneys perfused for six hours, never transplanted. That is feasibility, not proof. Is it safe? Intravenous use of this drug class carried serious risks, including heart attack; ex vivo organ perfusion is a different, smaller exposure that must still be measured directly. Why not just use more blood? Because blood is scarce, perishable, typed, and needed by bleeding patients; an off-the-shelf carrier removes that bottleneck. What can I do this week? Send the five questions, in writing, and keep the replies. Paper trails change behavior."
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "title": "Your action plan",
+   "scenes": [
+    {
+     "id": "s24a",
+     "kicker": "Slide 24",
+     "title": "Your action plan",
+     "v": {
+      "t": "quote",
+      "q": "If you are a care partner, put your name on the correspondence too.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Your action plan will be emailed to you at the end of tonight's session, and it fits on one page. This week: send the five written questions to your transplant center, and save the answers with your transplant records. Ask specifically about machine perfusion, oxygenated perfusion, and trial participation. If you are listed, ask how cold time and distance affect offers made for you, and whether your acceptance criteria reflect your own informed preferences, especially for higher-KDPI kidneys. If you are a care partner, put your name on the correspondence too. You are not an appendage to this process. You are a witness, a record-keeper, and an advocate, and the system should hear from you directly."
+    },
+    {
+     "id": "s24b",
+     "kicker": "Slide 24 · continued",
+     "title": "Your action plan",
+     "v": {
+      "t": "title",
+      "h": "Your action plan",
+      "sub": "Knowledge that stays in one household helps one household."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "This month: share tonight's sources with one other patient or care partner, and bring the discard figure — 29.3 percent of recovered kidneys never transplanted in 2024 — to any meeting where officials describe the system as working. Ask your representatives what they are doing to fund preservation research and to hold procurement and acceptance performance to public account. And register for the next Cold Window session, Tuesdays and Thursdays at eight Eastern, at coldischemia.foundation/webinar. Knowledge that stays in one household helps one household. Knowledge that moves, changes policy."
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "title": "Closing",
+   "scenes": [
+    {
+     "id": "s25a",
+     "kicker": "Slide 25",
+     "title": "Closing",
+     "v": {
+      "t": "quote",
+      "q": "Thank you for spending this hour with The Cold Window.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Thank you for spending this hour with The Cold Window. The Cold Ischemia Foundation is independent, patient- and care-partner-first, and funded by nobody whose silence it would need to keep. Everything tonight, with sources, is at coldischemia.foundation, and registration for upcoming free sessions is at coldischemia.foundation/webinar. Bring your questions in writing. Bring your care partner. Bring your refusal to accept that nearly three in ten recovered kidneys going unused is simply how things are."
+    },
+    {
+     "id": "s25b",
+     "kicker": "Slide 25 · continued",
+     "title": "Closing",
+     "v": {
+      "t": "title",
+      "h": "Closing",
+      "sub": "Buy it only if it serves you; tonight's education was free and remains free."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "One final, low-pressure note. The Foundation offers The Kidney Clock, a forty-nine-dollar resource for patients and care partners navigating this system, available through the link on this closing slide. Buy it only if it serves you; tonight's education was free and remains free. What we ask instead is harder and more valuable: demand the trial, demand the answers, and demand them in writing. The combination nobody is testing fast enough will be tested when the people who wait refuse to wait quietly. Good night, and thank you.",
+     "offer": true
+    }
+   ]
+  }
+ ],
+ "offer": {
+  "enabled": true,
+  "href": "https://payhip.com/b/c3HCL"
+ }
+}

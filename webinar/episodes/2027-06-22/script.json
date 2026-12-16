@@ -1,0 +1,888 @@
+{
+ "title": "Oxygen in the Cold: Hypothermic Oxygenated Perfusion",
+ "subtitle": "HOPE and oxygenated hypothermic perfusion: the evidence, the COMPARE trial and beyond, and why oxygen during cold storage matters.",
+ "voice": "af_heart",
+ "date": "2027-06-22",
+ "package": "2027-06-22-oxygen-in-the-cold",
+ "learn": [
+  [
+   "The individual behind every average",
+   ""
+  ],
+  [
+   "Cold ischemia: slowing damage, not stopping it",
+   ""
+  ],
+  [
+   "The old assumption: cold enough means oxygen doesn't matter",
+   ""
+  ],
+  [
+   "First step: hypothermic machine perfusion itself",
+   ""
+  ],
+  [
+   "Inside the mitochondrion: succinate and the reperfusion burst",
+   ""
+  ],
+  [
+   "What HOPE is — and what it is not",
+   ""
+  ]
+ ],
+ "actionPlan": "Attendee Action Plan — Oxygen in the Cold (HOPE)\n\nThe Cold Window · Cold Ischemia Foundation · Tuesday, June 22, 2027, 8–9 PM Eastern\nRegister for future sessions: https://www.coldischemia.foundation/webinar\n\nThe honest bottom line\n- Continuous HOPE in DCD kidneys (COMPARE, Europe): primary outcome (12-month eGFR 50.5 vs 46.7) not significant (p=0.12); secondary outcomes favored oxygen — graft failure 3% vs 10%, severe complications 11% vs 16%. Promising, not proven.\n- Brief end-ischemic HOPE after cold storage in expanded-criteria DBD kidneys (Husen/POMP, Europe): no benefit — 1-year graft survival 92.1% vs 93.3%.\n- United States: XVIVO Kidney Assist Transport FDA 510(k)-cleared Jan 20, 2022 (clearance ≠ proof of superiority). First US comparative data (Cedars-Sinai, retrospective) are encouraging, especially in DCD kidneys, but not conclusive.\n- Not yet proven anywhere: that HOPE reduces US kidney nonuse (29.3% of recovered deceased-donor kidneys not transplanted in 2024, OPTN/SRTR).\n\nAsk your center and OPO (in writing; date the answers)\n1. Do you use hypothermic oxygenated perfusion for kidneys — continuous from retrieval, or end-ischemic after transport?\n2. Which kidneys get it (DCD, expanded-criteria, AKI, long cold time), and who decides — OPO or center?\n3. What device, oxygen delivery, and target duration?\n4. Your last-3-years delayed graft function, graft failure, and severe complication rates by preservation method and donor type?\n5. When a kidney is offered to me, will I be told how it was preserved and for how long, before I consent?\n6. What preservation charges apply, and are outcomes published anywhere I can read?\n\nThis week\n☐ Put the six questions in your transplant binder / care-partner file.\n☐ Ask at your next appointment; write down who answered and when.\n☐ If multi-listing is an option, compare centers' answers — vagueness (\"advanced preservation, trust us\") is itself information.\n☐ Share this plan with your care partner; decide together what answers would change where you list.\n\n*Independent care-partner advocacy. Nobody funds our silence. Full sources: sources.md in the session package. This plan is education, not medical advice for your specific case — take specifics to your transplant team.*",
+ "planUrl": "webinar/episodes/2027-06-22/plan.html",
+ "sourcesUrl": "webinar/episodes/2027-06-22/sources.html",
+ "chapters": [
+  {
+   "id": "c01",
+   "title": "Oxygen in the Cold",
+   "scenes": [
+    {
+     "id": "s01a",
+     "kicker": "Slide 1",
+     "title": "Oxygen in the Cold",
+     "v": {
+      "t": "title",
+      "h": "Oxygen in the Cold",
+      "sub": "Hypothermic Oxygenated Perfusion · Tuesday, June 22, 2027 · 8 PM Eastern"
+     },
+     "voice": "af_heart",
+     "src": "coldischemia.foundation/webinar",
+     "say": "Hypothermic Oxygenated Perfusion — HOPE, the COMPARE trial, and beyond Tuesday, June 22, 2027 · 8:00–9:00 PM Eastern - Free Cold Window webinar · Cold Ischemia Foundation Narrated session — questions in writing throughout <!-- NARRATION START --> Welcome to The Cold Window. Tonight is Tuesday, June twenty-second, twenty twenty-seven, and our subject is oxygen in the cold: hypothermic oxygenated perfusion, often shortened to HOPE. That hopeful acronym is exactly why we need discipline tonight. A good name is not evidence. A plausible mechanism is not proof that a particular kidney, offered to a particular person at two in the morning, will work better because oxygen was added to a cold perfusion circuit. We will follow the evidence where it is strong, where it is only suggestive, and where it flatly says no benefit was found."
+    },
+    {
+     "id": "s01b",
+     "kicker": "Slide 1 · continued",
+     "title": "Oxygen in the Cold",
+     "v": {
+      "t": "title",
+      "h": "Oxygen in the Cold",
+      "sub": "If it does not help others, we should say that just as plainly."
+     },
+     "voice": "am_michael",
+     "src": "coldischemia.foundation/webinar",
+     "say": "The Cold Ischemia Foundation is an independent care-partner advocacy platform founded by Jeff Parke with his wife Marie Parke, his care partner through three kidney transplants. Jeff and Marie are not presenting live tonight; you are hearing the webinar's existing voices. Nobody funds our silence — not drug companies, not dialysis companies, not hospitals, not insurers, and not the advocacy groups they fund. That independence matters on a technology topic, because devices arrive with marketing departments. Our loyalty is to the person waiting, the care partner watching the phone, and the donor family whose gift deserves better than a slogan. If HOPE helps some kidneys, we should say so precisely. If it does not help others, we should say that just as plainly. Tonight we grade the industry on individuals, not averages. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "title": "Tonight's map — and our ground rules",
+   "scenes": [
+    {
+     "id": "s02a",
+     "kicker": "Slide 2",
+     "title": "Tonight's map — and our ground rules",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "The individual behind every average",
+       "First step: hypothermic machine perfusion itself",
+       "Two trials, two designs — do not pool them",
+       "COMPARE secondary signals: fewer failures, fewer severe complications",
+       "United States: FDA clearance in January 2022",
+       "Adoption: uneven, unstandardized, largely unreported"
+      ]
+     },
+     "voice": "af_heart",
+     "src": "Husen P, et al",
+     "say": "What we will prove, what we will not claim 1. Why cold kidneys still need oxygen - 2. COMPARE: continuous oxygen in DCD kidneys - 3. Husen/POMP: brief end-ischemic oxygen — no benefit - 4. FDA clearance and first US comparative data - 5. Questions to ask your center and OPO <!-- NARRATION START --> Here is our map. First, the biology: what cold does to a kidney, what ischemia does to mitochondria, and why adding oxygen at refrigerator temperature is not a contradiction. Second, the strongest randomized evidence, the COMPARE trial, in which one kidney from each donor after circulatory death received oxygenated hypothermic machine perfusion and its pair received standard cold machine perfusion. Third, the counterweight: the Husen trial, also called POMP, where oxygenated perfusion was added only at the end, after static cold storage, in expanded-criteria kidneys from brain-dead donors — and found no improvement. Fourth, the United States: Food and Drug Administration clearance in twenty twenty-two, uneven adoption, and the first US comparative report, from Cedars-Sinai, which is encouraging but retrospective."
+    },
+    {
+     "id": "s02b",
+     "kicker": "Slide 2 · continued",
+     "title": "Tonight's map — and our ground rules",
+     "v": {
+      "t": "title",
+      "h": "Tonight's map — and our ground rules",
+      "sub": "We will distinguish continuous perfusion from a short treatment at the end."
+     },
+     "voice": "am_michael",
+     "src": "Husen P, et al",
+     "say": "Our ground rules are simple. Every content slide carries its source. Claims about United States practice rest on United States sources. European trials are labeled European; we will not quietly import their results into American allocation, American cold times, and American donor mix as if geography were irrelevant. We will distinguish a primary outcome, chosen in advance, from secondary outcomes that generate hypotheses. We will distinguish continuous perfusion from a short treatment at the end. And when the honest answer is that nobody knows yet — about cost, about which kidneys benefit most, about long-term survival — we will say nobody knows yet, and then ask why the system is not finding out faster for the people who cannot wait. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "title": "The individual behind every average",
+   "scenes": [
+    {
+     "id": "s03a",
+     "kicker": "Slide 3",
+     "title": "The individual behind every average",
+     "v": {
+      "t": "quote",
+      "q": "Before any device, remember the unit of moral accounting.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "OPTN/SRTR 2024 Annual Data Report: Kidney. pubmed.ncbi.nlm.nih.gov/42276698/",
+     "say": "Averages hide the person who got the call A mean eGFR difference is not a life - Graft failure = return to dialysis for one person - Severe complications = one family's hospital winter - Care partners absorb every 'minor' setback <!-- NARRATION START --> Before any device, remember the unit of moral accounting. It is not a mean. A mean estimated glomerular filtration rate, eGFR, can move a few points while one recipient sails home and another loses the graft and returns to dialysis. A severe complication rate can fall by five percentage points, and behind that arithmetic are people who did or did not need another operation, another intensive care stay, another month away from work and children. Jeff Parke knows transplantation from inside the body, three times over, and Marie Parke knows it from the chair beside the bed, the medication list, the lab portal at midnight, and the drive home when the news is bad. That is why this Foundation insists on grading the industry on individuals, not averages."
+    },
+    {
+     "id": "s03b",
+     "kicker": "Slide 3 · continued",
+     "title": "The individual behind every average",
+     "v": {
+      "t": "title",
+      "h": "The individual behind every average",
+      "sub": "Advocacy that only quotes the flattering secondary outcome is marketing."
+     },
+     "voice": "am_michael",
+     "src": "OPTN/SRTR 2024 Annual Data Report: Kidney. pubmed.ncbi.nlm.nih.gov/42276698/",
+     "say": "Keep that lens on every number tonight. When we say graft failure was three percent versus ten percent in one trial, do not hear a tidy ratio. Hear eight fewer families, in a group of about a hundred pairs, told that the kidney they waited for has failed. When we say a primary outcome was not statistically significant, do not hear that nothing happened to anyone. Hear that the trial could not confidently separate a real average benefit from chance on that measure. Both truths can coexist. Advocacy that only quotes the flattering secondary outcome is marketing. Skepticism that ignores fewer graft failures because the headline endpoint missed is its own kind of blindness. We will hold both, because patients have to live with both. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "title": "Cold ischemia: slowing damage, not stopping it",
+   "scenes": [
+    {
+     "id": "s04a",
+     "kicker": "Slide 4",
+     "title": "Cold ischemia: slowing damage, not stopping it",
+     "v": {
+      "t": "quote",
+      "q": "Adenosine triphosphate, ATP, the cell's usable energy currency, still declines.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "OPTN/SRTR 2024; J Clin Med 2023. mdpi.com/2077-0383/12/9/3207",
+     "say": "Cold buys time — at a price Cooling cuts oxygen demand by roughly 90–95% at 4°C - But ATP still falls; succinate still accumulates - Longer cold time → more delayed graft function risk - US DGF plateaued at 26.7% of adult recipients in 2024 <!-- NARRATION START --> Cold ischemia is the period when a recovered kidney has no blood supply and is kept cold to slow injury while it is transported, allocated, and prepared for implantation. Cooling is a brilliant compromise. At around four degrees Celsius, oxygen consumption falls by roughly ninety to ninety-five percent compared with body temperature, according to reviews of machine perfusion physiology. Metabolism does not stop; it crawls. Cells still consume their energy reserves. Adenosine triphosphate, ATP, the cell's usable energy currency, still declines. Metabolites that would normally be processed accumulate. The kidney is not sleeping peacefully. It is enduring, slowly, and the longer the cold time, the greater the risk that it will not work promptly after transplant — delayed graft function, usually defined by needing dialysis in the first week."
+    },
+    {
+     "id": "s04b",
+     "kicker": "Slide 4 · continued",
+     "title": "Cold ischemia: slowing damage, not stopping it",
+     "v": {
+      "t": "title",
+      "h": "Cold ischemia: slowing damage, not stopping it",
+      "sub": "Cold preservation made modern transplantation possible, and nobody tonight is disparaging it."
+     },
+     "voice": "am_michael",
+     "src": "OPTN/SRTR 2024; J Clin Med 2023. mdpi.com/2077-0383/12/9/3207",
+     "say": "In the United States, the OPTN and SRTR twenty twenty-four annual data report found delayed graft function had plateaued at twenty-six point seven percent overall for adult deceased-donor recipients. More than one in four. That is not a rounding error; that is thousands of people waking from transplant surgery still tethered to dialysis, waiting to learn whether the organ will wake up. Cold preservation made modern transplantation possible, and nobody tonight is disparaging it. The question is narrower and harder: having slowed the kidney down, should we also feed it oxygen while it is cold, so its mitochondria can recharge instead of merely running down more slowly? That question sounds obvious. The evidence, as we will see, is not. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "title": "The old assumption: cold enough means oxygen doesn't matter",
+   "scenes": [
+    {
+     "id": "s05a",
+     "kicker": "Slide 5",
+     "title": "The old assumption: cold enough means oxygen doesn't matter",
+     "v": {
+      "t": "quote",
+      "q": "The surgeon judges by donor history, appearance, sometimes a biopsy read under time pressure, and experience.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Transplantation editorial, 2022. journals.lww.com/transplantjournal/fulltext/10.1097/tp.0000000000003913",
+     "say": "Static cold storage and its blind spot Static cold storage: kidney in solution, on ice, no flow - No oxygen delivery, no waste washout, no assessment - Perfusate oxygen falls as dissolved oxygen is consumed - Assumption: hypothermia makes oxygenation unnecessary <!-- NARRATION START --> For decades the default was static cold storage: flush the kidney, seal it in preservation solution, pack it on ice, and move fast. It is simple, portable, and comparatively cheap. It also provides no flow, no ongoing oxygen delivery, no washout of waste products, and almost no functional information about the organ. The surgeon judges by donor history, appearance, sometimes a biopsy read under time pressure, and experience. The underlying assumption, stated plainly in a Transplantation editorial on organ preservation, was that hypothermia reduces metabolism to a level where active oxygenation is not needed. But preservation solutions are not actively oxygenated, oxygen tension falls as dissolved oxygen is used, mitochondrial oxidative phosphorylation stops, and ATP is depleted."
+    },
+    {
+     "id": "s05b",
+     "kicker": "Slide 5 · continued",
+     "title": "The old assumption: cold enough means oxygen doesn't matter",
+     "v": {
+      "t": "title",
+      "h": "The old assumption: cold enough means oxygen doesn't matter",
+      "sub": "Think about what that assumption costs when it is wrong."
+     },
+     "voice": "am_michael",
+     "src": "Transplantation editorial, 2022. journals.lww.com/transplantjournal/fulltext/10.1097/tp.0000000000003913",
+     "say": "Think about what that assumption costs when it is wrong. A kidney from an older donor, or a donor after circulatory death who already endured warm ischemia before recovery, arrives with mitochondria already stressed. Then we store it cold and oxygen-starved for many hours, implant it, and suddenly restore warm, oxygen-rich blood. That abrupt reperfusion is when much of the injury declares itself. The Foundation's name, Cold Ischemia, points at exactly this window: the cold hours nobody sees, when decisions about preservation quietly shape whether a family gets a working kidney or a complication. Questioning the old assumption is not ingratitude toward pioneers. It is what independent advocacy is for. But questioning an assumption obliges us to test the alternative rigorously, not to crown it because it feels more modern. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "title": "First step: hypothermic machine perfusion itself",
+   "scenes": [
+    {
+     "id": "s06a",
+     "kicker": "Slide 6",
+     "title": "First step: hypothermic machine perfusion itself",
+     "v": {
+      "t": "quote",
+      "q": "Hypothermic machine perfusion, HMP, pumps cold preservation solution through the kidney continuously during transport.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Moers et al., NEJM 2009. pubmed.ncbi.nlm.nih.gov/19118301/",
+     "say": "Moers 2009 — flow without added oxygen already helped 336 deceased donors; one kidney pumped, pair cold-stored - Delayed graft function: 20.8% vs 26.5% (adj. OR 0.57) - 1-year graft survival: 94% vs 90% - No serious adverse events attributable to perfusion <!-- NARRATION START --> Before oxygen, there was flow. Hypothermic machine perfusion, HMP, pumps cold preservation solution through the kidney continuously during transport. The landmark Moers trial, published in the New England Journal of Medicine in two thousand nine, randomized one kidney from each of three hundred thirty-six consecutive deceased donors to machine perfusion and the other kidney to cold storage. That paired design is elegant: both kidneys share the same donor, so donor quality cannot easily explain the difference. Delayed graft function occurred in twenty point eight percent of machine-perfused kidneys versus twenty-six point five percent with cold storage, an adjusted odds ratio of zero point five seven. One-year graft survival was ninety-four percent versus ninety percent. No serious adverse events were directly attributable to machine perfusion."
+    },
+    {
+     "id": "s06b",
+     "kicker": "Slide 6 · continued",
+     "title": "First step: hypothermic machine perfusion itself",
+     "v": {
+      "t": "title",
+      "h": "First step: hypothermic machine perfusion itself",
+      "sub": "Notice what Moers did and did not establish."
+     },
+     "voice": "am_michael",
+     "src": "Moers et al., NEJM 2009. pubmed.ncbi.nlm.nih.gov/19118301/",
+     "say": "Notice what Moers did and did not establish. It established that continuous cold flow beats static storage on early function and first-year survival in that trial population. It did not establish that adding oxygen to that flow helps further, because the perfusate was not actively oxygenated. That distinction is routinely blurred in sales conversations, where machine perfusion evidence is borrowed to sell oxygenated perfusion as if they were one intervention. They are not. Tonight's question begins where Moers ends: given a kidney already on a cold pump, does bubbling oxygen through a membrane oxygenator into that cold solution change outcomes that matter? And given a kidney that traveled on ice, does a few hours of oxygenated pumping at the end rescue it? Those are different questions, with, it turns out, different answers. Precision here protects patients from paying — in money, in time, in false hope — for the wrong version of a good idea. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "title": "Inside the mitochondrion: succinate and the reperfusion burst",
+   "scenes": [
+    {
+     "id": "s07a",
+     "kicker": "Slide 7",
+     "title": "Inside the mitochondrion: succinate and the reperfusion burst",
+     "v": {
+      "t": "quote",
+      "q": "Why timing of oxygen may matter as much as oxygen itself",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "J Clin Med 2023; Transplantology 2021. mdpi.com/2077-0383/12/9/3207",
+     "say": "Why timing of oxygen may matter as much as oxygen itself Ischemia: succinate accumulates, ATP falls, NADH stalls - Warm reperfusion: reverse electron transport → ROS burst - Cold oxygenation: slow forward flow, ATP reloading - Reconditioning appears to need roughly 90–120 minutes <!-- NARRATION START --> Now the mechanism, because without it the trial results look contradictory. During ischemia, with no oxygen as the final electron acceptor, the mitochondrial respiratory chain stalls. Succinate, an intermediate of the citric acid cycle, accumulates. ATP falls. NADH builds up at complex one. Then the kidney is implanted and warm blood rushes in. The mitochondria try to restart all at once, succinate is oxidized rapidly, the membrane hyperpolarizes, and electrons are driven backward — reverse electron transport — generating reactive oxygen species, ROS, in the first minutes of reperfusion. Those reactive molecules, and the damage-associated molecular patterns they help release, ignite sterile inflammation, activate endothelium and macrophages, and may prime rejection and fibrosis. The injury is not only the cold hours; it is the violent restart."
+    },
+    {
+     "id": "s07b",
+     "kicker": "Slide 7 · continued",
+     "title": "Inside the mitochondrion: succinate and the reperfusion burst",
+     "v": {
+      "t": "title",
+      "h": "Inside the mitochondrion: succinate and the reperfusion burst",
+      "sub": "Hypothermic oxygenated perfusion proposes a gentler restart."
+     },
+     "voice": "am_michael",
+     "src": "J Clin Med 2023; Transplantology 2021. mdpi.com/2077-0383/12/9/3207",
+     "say": "Hypothermic oxygenated perfusion proposes a gentler restart. Below roughly fifteen degrees, the so-called Arrhenius breakpoint, mitochondrial processes behave differently: oxygen introduced cold allows slow, forward, congruent electron flow, succinate is metabolized gradually, and ATP is reloaded at complex five while the cell's consuming processes remain shut down. Reviews describe this mitochondrial reconditioning reaching equilibrium after about ninety minutes, with ninety to one hundred twenty minutes of treatment typically cited. Hold onto that timing. If reconditioning needs sustained cold oxygenation, then oxygen from retrieval to implantation and oxygen for a short period after many hours on ice are biologically different interventions. That single insight will explain why one major trial signals benefit and another finds none — and why anyone who quotes HOPE evidence without asking when, how long, and in which donor type is not yet giving you an answer you can act on. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "title": "What HOPE is — and what it is not",
+   "scenes": [
+    {
+     "id": "s08a",
+     "kicker": "Slide 8",
+     "title": "What HOPE is — and what it is not",
+     "v": {
+      "t": "quote",
+      "q": "In kidney literature you will also see HMPO2, hypothermic machine perfusion with oxygen.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Frontiers in Transplantation 2026 review. frontiersin.org/journals/transplantation/articles/10.3389/frtra.2026.1919998/pdf",
+     "say": "Terminology that prevents expensive confusion HOPE / HMPO2: cold perfusion + active oxygenation - Continuous HOPE: oxygen from retrieval to implantation - End-ischemic HOPE: oxygen only after cold storage - Not normothermic perfusion; not a repair guarantee <!-- NARRATION START --> Definitions, because acronyms hide decisions. HOPE stands for hypothermic oxygenated perfusion. In kidney literature you will also see HMPO2, hypothermic machine perfusion with oxygen. The kidney is perfused at roughly four to twelve degrees with oxygenated preservation solution, oxygen typically delivered through a hollow-fiber membrane oxygenator. Continuous HOPE means oxygenated perfusion begins at or near retrieval and continues through transport to implantation. End-ischemic HOPE means the kidney first undergoes static cold storage or standard perfusion, then is placed on oxygenated perfusion for a period before implantation, often at the recipient center. Same acronym, different exposure, different logistics, different evidence."
+    },
+    {
+     "id": "s08b",
+     "kicker": "Slide 8 · continued",
+     "title": "What HOPE is — and what it is not",
+     "v": {
+      "t": "title",
+      "h": "What HOPE is — and what it is not",
+      "sub": "Tonight we build the vocabulary to ask those questions without apology. <!-- NARRATION END -->"
+     },
+     "voice": "am_michael",
+     "src": "Frontiers in Transplantation 2026 review. frontiersin.org/journals/transplantation/articles/10.3389/frtra.2026.1919998/pdf",
+     "say": "HOPE is also not normothermic machine perfusion, where the organ is kept near body temperature, metabolically active, sometimes producing urine on the circuit and allowing functional assessment. It is not subnormothermic perfusion. It is not cellular repair, gene therapy, or a guarantee that a marginal kidney has been made young again. And it is not automatically superior because it is newer or because a device representative can pronounce mitochondria. The Foundation's position is boring in the best way: name the intervention exactly, name the donor type, name the comparator, name the outcome, and name the uncertainty. If a center tells a candidate we use advanced perfusion, that sentence contains almost no information. Advanced how, starting when, for how long, with what oxygen dose, in which kidneys, and with what published results in patients like you? Tonight we build the vocabulary to ask those questions without apology. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "title": "Two trials, two designs — do not pool them",
+   "scenes": [
+    {
+     "id": "s09a",
+     "kicker": "Slide 9",
+     "title": "Two trials, two designs — do not pool them",
+     "v": {
+      "t": "quote",
+      "q": "Different comparator: an already-pumped kidney in COMPARE, a static kidney in Husen.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Jochmans et al., Lancet 2020; Husen et al., JAMA Surg 2021",
+     "say": "Continuous vs end-ischemic; DCD vs expanded-criteria DBD COMPARE: continuous HMPO2 vs HMP, DCD donors ≥50 - Husen/POMP: end-HMPO2 after storage vs storage, ECD DBD - Different donors, timing, comparators, endpoints - Pooling them into 'HOPE works / doesn't' misleads <!-- NARRATION START --> Here is the fork in the road. COMPARE asked: in kidneys donated after circulatory death, DCD, from donors aged fifty or older — kidneys already injured by warm ischemia before recovery — does continuous oxygenated cold perfusion from retrieval beat standard cold machine perfusion? Husen, the POMP trial, asked: in expanded-criteria kidneys from donors after brain death, DBD, does adding a short period of oxygenated perfusion at the end of static cold storage beat simply staying on ice? Different donor biology. Different timing. Different comparator: an already-pumped kidney in COMPARE, a static kidney in Husen. Different primary endpoints: twelve-month eGFR in COMPARE, one-year graft survival in Husen."
+    },
+    {
+     "id": "s09b",
+     "kicker": "Slide 9 · continued",
+     "title": "Two trials, two designs — do not pool them",
+     "v": {
+      "t": "title",
+      "h": "Two trials, two designs — do not pool them",
+      "sub": "Patients do not receive the average intervention."
+     },
+     "voice": "am_michael",
+     "src": "Jochmans et al., Lancet 2020; Husen et al., JAMA Surg 2021",
+     "say": "If you pool those into a headline — HOPE works, or HOPE fails — you have committed the exact sin this Foundation exists to expose: grading by average instead of by individual. A DCD kidney that endured circulatory death is not an expanded-criteria brain-dead-donor kidney that traveled well on ice. A kidney oxygenated for its entire cold journey is not a kidney oxygenated for a median of under five hours after thirteen hours of storage. The honest synthesis is conditional, and conditional answers are harder to sell and harder to put on a brochure. That is precisely why independent voices must insist on them. Patients do not receive the average intervention. They receive this kidney, preserved this way, starting at this hour. Our job tonight is to keep the conditions attached to every conclusion, even when detaching them would make a cleaner story. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "title": "COMPARE: a paired, double-blind phase 3 trial",
+   "scenes": [
+    {
+     "id": "s10a",
+     "kicker": "Slide 10",
+     "title": "COMPARE: a paired, double-blind phase 3 trial",
+     "v": {
+      "t": "quote",
+      "q": "The primary outcome was estimated glomerular filtration rate at twelve months, in pairs where both kidneys were still functioning.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Jochmans et al., Lancet 2020;396:1653-1662. doi.org/10.1016/S0140-6736(20)32411-9",
+     "say": "Design strength worth respecting 19 European centers, 2015–2017 - 197 kidney pairs randomized; 106 pairs transplanted - One kidney HMPO2, its pair standard HMP — blinded - Primary: 12-month eGFR in functioning pairs <!-- NARRATION START --> COMPARE was a randomized, double-blind, paired, phase three trial conducted in nineteen European transplant centers between March twenty fifteen and April twenty seventeen. Kidneys came from donors aged fifty or older, donated after circulatory death, and were eligible when both kidneys were transplanted into eligible recipients. One hundred ninety-seven kidney pairs were randomized; one hundred six pairs were transplanted into eligible recipients and formed the core analysis. Within each pair, one kidney received oxygenated hypothermic machine perfusion and the other standard hypothermic machine perfusion, with blinding so that teams did not know which was which. The primary outcome was estimated glomerular filtration rate at twelve months, in pairs where both kidneys were still functioning."
+    },
+    {
+     "id": "s10b",
+     "kicker": "Slide 10 · continued",
+     "title": "COMPARE: a paired, double-blind phase 3 trial",
+     "v": {
+      "t": "title",
+      "h": "COMPARE: a paired, double-blind phase 3 trial",
+      "sub": "Keep both lenses ready. <!-- NARRATION END -->"
+     },
+     "voice": "am_michael",
+     "src": "Jochmans et al., Lancet 2020;396:1653-1662. doi.org/10.1016/S0140-6736(20)32411-9",
+     "say": "Respect the design, then interrogate it. Pairing controls donor quality beautifully. Blinding limits bias. But notice the attrition: many randomized pairs never reached transplantation, and twenty-three pairs were excluded from the primary analysis because of kidney failure or patient death. That last point matters enormously. If oxygen prevents graft failure, then excluding pairs where a kidney failed can remove exactly the benefit you are looking for from the primary eGFR comparison, because eGFR can only be measured in a functioning graft. That does not invalidate the trial; it means the primary endpoint answers a narrower question than families ask. Families ask: will this kidney survive, will we avoid severe complications, will we stay off dialysis? COMPARE's secondary outcomes speak to those questions, with the usual caution that secondary outcomes are more vulnerable to chance. Keep both lenses ready. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "title": "COMPARE primary outcome: not significant",
+   "scenes": [
+    {
+     "id": "s11a",
+     "kicker": "Slide 11",
+     "title": "COMPARE primary outcome: not significant",
+     "v": {
+      "t": "quote",
+      "q": "Delayed graft function, notably, was not reduced by oxygenation in COMPARE.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Jochmans et al., Lancet 2020. doi.org/10.1016/S0140-6736(20)32411-9",
+     "say": "Say it plainly, without spin in either direction 12-month eGFR: 50.5 vs 46.7 mL/min/1.73 m² - Mean difference 3.7 (95% CI −1.0 to 8.4; p=0.12) - Confidence interval includes zero — and a real benefit - Delayed graft function was not reduced <!-- NARRATION START --> The primary outcome did not reach statistical significance. Mean eGFR at twelve months was fifty point five milliliters per minute per one point seven three square meters in the oxygenated group versus forty-six point seven in the standard perfusion group — a mean difference of three point seven, with a ninety-five percent confidence interval from minus one point zero to eight point four, and a p value of zero point one two. In plain language: the data are compatible with no average difference, and also compatible with a benefit of up to about eight points. That is not proof of no effect. It is insufficient certainty on that endpoint, in functioning pairs, at twelve months. Delayed graft function, notably, was not reduced by oxygenation in COMPARE."
+    },
+    {
+     "id": "s11b",
+     "kicker": "Slide 11 · continued",
+     "title": "COMPARE primary outcome: not significant",
+     "v": {
+      "t": "title",
+      "h": "COMPARE primary outcome: not significant",
+      "sub": "Anyone who tells you COMPARE proved HOPE improves kidney function is overstating."
+     },
+     "voice": "am_michael",
+     "src": "Jochmans et al., Lancet 2020. doi.org/10.1016/S0140-6736(20)32411-9",
+     "say": "Anyone who tells you COMPARE proved HOPE improves kidney function is overstating. Anyone who tells you COMPARE proved oxygen is useless is also overstating, and ignoring the confidence interval and the excluded failed grafts. This is where advocacy earns its keep: refusing both the sales pitch and the lazy dismissal. A three to four point eGFR difference, if real and sustained, could matter over years of graft life for an individual — or could be noise. The trial as designed cannot settle it. What should happen next in a rational system? A larger trial, or pooled individual-patient analysis, powered on outcomes families feel: graft failure, complications, dialysis dependence, and longer follow-up. What too often happens instead is that a device is cleared, marketed on secondary signals, adopted unevenly, and the definitive trial never gets done because equipoise is declared dead by commerce. Remember that pattern; we will return to it when we reach the United States. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "title": "COMPARE secondary signals: fewer failures, fewer severe complications",
+   "scenes": [
+    {
+     "id": "s12a",
+     "kicker": "Slide 12",
+     "title": "COMPARE secondary signals: fewer failures, fewer severe complications",
+     "v": {
+      "t": "quote",
+      "q": "Promising — and hypothesis-generating, not definitive",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Jochmans et al., Lancet 2020; FDA 510(k) K211333 summary",
+     "say": "Promising — and hypothesis-generating, not definitive Graft failure: 3/106 (3%) vs 11/106 (10%); HR 0.27 - Severe complications ≥IIIb: 11% vs 16% (p=0.032) - FDA summary: 44% fewer rejections with HMPO2 - Secondary outcomes: multiplicity and chance remain <!-- NARRATION START --> Now the secondary outcomes, which are the reason COMPARE still commands attention. Graft failure occurred in three of one hundred six oxygenated kidneys, three percent, versus eleven of one hundred six standard-perfusion kidneys, ten percent — a hazard ratio of zero point two seven. Severe complications, Clavien-Dindo grade three-b or higher, meaning complications requiring major intervention, occurred in eleven percent with oxygenation versus sixteen percent without. The United States Food and Drug Administration summary of the trial, in the device clearance record, also described forty-four percent fewer rejections with oxygenated perfusion. The Lancet authors concluded oxygenated perfusion was safe and reduced severe post-transplant complications, with potential beneficial effects suggested by secondary outcomes."
+    },
+    {
+     "id": "s12b",
+     "kicker": "Slide 12 · continued",
+     "title": "COMPARE secondary signals: fewer failures, fewer severe complications",
+     "v": {
+      "t": "title",
+      "h": "COMPARE secondary signals: fewer failures, fewer severe complications",
+      "sub": "Hope, lowercase, disciplined by evidence. <!-- NARRATION END -->"
+     },
+     "voice": "am_michael",
+     "src": "Jochmans et al., Lancet 2020; FDA 510(k) K211333 summary",
+     "say": "Suggested. That word is doing honest work. Secondary outcomes were not the primary basis for the trial's size, multiple comparisons raise the chance that at least one looks favorable by luck, and the absolute numbers of graft failures — three versus eleven — are small enough that a few events either way would change the picture. And yet. Graft failure and severe complications are not surrogate lab values; they are the outcomes that rearrange a family's life. A hazard ratio of zero point two seven, if it held in a larger population, would be transformative for DCD kidney recipients. The correct response is neither worship nor shrug. It is: this signal is strong enough to demand confirmation and to justify offering continuous oxygenation to comparable DCD kidneys while confirmation proceeds — with transparent consent about uncertainty — and not strong enough to promise any individual candidate that oxygen will save their graft. Hope, lowercase, disciplined by evidence. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "title": "Husen/POMP: brief end-ischemic oxygen did not help",
+   "scenes": [
+    {
+     "id": "s13a",
+     "kicker": "Slide 13",
+     "title": "Husen/POMP: brief end-ischemic oxygen did not help",
+     "v": {
+      "t": "quote",
+      "q": "Median cold ischemia time was about thirteen hours in both groups.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Husen et al., JAMA Surg 2021. pmc.ncbi.nlm.nih.gov/articles/PMC8060886/",
+     "say": "The null result that keeps us honest 305 ECD DBD kidneys randomized; 262 transplanted - Median end-HMPO2 4.7 h after ~13 h cold ischemia - 1-year graft survival: 92.1% vs 93.3% (p=0.71) - No differences: DGF, PNF, eGFR, rejection <!-- NARRATION START --> Now the counterweight, and we will give it full weight. Husen and colleagues, in JAMA Surgery in twenty twenty-one, randomized expanded-criteria donor kidneys from brain-dead donors across five European countries. Three hundred five kidneys were randomized; two hundred sixty-two were transplanted, one hundred twenty-seven receiving end-ischemic oxygenated perfusion after static cold storage, with a minimum perfusion time of two hours and a median of four point seven hours, and one hundred thirty-five remaining on static cold storage. Median cold ischemia time was about thirteen hours in both groups. One-year graft survival was ninety-two point one percent with end-oxygenation versus ninety-three point three percent with storage alone, p equals zero point seven one. No significant differences in delayed graft function, primary nonfunction, eGFR, or acute rejection."
+    },
+    {
+     "id": "s13b",
+     "kicker": "Slide 13 · continued",
+     "title": "Husen/POMP: brief end-ischemic oxygen did not help",
+     "v": {
+      "t": "title",
+      "h": "Husen/POMP: brief end-ischemic oxygen did not help",
+      "sub": "Attractive logistics plus a hopeful acronym can spread a practice faster than evidence."
+     },
+     "voice": "am_michael",
+     "src": "Husen et al., JAMA Surg 2021. pmc.ncbi.nlm.nih.gov/articles/PMC8060886/",
+     "say": "The authors were candid that the study was underpowered because overall graft survival was high, limiting detection of small differences. Fair. But underpowered does not mean secretly positive; the point estimate favored storage, trivially, and every secondary outcome was null. If your center's protocol is: accept an expanded-criteria brain-dead-donor kidney that traveled on ice, then pump it with oxygen for a few hours before implantation and expect better survival — Husen says that expectation is not supported. That matters because end-ischemic treatment is logistically attractive: the recipient center controls it, no need to coordinate oxygenated transport from the donor hospital. Attractive logistics plus a hopeful acronym can spread a practice faster than evidence. Independent advocacy means telling a care partner: ask whether the oxygen started at retrieval or only at the end, because the trials point in different directions depending on that answer. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "title": "Why both trials can be true",
+   "scenes": [
+    {
+     "id": "s14a",
+     "kicker": "Slide 14",
+     "title": "Why both trials can be true",
+     "v": {
+      "t": "quote",
+      "q": "Expanded-criteria brain-dead-donor kidneys carry age and comorbidity risk, but not that same warm ischemic insult.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Jochmans 2020; Husen 2021; J Clin Med 2023 review",
+     "say": "Donor injury, timing, duration, comparator DCD kidneys: warm ischemia → more mitochondrial injury to reverse - Continuous oxygen covers the whole cold journey - End-ischemic: succinate already accumulated for ~13 h - Comparator differs: pumped vs static storage <!-- NARRATION START --> How can COMPARE signal benefit while Husen finds none? Start with the kidney. DCD kidneys endure warm ischemia after circulatory death before cold perfusion begins; their mitochondria arrive injured, succinate-loaded, exactly the substrate cold oxygenation is meant to recondition. Expanded-criteria brain-dead-donor kidneys carry age and comorbidity risk, but not that same warm ischemic insult. Next, timing and duration. COMPARE oxygenated continuously from retrieval to implantation. Husen oxygenated for a median under five hours after roughly thirteen hours of static storage, during which succinate accumulated without oxygen. If mitochondrial reconditioning needs sustained exposure, and if injury consolidated during storage cannot be fully reversed at the end, the results align rather than conflict."
+    },
+    {
+     "id": "s14b",
+     "kicker": "Slide 14 · continued",
+     "title": "Why both trials can be true",
+     "v": {
+      "t": "title",
+      "h": "Why both trials can be true",
+      "sub": "Any policy, purchase, or consent conversation that collapses those sentences into one is failing the individual in front of it."
+     },
+     "voice": "am_michael",
+     "src": "Jochmans 2020; Husen 2021; J Clin Med 2023 review",
+     "say": "Then the comparator. COMPARE added oxygen to an already protective intervention, continuous machine perfusion, and still saw fewer failures and severe complications on secondary outcomes. Husen added oxygenated perfusion to static storage — two changes at once, flow plus oxygen, but only briefly — and saw nothing. A Cochrane editorial summary on machine perfusion drew the same lesson: timing appears important, and benefits have not been demonstrated with short end-ischemic periods in brain-dead donors. So the synthesis is conditional: continuous oxygenation for DCD kidneys is promising; brief end-ischemic oxygenation for expanded-criteria DBD kidneys is unproven and, on current randomized evidence, ineffective for graft survival. Any policy, purchase, or consent conversation that collapses those sentences into one is failing the individual in front of it. Precision is not academic vanity. It determines which kidney gets which treatment, and which family is told the truth. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "title": "United States: FDA clearance in January 2022",
+   "scenes": [
+    {
+     "id": "s15a",
+     "kicker": "Slide 15",
+     "title": "United States: FDA clearance in January 2022",
+     "v": {
+      "t": "quote",
+      "q": "Clearance is permission to market — not proof of superiority",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "FDA 510(k) K211333. accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K211333",
+     "say": "Clearance is permission to market — not proof of superiority XVIVO Kidney Assist Transport: 510(k) K211333 - Decision Jan 20, 2022; pulsatile hypothermic oxygenated perfusion - Continuous oxygenated perfusion up to 24 hours - First US clinics: Northwestern, Mayo Clinic Florida (2022) <!-- NARRATION START --> In the United States, the XVIVO Kidney Assist Transport received Food and Drug Administration five ten k clearance on January twentieth, twenty twenty-two, for pulsatile hypothermic oxygenated machine perfusion of kidneys for preservation, transport, and eventual transplantation. The device uses a centrifugal pump, pressure-controlled perfusion with University of Wisconsin machine perfusion solution, passive cooling, and a hollow-fiber membrane oxygenator using medical oxygen, allowing continuous oxygenated perfusion for up to twenty-four hours. XVIVO reported the first United States clinics receiving the technology in twenty twenty-two included Northwestern in Illinois and Mayo Clinic in Florida. Note the regulatory word: clearance, through substantial equivalence, not the premarket approval pathway used for higher-risk novel devices."
+    },
+    {
+     "id": "s15b",
+     "kicker": "Slide 15 · continued",
+     "title": "United States: FDA clearance in January 2022",
+     "v": {
+      "t": "title",
+      "h": "United States: FDA clearance in January 2022",
+      "sub": "Clearance means the device may be marketed for its stated use."
+     },
+     "voice": "am_michael",
+     "src": "FDA 510(k) K211333. accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K211333",
+     "say": "Clearance means the device may be marketed for its stated use. It does not mean the FDA declared oxygenated perfusion superior to standard perfusion for American recipients, and it certainly does not mean every center using it achieves COMPARE-like results. Families hear FDA-cleared as FDA-endorsed as better. That misunderstanding is profitable and dangerous. It is also not the family's fault; nobody explains regulatory pathways at the bedside at two in the morning. So we explain it here, in advance, while you are calm: ask what the clearance was based on, ask whether your center's protocol matches the continuous approach studied in COMPARE or the end-ischemic approach that failed in Husen, and ask for your center's own outcomes by donor type. A device on a shelf is not a program. A program is protocol, training, logistics, data collection, and honesty about results. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "title": "First US comparative data: Cedars-Sinai",
+   "scenes": [
+    {
+     "id": "s16a",
+     "kicker": "Slide 16",
+     "title": "First US comparative data: Cedars-Sinai",
+     "v": {
+      "t": "quote",
+      "q": "In a matched DCD analysis, HOPE outperformed standard perfusion, sixty-seven versus forty-eight.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Steggerda et al., Transplantation Direct. journals.lww.com/transplantationdirect/fulltext/10.1097/txd.0000000000002005",
+     "say": "Encouraging, retrospective, single-center — all three adjectives 279 deceased-donor kidney transplants, Dec 2023–Mar 2025 - 12-mo eGFR: HOPE 63 vs HMP 53 (p=0.019); vs SCS 62 - Matched DCD: HOPE 67 vs HMP 48 (p=0.034) - HOPE preservation longer: median 27.9 h <!-- NARRATION START --> The first United States comparative analysis of end-ischemic HOPE, from Cedars-Sinai Medical Center and published in Transplantation Direct, studied adult deceased-donor kidney-only transplants from December twenty twenty-three to March twenty twenty-five. Of two hundred seventy-nine transplants, fifty-six used HOPE, eighty-six standard hypothermic machine perfusion, and one hundred thirty-seven static cold storage. Preservation time was significantly longer with HOPE, a median of twenty-seven point nine hours, versus twenty point two for machine perfusion and eighteen point three for storage. At twelve months, median eGFR was sixty-three with HOPE versus fifty-three with standard perfusion, a significant difference, and similar to storage at sixty-two. In a matched DCD analysis, HOPE outperformed standard perfusion, sixty-seven versus forty-eight. Benefits also appeared when cold preservation exceeded eighteen hours."
+    },
+    {
+     "id": "s16b",
+     "kicker": "Slide 16 · continued",
+     "title": "First US comparative data: Cedars-Sinai",
+     "v": {
+      "t": "title",
+      "h": "First US comparative data: Cedars-Sinai",
+      "sub": "Conclusive would be a lie. <!-- NARRATION END -->"
+     },
+     "voice": "am_michael",
+     "src": "Steggerda et al., Transplantation Direct. journals.lww.com/transplantationdirect/fulltext/10.1097/txd.0000000000002005",
+     "say": "Now the discipline. This was retrospective and single-center. HOPE was chosen by physicians for indications including DCD donors, expanded-criteria donors, acute kidney injury, long cold time, and logistics — so the groups differ in ways matching can only partly correct. The comparison with static storage showed similar eGFR despite much longer preservation, which could mean HOPE protected kidneys through long waits, or could reflect selection. Cedars-Sinai is a high-volume center with deep expertise; results may not travel to a low-volume program buying its first device. And this was end-ischemic HOPE, the approach Husen found ineffective in a randomized European trial — yet here, in American practice with longer preservation times and DCD emphasis, outcomes looked better than standard perfusion. That tension is exactly why we need American randomized or rigorously registry-based evidence, not another decade of dueling retrospectives. Encouraging is the right word. Conclusive would be a lie. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "title": "The American context HOPE enters",
+   "scenes": [
+    {
+     "id": "s17a",
+     "kicker": "Slide 17",
+     "title": "The American context HOPE enters",
+     "v": {
+      "t": "quote",
+      "q": "Zoom out to the American system this technology enters.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "OPTN/SRTR 2024 Annual Data Report: Kidney. pubmed.ncbi.nlm.nih.gov/42276698/",
+     "say": "Nonuse, delayed function, and a long waiting list 2024: 27,660 US kidney transplants — a record - 29.3% of recovered deceased-donor kidneys not transplanted - Nonuse: 69.5% if KDPI ≥85%; 68.9% if donor ≥65 - DGF 26.7% overall for adult recipients <!-- NARRATION START --> Zoom out to the American system this technology enters. In twenty twenty-four, the United States performed a record twenty-seven thousand six hundred sixty kidney transplants. Simultaneously, the proportion of deceased-donor kidneys recovered for transplant but not transplanted rose to twenty-nine point three percent. Nonuse was sixty-nine point five percent for kidneys with a kidney donor profile index of eighty-five percent or higher, sixty-eight point nine percent for donors aged sixty-five or older, and forty point eight percent for biopsied kidneys. Delayed graft function plateaued at twenty-six point seven percent. So America is transplanting more kidneys than ever and discarding a larger share of recovered kidneys than ever, concentrated in exactly the older, higher-risk organs where preservation quality might change a surgeon's willingness to say yes."
+    },
+    {
+     "id": "s17b",
+     "kicker": "Slide 17 · continued",
+     "title": "The American context HOPE enters",
+     "v": {
+      "t": "title",
+      "h": "The American context HOPE enters",
+      "sub": "Not yet, in published comparative data we can cite tonight."
+     },
+     "voice": "am_michael",
+     "src": "OPTN/SRTR 2024 Annual Data Report: Kidney. pubmed.ncbi.nlm.nih.gov/42276698/",
+     "say": "That is the real promise of better preservation, oxygenated or otherwise: not a few eGFR points in kidneys that would have been used anyway, but converting a declined kidney into a transplanted kidney for a person who would otherwise keep waiting. Has HOPE demonstrated that in the United States? Not yet, in published comparative data we can cite tonight. The Cedars-Sinai experience, maintaining function despite median preservation near twenty-eight hours, hints at logistical flexibility — more time to allocate, to prepare a recipient, to avoid a rushed middle-of-the-night operation. Hints are not utilization data. If the industry wants credit for solving nonuse, it must publish nonuse: how many HOPE kidneys were recovered, offered, declined, and transplanted, by KDPI and donor type, compared with matched non-HOPE kidneys. Until then, a care partner is entitled to ask whether the device in the building is rescuing organs or merely decorating outcomes that were already acceptable. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "title": "Adoption: uneven, unstandardized, largely unreported",
+   "scenes": [
+    {
+     "id": "s18a",
+     "kicker": "Slide 18",
+     "title": "Adoption: uneven, unstandardized, largely unreported",
+     "v": {
+      "t": "quote",
+      "q": "About half of US deceased-donor kidneys get HMP at all",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Frontiers in Transplantation 2026 review (US adoption figures)",
+     "say": "About half of US deceased-donor kidneys get HMP at all ~53% of US deceased-donor kidneys placed on HMP - Significant variation by center and OPO - HOPE: no national adoption standard or registry mandate - Who gets oxygen depends on geography and logistics <!-- NARRATION START --> Adoption tells its own story. A twenty twenty-six review in Frontiers in Transplantation notes that national adoption of machine perfusion has not occurred in the United States, yet approximately fifty-three percent of deceased-donor kidneys are placed on hypothermic machine perfusion, with significant variation across transplant centers and organ procurement organizations. That is standard perfusion, before we even ask about oxygen. HOPE, cleared only in twenty twenty-two for kidneys, is necessarily a subset of that, concentrated in centers that purchased devices, trained teams, and built protocols. There is no national standard tonight that we can cite mandating continuous oxygenation for DCD kidneys, no public registry reporting HOPE use and outcomes by center and OPO in a form a candidate can inspect before listing."
+    },
+    {
+     "id": "s18b",
+     "kicker": "Slide 18 · continued",
+     "title": "Adoption: uneven, unstandardized, largely unreported",
+     "v": {
+      "t": "title",
+      "h": "Adoption: uneven, unstandardized, largely unreported",
+      "sub": "Variation is not automatically wrong; centers differ, donors differ, distances differ."
+     },
+     "voice": "am_michael",
+     "src": "Frontiers in Transplantation 2026 review (US adoption figures)",
+     "say": "Variation is not automatically wrong; centers differ, donors differ, distances differ. But unexplained variation in a life-and-death allocation system is an equity problem wearing a lab coat. If continuous oxygenation truly reduces graft failure in DCD kidneys, then a candidate in one city receiving an oxygenated kidney while an identical candidate elsewhere receives a non-oxygenated kidney from the same donor pool is not a clinical nuance; it is a lottery. If it does not truly help, then centers spending scarce resources on oxygenation while other needs go unmet owe their patients an accounting. Either way, the remedy begins with measurement: standardized reporting of preservation method, timing, duration, and oxygenation in national data, published by center and OPO. The Foundation's demand is simple and conservative in the best sense: show your work. Transparency is not anti-innovation. It is how innovation proves it deserved the patient it was used on. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "title": "What HOPE cannot fix — and what could go wrong",
+   "scenes": [
+    {
+     "id": "s19a",
+     "kicker": "Slide 19",
+     "title": "What HOPE cannot fix — and what could go wrong",
+     "v": {
+      "t": "quote",
+      "q": "Perfusion pressure, flow, solution composition, and duration all vary by protocol.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Jochmans 2020; Husen 2021; Transplantation editorial 2022",
+     "say": "No hype: limits, unknowns, and honest risks Cannot reverse established donor injury or poor matching - Oxygen dose, pressure, duration: no settled optimum - Cost and cost-effectiveness in US practice: unpublished - Logistics: oxygen supply, training, transport complexity <!-- NARRATION START --> No hype means naming limits. HOPE cannot reverse established injury from a donor's hypertension, diabetes, or prolonged warm ischemia beyond the point of recovery. It cannot fix a poor immunologic match, a recipient's cardiovascular risk, or a center's post-transplant care. The optimal oxygen dose is not settled: preclinical work cited in preservation editorials suggests high oxygen concentrations are needed in acellular cold conditions, and perfusate oxygen falls quickly when oxygenation stops, so intermittent or pre-oxygenated approaches may not sustain mitochondrial respiration. Perfusion pressure, flow, solution composition, and duration all vary by protocol. We do not have a universally validated recipe, and pretending otherwise invites cargo-cult perfusion: oxygen present, benefit assumed."
+    },
+    {
+     "id": "s19b",
+     "kicker": "Slide 19 · continued",
+     "title": "What HOPE cannot fix — and what could go wrong",
+     "v": {
+      "t": "title",
+      "h": "What HOPE cannot fix — and what could go wrong",
+      "sub": "Both errors land on individuals, not on averages. <!-- NARRATION END -->"
+     },
+     "voice": "am_michael",
+     "src": "Jochmans 2020; Husen 2021; Transplantation editorial 2022",
+     "say": "Cost is the elephant nobody will price for you. Tonight we found no published United States cost-effectiveness analysis of kidney HOPE that we can responsibly quote, and we will not invent a figure. Devices, disposables, oxygen, perfusionist time, training, and transport complexity all cost money that ultimately flows through organ acquisition charges and hospital budgets. COMPARE's severe-complication reduction, if real, could offset costs through fewer reoperations and readmissions; the FDA summary mentioned reduced cost for chronic dialysis in the trial context. Could is not a budget. Safety, to be fair, has looked acceptable: COMPARE reported fewer severe complications with oxygen, and no signal tonight suggests HOPE is dangerous when properly performed. The principal risks are opportunity cost, false confidence leading to acceptance of kidneys that should be declined — or, conversely, discarding kidneys that oxygen could have saved but nobody offered. Both errors land on individuals, not on averages. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "title": "Questions to ask your center and your OPO",
+   "scenes": [
+    {
+     "id": "s20a",
+     "kicker": "Slide 20",
+     "title": "Questions to ask your center and your OPO",
+     "v": {
+      "t": "quote",
+      "q": "Take these to your next appointment — in writing",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Husen P, et al",
+     "say": "Take these to your next appointment — in writing Continuous or end-ischemic? Starting when, for how long? - Which kidneys get HOPE here — DCD, ECD, long cold time? - Your outcomes by preservation method and donor type? - How will I be told how my kidney was preserved? <!-- NARRATION START --> Here is where tonight becomes useful at your next appointment. Ask, in writing if you can: Does this center use hypothermic oxygenated perfusion for kidneys, and if so, is it continuous from retrieval or end-ischemic after transport? Which kidneys receive it — DCD, expanded-criteria, acute kidney injury, long anticipated cold time — and who decides, the OPO or the center? What device, what oxygen delivery, what target duration? What are this center's delayed graft function, graft failure, and severe complication rates by preservation method and donor type, over the last three years? And when an organ is offered to me, will I be told how it was preserved and for how long, before I consent?"
+    },
+    {
+     "id": "s20b",
+     "kicker": "Slide 20 · continued",
+     "title": "Questions to ask your center and your OPO",
+     "v": {
+      "t": "title",
+      "h": "Questions to ask your center and your OPO",
+      "sub": "The red flag is vagueness: advanced preservation, state of the art, trust us."
+     },
+     "voice": "am_michael",
+     "src": "Husen P, et al",
+     "say": "Notice these questions do not demand HOPE. They demand information. A center that uses continuous oxygenation for DCD kidneys and can show its data is practicing evidence-aware medicine under uncertainty. A center that does not use HOPE but can explain why — donor mix, logistics, reading of COMPARE and Husen — is also respecting you. The red flag is vagueness: advanced preservation, state of the art, trust us. Care partners, write the answers down, date them, and keep them with the transplant binder. If answers change when a different surgeon is on call, that inconsistency itself is information about whether a protocol exists or merely a preference. You are not being difficult. You are doing the job this Foundation was built to support: independent, informed advocacy for one specific person, in a system that too often speaks only in averages and brochures. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "title": "The Foundation's position: conditional support, unconditional transparency",
+   "scenes": [
+    {
+     "id": "s21a",
+     "kicker": "Slide 21",
+     "title": "The Foundation's position: conditional support, unconditional transparency",
+     "v": {
+      "t": "quote",
+      "q": "Grade the industry on individuals, not averages",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Jochmans I, et al.; COMPARE Trial Collaboration; Husen P, et al",
+     "say": "Grade the industry on individuals, not averages Support continuous HOPE for DCD kidneys, with consent - Do not market end-ischemic HOPE as proven - Publish preservation + outcomes by center and OPO - Fund the definitive US trial — nobody funds our silence <!-- NARRATION START --> So where does the Cold Ischemia Foundation stand? Conditionally supportive, unconditionally transparent. On current evidence, continuous hypothermic oxygenated perfusion for kidneys donated after circulatory death is a reasonable, promising practice: biologically coherent, safe in trial, with secondary signals of fewer graft failures and severe complications that matter to families. Candidates offered such kidneys deserve honest consent language: primary outcome not significant, secondary outcomes favorable, confirmation pending. Brief end-ischemic oxygenation after static storage for expanded-criteria brain-dead-donor kidneys should not be marketed as proven benefit; the randomized trial found none, and American retrospective data, however encouraging, do not erase that. Protocols should match the evidence they cite."
+    },
+    {
+     "id": "s21b",
+     "kicker": "Slide 21 · continued",
+     "title": "The Foundation's position: conditional support, unconditional transparency",
+     "v": {
+      "t": "title",
+      "h": "The Foundation's position: conditional support, unconditional transparency",
+      "sub": "It is pro-patient, which is the only side that was ever supposed to matter. <!-- NARRATION END -->"
+     },
+     "voice": "am_michael",
+     "src": "Jochmans I, et al.; COMPARE Trial Collaboration; Husen P, et al",
+     "say": "And the system owes measurement. Preservation method, oxygenation, timing, and duration should be captured in national data and published by center and OPO, alongside utilization and outcomes stratified by donor type and KDPI, so candidates can choose where to list with eyes open. The definitive United States trial — continuous HOPE versus standard perfusion in DCD kidneys, powered on graft failure and severe complications, with utilization and cost endpoints — should be funded and run, by agencies and industry with firewalls that keep marketing out of analysis. Jeff and Marie Parke built this Foundation to say what funded voices cannot: nobody funds our silence, so we can praise a device on Monday and interrogate its maker on Tuesday, using the same evidence standard both days. That is not anti-industry. It is pro-patient, which is the only side that was ever supposed to matter. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "title": "What evidence would change our minds",
+   "scenes": [
+    {
+     "id": "s22a",
+     "kicker": "Slide 22",
+     "title": "What evidence would change our minds",
+     "v": {
+      "t": "quote",
+      "q": "Intellectual honesty means stating, in advance, what would change our minds.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Jochmans 2020 (12-mo follow-up); OPTN/SRTR 2024",
+     "say": "Falsifiable standards, stated in advance A powered US RCT in DCD kidneys, graft failure primary - Registry data: utilization up, nonuse down, by KDPI - Cost-effectiveness with real US acquisition charges - Long-term graft survival beyond 12 months <!-- NARRATION START --> Intellectual honesty means stating, in advance, what would change our minds. We would move from conditional support to strong endorsement of continuous HOPE for DCD kidneys if a well-powered randomized trial, ideally in the United States donor and allocation context, showed reduced graft failure or severe complications as a primary outcome, with follow-up beyond twelve months. We would broaden support if national registry data showed HOPE associated with increased utilization and reduced nonuse of high-KDPI and older-donor kidneys, without worse recipient outcomes — because rescuing discarded kidneys is the prize that justifies system-wide investment. We would support routine end-ischemic HOPE if randomized evidence in that exact setting turned positive, superseding Husen."
+    },
+    {
+     "id": "s22b",
+     "kicker": "Slide 22 · continued",
+     "title": "What evidence would change our minds",
+     "v": {
+      "t": "title",
+      "h": "What evidence would change our minds",
+      "sub": "If better evidence arrives, we will update this session and say so publicly."
+     },
+     "voice": "am_michael",
+     "src": "Jochmans 2020 (12-mo follow-up); OPTN/SRTR 2024",
+     "say": "Conversely, we would withdraw support if confirmatory trials showed COMPARE's secondary signals were chance, if utilization did not improve while costs rose, or if oxygenation were used to justify accepting kidneys with outcomes so poor that recipients would have been better waiting. Notice every one of those standards is measurable, and none requires trusting a spokesperson. That is deliberate. The kidney community has lived through cycles of enthusiasm where adoption outran evidence and the trial that could have settled the question became impossible because everyone already believed. Care partners cannot eat belief. They need grafts that work, complications that do not happen, and honest odds before consent. Hold us to these standards, and hold every center, OPO, agency, and manufacturer to them too. If better evidence arrives, we will update this session and say so publicly. That is what independent means. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "title": "Questions in writing — and your action plan",
+   "scenes": [
+    {
+     "id": "s23a",
+     "kicker": "Slide 23",
+     "title": "Questions in writing — and your action plan",
+     "v": {
+      "t": "quote",
+      "q": "We read every question; answers follow in writing",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "https://www.coldischemia.foundation/webinar",
+     "say": "We read every question; answers follow in writing Submit questions in writing during Q&A - Action plan emailed to every registrant tonight - Bring the question list to your next center visit <!-- NARRATION START --> We now move to questions, submitted in writing so that every question is captured and none depends on who is bravest on a microphone. While you write, remember that tonight's attendee action plan will be emailed to every registrant: a one-page summary of the evidence, the questions to ask your center and OPO, and the sources, so you do not have to reconstruct this from memory in a clinic waiting room. If your question is about your specific kidney offer, your specific center, or your specific medical situation, we will answer the general evidence and urge you to take the specifics to your transplant team, because no webinar can safely substitute for the clinicians who know your history."
+    },
+    {
+     "id": "s23b",
+     "kicker": "Slide 23 · continued",
+     "title": "Questions in writing — and your action plan",
+     "v": {
+      "t": "title",
+      "h": "Questions in writing — and your action plan",
+      "sub": "A word to care partners before the questions."
+     },
+     "voice": "am_michael",
+     "src": "https://www.coldischemia.foundation/webinar",
+     "say": "A word to care partners before the questions. You heard a great deal of uncertainty tonight, and uncertainty can feel like abandonment when someone you love is on dialysis. It is not. Uncertainty, stated honestly, is respect. It means nobody is selling you a certainty they do not possess. The action plan turns that uncertainty into tasks: ask how kidneys are preserved where you are listed, write down the answers, compare centers if you have the option to multi-list, and keep asking until the answers are specific. Jeff and Marie Parke's story — three transplants, one steadfast care partner, and a foundation built from that experience — is proof that informed persistence changes outcomes for individuals even when systems move slowly. Bring your questions now. We will answer what the evidence allows, and we will tell you plainly where it runs out. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "title": "Closing: oxygen, honesty, and the cold window",
+   "scenes": [
+    {
+     "id": "s24a",
+     "kicker": "Slide 24",
+     "title": "Closing: oxygen, honesty, and the cold window",
+     "v": {
+      "t": "quote",
+      "q": "Thank you for spending this hour in the cold window with us.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "https://www.coldischemia.foundation/webinar · https://payhip.com/b/c3HCL",
+     "say": "Thank you — for the waiting, the caring, and the gift Next Cold Window: Thursday 8–9 PM Eastern Optional: The Kidney Clock — payhip.com/b/c3HCL - Cold Ischemia Foundation · nobody funds our silence <!-- NARRATION START --> Thank you for spending this hour in the cold window with us. Tonight's bottom line fits in one breath: continuous oxygenated cold perfusion for DCD kidneys is promising, with fewer graft failures and severe complications on secondary outcomes in COMPARE, but its primary outcome was not significant; brief end-ischemic oxygen after storage did not help expanded-criteria kidneys in Husen; American data are early, retrospective, and encouraging; and nobody yet has proven that HOPE reduces the twenty-nine percent nonuse that shames our system. Anyone who tells you more certainty than that is selling something. Anyone who tells you less — who waves away fewer failed grafts because a p value missed a threshold — is not listening to families."
+    },
+    {
+     "id": "s24b",
+     "kicker": "Slide 24 · continued",
+     "title": "Closing: oxygen, honesty, and the cold window",
+     "v": {
+      "t": "title",
+      "h": "Closing: oxygen, honesty, and the cold window",
+      "sub": "Good night, and take care of each other. <!-- NARRATION END -->"
+     },
+     "voice": "am_michael",
+     "src": "https://www.coldischemia.foundation/webinar · https://payhip.com/b/c3HCL",
+     "say": "The Cold Window returns Thursday at eight PM Eastern, free, with registration at coldischemia dot foundation slash webinar. Your action plan is on its way by email. If you would like to support this independent work, The Kidney Clock is available through the link on this closing slide — entirely optional, mentioned once, here at the end, as always. To donor families: your gift is the reason any of this science exists, and we will keep demanding that the system honor it with rigor. To those waiting, and to the care partners who wait beside them: you deserve evidence without hype and advocacy without a sponsor. That is the Cold Ischemia Foundation's promise. Nobody funds our silence. Good night, and take care of each other. <!-- NARRATION END -->"
+    }
+   ]
+  },
+  {
+   "id": "cqa",
+   "title": "Your questions, answered",
+   "scenes": [
+    {
+     "id": "qaa",
+     "kicker": "Questions",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Use the Ask a question button at any time"
+     },
+     "voice": "af_heart",
+     "src": "XVIVO Perfusion AB. XVIVO's Kidney Assist Transport receives 510(k) clearance by US FDA.…; US Food & Drug Administration",
+     "say": "Now, your questions. Use the Ask a question button on your screen at any time; every question goes to the Foundation, and you will get an answer by email. While you type, here are the questions people ask most often about tonight’s topic."
+    },
+    {
+     "id": "qab",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Do not give individual medical advice; direct specific cases to the attendee's transplant team."
+     },
+     "voice": "am_michael",
+     "src": "XVIVO Perfusion AB. XVIVO's Kidney Assist Transport receives 510(k) clearance by US FDA.…; US Food & Drug Administration",
+     "say": "Questions submitted in writing. Read the question aloud, answer from the ready answers below, and state plainly where evidence runs out. Do not give individual medical advice; direct specific cases to the attendee's transplant team. Unanswered questions receive written follow-up with the action-plan email. Does HOPE mean my kidney will definitely work better?"
+    },
+    {
+     "id": "qac",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Honest consent language is 'promising, not proven for you as an individual.'"
+     },
+     "voice": "af_heart",
+     "src": "XVIVO Perfusion AB. XVIVO's Kidney Assist Transport receives 510(k) clearance by US FDA.…; US Food & Drug Administration",
+     "say": "No. In COMPARE, continuous oxygenation of DCD kidneys did not significantly improve the primary outcome, 12-month eGFR (50.5 vs 46.7, p=0.12), and did not reduce delayed graft function. Secondary outcomes favored oxygen — graft failure 3% vs 10%, severe complications 11% vs 16% — but secondary outcomes can mislead by chance. Honest consent language is 'promising, not proven for you as an individual.' My center pumps the kidney with oxygen for a few hours before surgery. Is that the same thing? No. That is end-ischemic HOPE. The randomized Husen/POMP trial of that approach in expanded-criteria brain-dead-donor kidneys found no improvement in 1-year graft survival (92.1% vs 93.3%) or other outcomes. COMPARE studied continuous oxygenation from retrieval. Timing and donor type change the answer — ask which protocol your center uses. Is HOPE FDA approved? The XVIVO Kidney Assist Transport received FDA 510(k) clearance on January 20, 2022 (K211333) for pulsatile hypothermic oxygenated machine perfusion of kidneys. Clearance permits marketing for that use; it is not an FDA declaration that oxygenated perfusion is superior to standard perfusion for US recipients. Will HOPE reduce kidney discards in the United States?"
+    },
+    {
+     "id": "qad",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "No published US comparative data we cite tonight proves HOPE lowers nonuse."
+     },
+     "voice": "af_heart",
+     "src": "XVIVO Perfusion AB. XVIVO's Kidney Assist Transport receives 510(k) clearance by US FDA.…; US Food & Drug Administration",
+     "say": "That is the hope, not yet the demonstrated fact. In 2024, 29.3% of recovered deceased-donor kidneys were not transplanted (OPTN/SRTR). No published US comparative data we cite tonight proves HOPE lowers nonuse. We ask centers and OPOs to publish utilization by preservation method, donor type, and KDPI. What did the first US study show? Cedars-Sinai's retrospective study of 279 deceased-donor kidney transplants (Dec 2023–Mar 2025) found 12-month eGFR of 63 with end-ischemic HOPE vs 53 with standard machine perfusion, and 67 vs 48 in matched DCD transplants, despite longer preservation times. Retrospective, single-center, physician-selected — encouraging, not conclusive, and in tension with Husen's randomized null result. What should I ask before accepting a kidney offer? How was this kidney preserved — static storage, standard machine perfusion, or oxygenated perfusion? Continuous or end-ischemic, starting when, for how long? What are this center's delayed graft function and graft failure rates for this donor type by preservation method? Get answers in writing where possible, and discuss your specific situation with your transplant team. Does HOPE cost more, and who pays?"
+    },
+    {
+     "id": "qae",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Ask your center what preservation charges apply and demand published accounting."
+     },
+     "voice": "af_heart",
+     "src": "XVIVO Perfusion AB. XVIVO's Kidney Assist Transport receives 510(k) clearance by US FDA.…; US Food & Drug Administration",
+     "say": "We found no published US cost-effectiveness analysis of kidney HOPE to quote responsibly tonight, so we will not invent a figure. Devices, disposables, oxygen, and perfusionist time cost money, flowing through organ acquisition charges and hospital budgets; fewer severe complications, if confirmed, could offset some cost. Ask your center what preservation charges apply and demand published accounting.",
+     "offer": true
+    }
+   ]
+  }
+ ],
+ "offer": {
+  "enabled": true,
+  "href": "https://payhip.com/b/c3HCL"
+ }
+}

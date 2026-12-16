@@ -1,0 +1,1343 @@
+{
+ "title": "What's in the Water",
+ "subtitle": "Dialysate water quality, contamination incidents, and how little patients are told about the safety systems their blood runs through.",
+ "voice": "af_heart",
+ "date": "2027-04-08",
+ "package": "2027-04-08-whats-in-the-water",
+ "learn": [
+  [
+   "The invisible treatment",
+   ""
+  ],
+  [
+   "A river, not a glass",
+   ""
+  ],
+  [
+   "The membrane is not a wall",
+   ""
+  ],
+  [
+   "City water is not dialysis water",
+   ""
+  ],
+  [
+   "The treatment train",
+   ""
+  ],
+  [
+   "Carbon, chloramine, and the quiet failure",
+   ""
+  ]
+ ],
+ "actionPlan": "What's in the Water — Attendee Action Plan\n\nThe Cold Window · Cold Ischemia Foundation · Thursday, April 8, 2027\nFree webinar, Tuesdays/Thursdays 8–9 PM Eastern · https://www.coldischemia.foundation/webinar\n\n*Education, not medical advice. Fever, chills, chest pain, or severe shortness of breath during/after treatment: contact your care team or emergency services first.*\n\nThis week\n\n☐ Send the 10 questions in writing (email is fine; date it, keep a copy, ask for a written reply):\n  1. Water source? Chlorine or chloramine disinfection?\n  2. Last total-chlorine test after carbon beds — date, result, testing frequency?\n  3. Latest bacterial & endotoxin results (water + dialysate) vs. limits/action levels — dates drawn?\n  4. Last full chemical analysis of purified water — date, all contaminants within AAMI limits?\n  5. Any action level crossed in 12 months? Corrective action and dates?\n  6. Last water-system disinfection — date, how verified safe before reuse?\n  7. Any water/equipment survey deficiencies? May I see the plan of correction?\n  8. *(Home)* Who tests my home water/dialysate, how often, results in writing?\n  9. Procedure for boil-water advisory / main break / utility disinfectant change — how am I notified?\n  10. Who is responsible for the water system (name/role) and how do I reach them?\n☐ Register for your water utility's alerts and read its latest Consumer Confidence Report — note chlorine vs. chloramine.\n☐ Start a notebook: date, shift, chair, symptoms (fever/chills/fatigue), others affected, staff response.\n\nThis month\n\n☐ Look up your facility on CMS Care Compare (medicare.gov/care-compare).\n☐ Ask for a monthly one-page water summary posted for patients; if none exists, propose it in writing.\n☐ *(Home)* Confirm testing schedule, carbon/membrane replacement dates, boil-water procedure; post the after-hours number where your care partner can find it at midnight.\n\nIf answers don't come\n\nEscalate in writing, keeping copies and dates: facility medical director/administrator → your ESRD Network (patient grievances) → state survey agency / CMS complaint process.\n\nRemember\n\n- ~120 L of dialysate pass the membrane in a typical 4-hour treatment — water quality *is* blood safety.\n- AAMI/CMS framework: bacteria ≤100 CFU/mL, endotoxin ≤0.25 EU/mL (action levels at half), total chlorine <0.1 mg/L.\n- Tap-safe ≠ dialysis-safe. Ask which standards, tested where, when, and by whom.\n\nSources: see `sources.md` (emailed with this plan). Cold Ischemia Foundation — coldischemia.foundation",
+ "planUrl": "webinar/episodes/2027-04-08/plan.html",
+ "sourcesUrl": "webinar/episodes/2027-04-08/sources.html",
+ "chapters": [
+  {
+   "id": "c01",
+   "title": "Title",
+   "scenes": [
+    {
+     "id": "s01a",
+     "kicker": "Slide 1",
+     "title": "Title",
+     "v": {
+      "t": "title",
+      "h": "What's in the Water",
+      "sub": "Thursday, April 8, 2027 · 8 PM Eastern"
+     },
+     "voice": "af_heart",
+     "src": "Cold Ischemia Foundation",
+     "say": "Good evening, and welcome to The Cold Window, from the Cold Ischemia Foundation. Tonight's session is called \"What's in the Water.\" It is about dialysate water quality, contamination incidents, and how little patients are told about the safety systems their blood runs through three times a week."
+    },
+    {
+     "id": "s01b",
+     "kicker": "Slide 1 · continued",
+     "title": "Title",
+     "v": {
+      "t": "title",
+      "h": "What's in the Water",
+      "sub": "Let us be plain about what tonight is and what it is not."
+     },
+     "voice": "am_michael",
+     "src": "Cold Ischemia Foundation",
+     "say": "Let us be plain about what tonight is and what it is not. This is not an argument against dialysis. Dialysis keeps people alive. It kept faith with families who had no other door to walk through. Tonight is an argument for telling the truth about one part of that treatment that almost no patient ever sees, almost no family ever asks about, and almost no clinic ever volunteers."
+    },
+    {
+     "id": "s01c",
+     "kicker": "Slide 1 · continued",
+     "title": "Title",
+     "v": {
+      "t": "title",
+      "h": "What's in the Water",
+      "sub": "If that water is right, you will never think about it."
+     },
+     "voice": "af_heart",
+     "src": "Cold Ischemia Foundation",
+     "say": "Every hemodialysis treatment depends on water — not a cup of it, not a pitcher of it, but a small river of it, purified on site, mixed into dialysate, and run on the other side of a membrane from your blood for hours. If that water is right, you will never think about it. If that water is wrong, your body may be the first alarm that sounds. That is the uncomfortable sentence at the center of tonight."
+    },
+    {
+     "id": "s01d",
+     "kicker": "Slide 1 · continued",
+     "title": "Title",
+     "v": {
+      "t": "title",
+      "h": "What's in the Water",
+      "sub": "Questions, in writing, with a date on them."
+     },
+     "voice": "am_michael",
+     "src": "Cold Ischemia Foundation",
+     "say": "We are going to walk through how dialysis water is made, what can go wrong with it, what the federal rules and the national standards actually require, what history taught this field the hard way, what changes when dialysis moves into your home, and — most important — the exact questions you can put in writing to your clinic, your home program, and your water utility. Not slogans. Questions, in writing, with a date on them."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "title": "How tonight works",
+   "scenes": [
+    {
+     "id": "s02a",
+     "kicker": "Slide 2",
+     "title": "How tonight works",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "The invisible treatment",
+       "City water is not dialysis water",
+       "Reverse osmosis and what it cannot do",
+       "Action levels: act at \"almost\"",
+       "Contamination incidents: the pattern",
+       "Home dialysis: the back room moves into your house"
+      ]
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Here is how the hour works. About fifty minutes of evidence, then your questions. Sources are printed on every content slide, and the full source list, with links, goes out with the action plan after the session. Nothing tonight rests on a rumor, a social media post, or a number we could not trace to a United States source."
+    },
+    {
+     "id": "s02b",
+     "kicker": "Slide 2 · continued",
+     "title": "How tonight works",
+     "v": {
+      "t": "title",
+      "h": "How tonight works",
+      "sub": "What we can do tonight is make you a harder person to keep in the dark."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "One boundary, stated clearly. This session is education, not medical advice for any one person. If you feel unwell during or after a treatment — chills, fever, unusual shortness of breath, chest pain, a racing heart — that is a call to your care team or to emergency services, not a question for a webinar. What we can do tonight is make you a harder person to keep in the dark."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "title": "The invisible treatment",
+   "scenes": [
+    {
+     "id": "s03a",
+     "kicker": "Slide 3",
+     "title": "The invisible treatment",
+     "v": {
+      "t": "quote",
+      "q": "Think about what a patient can see in a dialysis unit.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Think about what a patient can see in a dialysis unit. The chair. The machine. The needles. The blood lines, red and moving. The numbers on the screen. A care partner can see the staff, the clock, the weight coming off. Almost everything about dialysis looks visible, mechanical, and monitored."
+    },
+    {
+     "id": "s03b",
+     "kicker": "Slide 3 · continued",
+     "title": "The invisible treatment",
+     "v": {
+      "t": "title",
+      "h": "The invisible treatment",
+      "sub": "The water does its work unseen."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "And yet the largest ingredient in the treatment is invisible. It arrives through pipes. It is treated in a back room most patients never enter. It is tested on a schedule most patients never hear. It is mixed, heated, and delivered to the dialyzer by systems whose alarms most patients could not name. The patient watches the blood. The water does its work unseen."
+    },
+    {
+     "id": "s03c",
+     "kicker": "Slide 3 · continued",
+     "title": "The invisible treatment",
+     "v": {
+      "t": "title",
+      "h": "The invisible treatment",
+      "sub": "Water is one of those parts."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Marie Parke was Jeff Parke's care partner through three kidney transplants, and the Cold Ischemia Foundation exists because families like theirs learned, again and again, that the most consequential parts of kidney care are often the parts nobody explains until something goes wrong. Water is one of those parts. A care partner can sit beside a chair for years and never once be told where the water comes from, how it is purified, or when it was last tested."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "title": "A river, not a glass",
+   "scenes": [
+    {
+     "id": "s04a",
+     "kicker": "Slide 4",
+     "title": "A river, not a glass",
+     "v": {
+      "t": "quote",
+      "q": "In a typical in-center treatment, dialysate flows through the dialyzer at around five hundred milliliters a minute.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Start with scale, because scale is what makes water quality a blood-safety issue rather than a housekeeping issue. In a typical in-center treatment, dialysate flows through the dialyzer at around five hundred milliliters a minute. Run that for four hours and the arithmetic is simple: roughly one hundred and twenty liters of dialysate pass on the other side of the membrane from your blood in a single session."
+    },
+    {
+     "id": "s04b",
+     "kicker": "Slide 4 · continued",
+     "title": "A river, not a glass",
+     "v": {
+      "t": "title",
+      "h": "A river, not a glass",
+      "sub": "Dialysis patients are, by design, the most water-exposed people in medicine."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "One hundred and twenty liters. Do that three times a week, week after week, year after year, and a long-term patient is exposed, across a membrane designed for exchange, to tens of thousands of liters of manufactured fluid. No one drinks that much water. No one bathes in that much water. Dialysis patients are, by design, the most water-exposed people in medicine."
+    },
+    {
+     "id": "s04c",
+     "kicker": "Slide 4 · continued",
+     "title": "A river, not a glass",
+     "v": {
+      "t": "title",
+      "h": "A river, not a glass",
+      "sub": "That is why drinking-water standards, by themselves, are not enough — a point we will return to."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "That is why drinking-water standards, by themselves, are not enough — a point we will return to. Water that is perfectly safe to drink can still be unsafe to run against blood for four hours, because the gut is a barrier and dialysis deliberately bypasses barriers. Substances the body would normally absorb slowly, excrete, or never encounter in quantity can cross into the blood or accumulate in a person whose kidneys cannot clear them."
+    },
+    {
+     "id": "s04d",
+     "kicker": "Slide 4 · continued",
+     "title": "A river, not a glass",
+     "v": {
+      "t": "title",
+      "h": "A river, not a glass",
+      "sub": "If a system cannot answer them calmly, the problem is not the patient who asked."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "So when a clinic says, \"Our water meets standards,\" the patient's next question should be: which standards, tested where, tested when, and tested by whom? Those four questions are not hostile. They are the minimum vocabulary of informed consent for a treatment built on water. If a system cannot answer them calmly, the problem is not the patient who asked."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "title": "The membrane is not a wall",
+   "scenes": [
+    {
+     "id": "s05a",
+     "kicker": "Slide 5",
+     "title": "The membrane is not a wall",
+     "v": {
+      "t": "quote",
+      "q": "A membrane that let nothing through would be useless.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "It is tempting to imagine the dialyzer membrane as a wall: blood on one side, dialysate on the other, never the twain shall meet. That picture is comforting, and it is wrong. The membrane is an exchange surface. Its whole purpose is movement — waste and excess fluid out of the blood, bicarbonate and other prescribed components in. A membrane that let nothing through would be useless."
+    },
+    {
+     "id": "s05b",
+     "kicker": "Slide 5 · continued",
+     "title": "The membrane is not a wall",
+     "v": {
+      "t": "title",
+      "h": "The membrane is not a wall",
+      "sub": "The membrane reduces risk; it does not abolish it."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Movement across that membrane follows gradients and pore size, and it does not politely stop at the substances on the prescription. Small dissolved contaminants can cross. Bacterial fragments — endotoxin, the fever-producing debris from certain bacteria — can provoke inflammatory responses even without living bacteria entering the blood. The membrane reduces risk; it does not abolish it."
+    },
+    {
+     "id": "s05c",
+     "kicker": "Slide 5 · continued",
+     "title": "The membrane is not a wall",
+     "v": {
+      "t": "title",
+      "h": "The membrane is not a wall",
+      "sub": "Inflammation is not an abstraction for a dialysis patient."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "This is why the field speaks of dialysate purity as a clinical variable, not a facilities detail. Inflammation is not an abstraction for a dialysis patient. Chronic inflammatory burden is bound up with cardiovascular risk, malnutrition, anemia that resists treatment, and the slow wearing-down that families watch and cannot name. Water quality sits upstream of all of it."
+    },
+    {
+     "id": "s05d",
+     "kicker": "Slide 5 · continued",
+     "title": "The membrane is not a wall",
+     "v": {
+      "t": "title",
+      "h": "The membrane is not a wall",
+      "sub": "Hold onto that word: upstream. When a patient feels unwell in ways that are vague — washed out, feverish after treatments, inflamed, not responding as…"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Hold onto that word: upstream. When a patient feels unwell in ways that are vague — washed out, feverish after treatments, inflamed, not responding as expected — the investigation usually starts downstream, with the patient. Tonight we are asking clinics and patients alike to look upstream, to the fluid itself, and to demand the records that prove what was in it."
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "title": "City water is not dialysis water",
+   "scenes": [
+    {
+     "id": "s06a",
+     "kicker": "Slide 6",
+     "title": "City water is not dialysis water",
+     "v": {
+      "t": "quote",
+      "q": "The water entering a dialysis clinic usually begins as ordinary municipal drinking water.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The water entering a dialysis clinic usually begins as ordinary municipal drinking water. That water is regulated under the Safe Drinking Water Act, treated by your city or county utility, and disinfected — very often with chlorine or chloramine — precisely so that it is safe to drink. The Environmental Protection Agency sets drinking-water rules for that purpose, and for that purpose they matter enormously."
+    },
+    {
+     "id": "s06b",
+     "kicker": "Slide 6 · continued",
+     "title": "City water is not dialysis water",
+     "v": {
+      "t": "title",
+      "h": "City water is not dialysis water",
+      "sub": "Safe to swallow is not the same as safe to dialyze with."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "But here is the paradox every patient should understand: the disinfectant that makes water safe in your kitchen can injure you in the dialysis chair. Chlorine and chloramine are oxidants. Run them against blood across a membrane, session after session, and they can damage red blood cells — hemolysis, the breaking apart of those cells — and contribute to anemia. Safe to swallow is not the same as safe to dialyze with."
+    },
+    {
+     "id": "s06c",
+     "kicker": "Slide 6 · continued",
+     "title": "City water is not dialysis water",
+     "v": {
+      "t": "title",
+      "h": "City water is not dialysis water",
+      "sub": "The same is true of other ordinary constituents."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The same is true of other ordinary constituents. Aluminum, fluoride, copper, zinc, nitrates, and a list of other substances that a healthy kidney handles or a healthy gut limits can become hazards for a person whose kidneys have failed. The federal dialysis rules therefore require water to be treated and monitored to dialysis-specific standards, not merely drawn from the tap and trusted."
+    },
+    {
+     "id": "s06d",
+     "kicker": "Slide 6 · continued",
+     "title": "City water is not dialysis water",
+     "v": {
+      "t": "title",
+      "h": "City water is not dialysis water",
+      "sub": "Medicine is what the treatment system makes from it."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "So the first act of honesty in any unit is admitting that the building's tap water is raw material, not medicine. Medicine is what the treatment system makes from it. And like any medicine, it should have specifications, batch discipline, testing, and a record a patient can inspect. We would never accept an unlabeled drug. We should not accept unlabeled water."
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "title": "The treatment train",
+   "scenes": [
+    {
+     "id": "s07a",
+     "kicker": "Slide 7",
+     "title": "The treatment train",
+     "v": {
+      "t": "quote",
+      "q": "Picture a train of barriers, each one catching what the others miss.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "How is dialysis water made? Picture a train of barriers, each one catching what the others miss. Incoming water typically passes through sediment filtration to remove particles, water softening to remove hardness that would foul downstream equipment, and carbon filtration — the critical step for removing chlorine and chloramine — before reverse osmosis forces water through a membrane that rejects the great majority of dissolved contaminants, bacteria, and endotoxin."
+    },
+    {
+     "id": "s07b",
+     "kicker": "Slide 7 · continued",
+     "title": "The treatment train",
+     "v": {
+      "t": "title",
+      "h": "The treatment train",
+      "sub": "Some systems add further polishing, such as deionization, ultraviolet treatment, or ultrafiltration, depending on design and on the purity the program aims to…"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Some systems add further polishing, such as deionization, ultraviolet treatment, or ultrafiltration, depending on design and on the purity the program aims to deliver. The purified water then travels through a distribution loop to each machine, where it is mixed with acid and bicarbonate concentrates to make dialysate at the prescribed composition, warmed to body temperature, and checked by the machine's conductivity and temperature monitors before and during treatment."
+    },
+    {
+     "id": "s07c",
+     "kicker": "Slide 7 · continued",
+     "title": "The treatment train",
+     "v": {
+      "t": "title",
+      "h": "The treatment train",
+      "sub": "Every link in that chain can fail, and each failure has a signature."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Every link in that chain can fail, and each failure has a signature. Exhausted carbon lets chloramine through. A fouled or damaged reverse-osmosis membrane lets more dissolved material pass. Stagnant sections of piping — dead legs, little-used branches — let bacteria multiply and form biofilm, a slimy colony that sheds endotoxin into flowing water. A system is only as honest as its weakest, least-inspected link."
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "title": "Carbon, chloramine, and the quiet failure",
+   "scenes": [
+    {
+     "id": "s08a",
+     "kicker": "Slide 8",
+     "title": "Carbon, chloramine, and the quiet failure",
+     "v": {
+      "t": "quote",
+      "q": "For a city, that is rational.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Of all the barriers, carbon filtration deserves its own minutes, because chloramine is the contaminant most likely to be underestimated. Many American utilities switched from chlorine to chloramine for drinking-water disinfection because chloramine lasts longer in distribution pipes and produces fewer regulated disinfection byproducts. For a city, that is rational. For a dialysis unit, chloramine is harder to remove than chlorine and demands properly sized, properly maintained carbon beds with enough contact time."
+    },
+    {
+     "id": "s08b",
+     "kicker": "Slide 8 · continued",
+     "title": "Carbon, chloramine, and the quiet failure",
+     "v": {
+      "t": "title",
+      "h": "Carbon, chloramine, and the quiet failure",
+      "sub": "Carbon does not announce the day it is exhausted."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The danger is the quiet failure. Carbon does not announce the day it is exhausted. Breakthrough can be gradual. That is why standards and good practice require routine testing for total chlorine after the carbon beds — commonly before each shift or each day of treatment, depending on the system and the governing requirements — and why many systems use two carbon tanks in series, so the second stands guard while the first is spent."
+    },
+    {
+     "id": "s08c",
+     "kicker": "Slide 8 · continued",
+     "title": "Carbon, chloramine, and the quiet failure",
+     "v": {
+      "t": "title",
+      "h": "Carbon, chloramine, and the quiet failure",
+      "sub": "When chloramine does break through and reaches patients, the result can be hemolysis and a drop in hemoglobin that looks, at first, like just another anemia…"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "When chloramine does break through and reaches patients, the result can be hemolysis and a drop in hemoglobin that looks, at first, like just another anemia problem. Imagine the cruelty of that misreading: the treatment injures the blood, the chart records worsening anemia, the response is more anemia medication, and the water — the actual culprit — keeps flowing because nobody tested, or nobody acted on the test."
+    },
+    {
+     "id": "s08d",
+     "kicker": "Slide 8 · continued",
+     "title": "Carbon, chloramine, and the quiet failure",
+     "v": {
+      "t": "title",
+      "h": "Carbon, chloramine, and the quiet failure",
+      "sub": "A well-run unit answers it without blinking."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "This is why the question \"When was total chlorine last tested, and what was the result?\" belongs in every patient's vocabulary. It is a small question with a paper trail behind it. A well-run unit answers it without blinking. A unit that treats the question as an insult is telling you something about its culture, and culture is a safety system too."
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "title": "Reverse osmosis and what it cannot do",
+   "scenes": [
+    {
+     "id": "s09a",
+     "kicker": "Slide 9",
+     "title": "Reverse osmosis and what it cannot do",
+     "v": {
+      "t": "quote",
+      "q": "Reverse osmosis — RO — is the workhorse of dialysis water purification.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Reverse osmosis — RO — is the workhorse of dialysis water purification. Pressure drives water through a semipermeable membrane, leaving most dissolved salts, metals, bacteria, and endotoxin behind in a reject stream. Modern systems monitor performance continuously, including the electrical conductivity or resistivity of the product water, which serves as a real-time proxy for how well dissolved contaminants are being rejected."
+    },
+    {
+     "id": "s09b",
+     "kicker": "Slide 9 · continued",
+     "title": "Reverse osmosis and what it cannot do",
+     "v": {
+      "t": "title",
+      "h": "Reverse osmosis and what it cannot do",
+      "sub": "The assignment is to never let the patient become the detection device."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "But a proxy is not a census. Conductivity tells you about charged dissolved material in aggregate; it does not name every contaminant, and it does not count bacteria or measure endotoxin. A system can show acceptable conductivity while bacterial growth flourishes downstream in the distribution loop. That is why chemical, bacterial, and endotoxin testing all exist as separate disciplines, and why no single green light on a panel should end the conversation. Almost acceptable. Remember that phrase when we reach action levels, because the entire philosophy of safe dialysis water is built on acting at \"almost,\" before \"unacceptable\" ever reaches a patient. A program that waits for a hard limit to be breached before it moves has misunderstood the assignment. The assignment is to never let the patient become the detection device."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "title": "Bacteria, endotoxin, and biofilm",
+   "scenes": [
+    {
+     "id": "s10a",
+     "kicker": "Slide 10",
+     "title": "Bacteria, endotoxin, and biofilm",
+     "v": {
+      "t": "quote",
+      "q": "Purified water is, paradoxically, an inviting home for certain bacteria.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Purified water is, paradoxically, an inviting home for certain bacteria. Strip away chlorine and nutrients alike and you create an environment where hardy water organisms can survive and multiply, especially in warm, stagnant, or poorly disinfected piping. They form biofilm on inner surfaces — a structured colony, protected from disinfectants, that continuously sheds bacteria and endotoxin into the water flowing past it."
+    },
+    {
+     "id": "s10b",
+     "kicker": "Slide 10 · continued",
+     "title": "Bacteria, endotoxin, and biofilm",
+     "v": {
+      "t": "title",
+      "h": "Bacteria, endotoxin, and biofilm",
+      "sub": "Endotoxin is the fragment that matters most at the membrane."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Endotoxin is the fragment that matters most at the membrane. It comes from the outer wall of Gram-negative bacteria, it survives the death of the bacteria themselves, and in sufficient quantity it provokes fever, chills, and inflammatory responses — the pyrogenic reactions older dialysis literature describes. You do not need living bacteria in the blood to make a patient sick. Their debris will do."
+    },
+    {
+     "id": "s10c",
+     "kicker": "Slide 10 · continued",
+     "title": "Bacteria, endotoxin, and biofilm",
+     "v": {
+      "t": "title",
+      "h": "Bacteria, endotoxin, and biofilm",
+      "sub": "Testing is a discipline, not a ritual."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "This is why distribution loops are designed for constant circulation, smooth materials, minimal dead legs, and regular disinfection — heat or chemical — on a documented schedule. It is also why sampling points and sampling technique matter: a careless sample can contaminate the result, and a conveniently chosen sample point can flatter it. Testing is a discipline, not a ritual."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "title": "The standards: AAMI and CMS",
+   "scenes": [
+    {
+     "id": "s11a",
+     "kicker": "Slide 11",
+     "title": "The standards: AAMI and CMS",
+     "v": {
+      "t": "quote",
+      "q": "In the United States, dialysis water quality rests on two pillars.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "AAMI — Association for the Advancement of Medical Instrumentation; 42 CFR Part 494 — Conditions for Coverage for ESRD Facilities",
+     "say": "Who sets the rules? In the United States, dialysis water quality rests on two pillars. The first is the standards work of AAMI — the Association for the Advancement of Medical Instrumentation — whose dialysis water and dialysate standards, now in the ANSI/AAMI 23500 family, define maximum allowable levels for chemical contaminants, bacteria, and endotoxin, along with monitoring guidance. The second pillar is federal law: the Centers for Medicare and Medicaid Services, CMS, Conditions for Coverage for ESRD facilities, at 42 CFR Part 494."
+    },
+    {
+     "id": "s11b",
+     "kicker": "Slide 11 · continued",
+     "title": "The standards: AAMI and CMS",
+     "v": {
+      "t": "title",
+      "h": "The standards: AAMI and CMS",
+      "sub": "State survey agencies inspect against these rules, using CMS guidance, including the State Operations Manual appendix for ESRD facilities."
+     },
+     "voice": "am_michael",
+     "src": "AAMI — Association for the Advancement of Medical Instrumentation; 42 CFR Part 494 — Conditions for Coverage for ESRD Facilities",
+     "say": "Those Conditions for Coverage are not suggestions. A facility that wants Medicare payment — and in dialysis, Medicare is the payer that matters — must comply, including the requirement that water and dialysate meet the applicable AAMI standards, that systems be monitored and maintained, and that staff be trained in the water system they operate. State survey agencies inspect against these rules, using CMS guidance, including the State Operations Manual appendix for ESRD facilities."
+    },
+    {
+     "id": "s11c",
+     "kicker": "Slide 11 · continued",
+     "title": "The standards: AAMI and CMS",
+     "v": {
+      "t": "title",
+      "h": "The standards: AAMI and CMS",
+      "sub": "Let us put numbers on the slide, because numbers are what separate a standard from a sentiment."
+     },
+     "voice": "af_heart",
+     "src": "AAMI — Association for the Advancement of Medical Instrumentation; 42 CFR Part 494 — Conditions for Coverage for ESRD Facilities",
+     "say": "Let us put numbers on the slide, because numbers are what separate a standard from a sentiment. Under the widely applied AAMI framework, standard dialysis water and dialysate are held to a bacterial limit of one hundred colony-forming units per milliliter and an endotoxin limit of a quarter of an endotoxin unit per milliliter — with action levels set at half those values. Total chlorine, the measure that captures chlorine and chloramine together, is held below a tenth of a milligram per liter. Aluminum is held to a hundredth of a milligram per liter, a limit written in the memory of a tragedy we will discuss shortly."
+    },
+    {
+     "id": "s11d",
+     "kicker": "Slide 11 · continued",
+     "title": "The standards: AAMI and CMS",
+     "v": {
+      "t": "title",
+      "h": "The standards: AAMI and CMS",
+      "sub": "The existence of an ultrapure tier proves the field knows how to do better when the therapy demands it."
+     },
+     "voice": "am_michael",
+     "src": "AAMI — Association for the Advancement of Medical Instrumentation; 42 CFR Part 494 — Conditions for Coverage for ESRD Facilities",
+     "say": "Ultrapure dialysate — used in some settings, notably where dialysate or substitution fluid demands the highest purity — is held far tighter still: below a tenth of a colony-forming unit per milliliter for bacteria and below three-hundredths of an endotoxin unit per milliliter. The existence of an ultrapure tier proves the field knows how to do better when the therapy demands it. The question patients may fairly ask is why \"standard\" purity is treated as good enough for their blood, and whether their unit even achieves the standard it claims."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "title": "Action levels: act at \"almost\"",
+   "scenes": [
+    {
+     "id": "s12a",
+     "kicker": "Slide 12",
+     "title": "Action levels: act at \"almost\"",
+     "v": {
+      "t": "quote",
+      "q": "Show us the log, the trend, the corrective action, signed and dated.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The most patient-protective idea in water standards is the action level. For bacteria and endotoxin, the action level sits at fifty percent of the maximum limit. Cross the action level — still technically below the hard limit — and the facility is expected to investigate, disinfect, resample, and correct, rather than waiting for a breach. It is an early-warning doctrine, written into the standards. There is a deeper principle here that applies far beyond water. Safety systems fail in the gap between measurement and response. Dialysis has no shortage of measurement — conductivity alarms, temperature alarms, pressure alarms, test kits, cultures, logs. What patients cannot see is the response discipline behind the measurements. Tonight's demand is simple: show us the discipline. Show us the log, the trend, the corrective action, signed and dated."
+    },
+    {
+     "id": "s12b",
+     "kicker": "Slide 12 · continued",
+     "title": "Action levels: act at \"almost\"",
+     "v": {
+      "t": "title",
+      "h": "Action levels: act at \"almost\"",
+      "sub": "What is missing is the patient's place in the loop."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "And notice: none of this requires new technology or new law. The standards exist. The testing exists. The logs exist, or should. What is missing is the patient's place in the loop. A result that can shut down a unit's water system should not be a secret from the people whose blood that system serves."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "title": "The testing calendar",
+   "scenes": [
+    {
+     "id": "s13a",
+     "kicker": "Slide 13",
+     "title": "The testing calendar",
+     "v": {
+      "t": "quote",
+      "q": "What does routine monitoring actually look like? In general terms, under AAMI guidance as applied through CMS requirements: total chlorine is tested…",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "What does routine monitoring actually look like? In general terms, under AAMI guidance as applied through CMS requirements: total chlorine is tested frequently — daily or each shift where chloramine is present in the feed water — because carbon exhaustion is a fast-moving risk. Bacterial and endotoxin testing of water and dialysate is performed at least monthly, and more often when results trend upward or after disinfection or system changes. A full chemical analysis of the purified water against the contaminant table is performed at least annually, and whenever source water or the treatment system changes materially."
+    },
+    {
+     "id": "s13b",
+     "kicker": "Slide 13 · continued",
+     "title": "The testing calendar",
+     "v": {
+      "t": "title",
+      "h": "The testing calendar",
+      "sub": "If a facility refuses to post them, patients are entitled to wonder why."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Machines themselves are disinfected on schedule, bicarbonate concentrate systems — a notorious growth medium if mishandled — are cleaned and tested with particular care, and the whole water system is disinfected regularly, with testing afterward to confirm the system is safe to return to service. Every one of those steps generates a record. Every record has a date, a result, and a name attached, or it should. We propose a modest reform that costs nothing: a water-quality summary, posted where patients can see it and included in the information patients receive, updated monthly — last chlorine result, last bacterial and endotoxin results against their limits and action levels, last chemical analysis date, last disinfection date. If the numbers are good, posting them builds trust. If a facility refuses to post them, patients are entitled to wonder why."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "title": "History: aluminum and the price of not knowing",
+   "scenes": [
+    {
+     "id": "s14a",
+     "kicker": "Slide 14",
+     "title": "History: aluminum and the price of not knowing",
+     "v": {
+      "t": "quote",
+      "q": "History is not decoration tonight; it is evidence.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "History is not decoration tonight; it is evidence. In the early decades of chronic hemodialysis, patients in some units developed a devastating syndrome — speech disturbance, confusion, seizures, dementia — alongside bone disease and anemia that resisted treatment. The culprit, identified through painful investigation, was aluminum: present in untreated or inadequately treated dialysis water, and in aluminum-based phosphate binders, accumulating in people whose kidneys could not excrete it."
+    },
+    {
+     "id": "s14b",
+     "kicker": "Slide 14 · continued",
+     "title": "History: aluminum and the price of not knowing",
+     "v": {
+      "t": "title",
+      "h": "History: aluminum and the price of not knowing",
+      "sub": "Dialysis dementia is the field's original water-quality catastrophe, and it taught lessons that still structure the standards: that contaminants safe for the…"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Dialysis dementia is the field's original water-quality catastrophe, and it taught lessons that still structure the standards: that contaminants safe for the general public can poison a dialysis patient; that accumulation over months matters as much as a single exposure; that the water system is part of the prescription; and that when patients deteriorate in a pattern, the fluid must be suspected, not just the disease."
+    },
+    {
+     "id": "s14c",
+     "kicker": "Slide 14 · continued",
+     "title": "History: aluminum and the price of not knowing",
+     "v": {
+      "t": "title",
+      "h": "History: aluminum and the price of not knowing",
+      "sub": "The aluminum limit in today's standards, and the requirement for reverse osmosis and deionization capable of removing it, are memorials to those patients.…"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The aluminum limit in today's standards, and the requirement for reverse osmosis and deionization capable of removing it, are memorials to those patients. Every limit in the table has a story like that behind it — fluoride incidents that injured patients when municipal fluoridation or equipment failures overwhelmed treatment, copper and zinc leached from plumbing, chloramine hemolysis when carbon failed or utilities changed disinfectants without the unit adapting."
+    },
+    {
+     "id": "s14d",
+     "kicker": "Slide 14 · continued",
+     "title": "History: aluminum and the price of not knowing",
+     "v": {
+      "t": "title",
+      "h": "History: aluminum and the price of not knowing",
+      "sub": "The alarm was sounded by patients' bodies, decades ago, at terrible cost."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Remember this when someone calls water questions alarmist. The alarm was sounded by patients' bodies, decades ago, at terrible cost. The standards are the field's written promise that it would not happen again. Asking to see proof that the promise is kept is not alarmism. It is memory."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "title": "Contamination incidents: the pattern",
+   "scenes": [
+    {
+     "id": "s15a",
+     "kicker": "Slide 15",
+     "title": "Contamination incidents: the pattern",
+     "v": {
+      "t": "quote",
+      "q": "Modern contamination incidents rarely look like a single dramatic poisoning.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Modern contamination incidents rarely look like a single dramatic poisoning. The pattern in the American record — in CDC investigations, FDA reports, and survey findings over the years — is more often a chain of small failures: a utility changes its disinfection and the unit's carbon is undersized for chloramine; construction or a water-main break stirs up the feed water; a disinfection step is skipped or a rinse is inadequate and chemical disinfectant reaches patients; a bicarbonate system is contaminated; a test is done, a result is bad, and the response is slow."
+    },
+    {
+     "id": "s15b",
+     "kicker": "Slide 15 · continued",
+     "title": "Contamination incidents: the pattern",
+     "v": {
+      "t": "title",
+      "h": "Contamination incidents: the pattern",
+      "sub": "The FDA's role in this landscape is worth understanding."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The FDA's role in this landscape is worth understanding. The agency regulates dialysis devices and systems — machines, water treatment devices, concentrates — and receives reports of device-related adverse events and malfunctions. Recalls and safety communications involving dialysis equipment, including water-related components, are part of the public record. A patient who wants to know whether their unit's equipment has been subject to a recall is asking a question the federal government already treats as legitimate."
+    },
+    {
+     "id": "s15c",
+     "kicker": "Slide 15 · continued",
+     "title": "Contamination incidents: the pattern",
+     "v": {
+      "t": "title",
+      "h": "Contamination incidents: the pattern",
+      "sub": "Between those two silences, the patient absorbs the risk — literally."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Notice the common thread: in incident after incident, the technology to prevent harm existed, and the failure was in maintenance, monitoring, communication, or response. Utilities do not always warn dialysis units before changing treatment. Units do not always tell patients after an event. Between those two silences, the patient absorbs the risk — literally."
+    },
+    {
+     "id": "s15d",
+     "kicker": "Slide 15 · continued",
+     "title": "Contamination incidents: the pattern",
+     "v": {
+      "t": "title",
+      "h": "Contamination incidents: the pattern",
+      "sub": "Anything less treats the patient as the last to know about their own blood."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "That is why communication is a safety device. A unit should have a standing relationship with its water utility: advance notice of disinfectant changes, main breaks, boil-water advisories, and construction. And patients should have a standing expectation of disclosure: if an event affected the water during your treatment, you are told, in writing, what happened, what you were exposed to, and what follow-up is offered. Anything less treats the patient as the last to know about their own blood."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "title": "What contamination feels like",
+   "scenes": [
+    {
+     "id": "s16a",
+     "kicker": "Slide 16",
+     "title": "What contamination feels like",
+     "v": {
+      "t": "quote",
+      "q": "Chloramine breakthrough can mean hemolysis — falling hemoglobin, fatigue, shortness of breath, a heart working harder — read as ordinary anemia.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "What does a patient actually experience when water quality fails? It depends on the contaminant, and that dependence is itself a trap, because the symptoms are easily blamed on kidney failure itself. Chloramine breakthrough can mean hemolysis — falling hemoglobin, fatigue, shortness of breath, a heart working harder — read as ordinary anemia. Endotoxin exposure can mean chills, fever, muscle aches, and a washed-out misery during or after treatment, read as a virus or a bad day."
+    },
+    {
+     "id": "s16b",
+     "kicker": "Slide 16 · continued",
+     "title": "What contamination feels like",
+     "v": {
+      "t": "title",
+      "h": "What contamination feels like",
+      "sub": "The absence of a dramatic symptom is not proof of clean water."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Chemical exposures can injure more acutely: disinfectant residuals or fluoride events have produced nausea, blood pressure drops, and worse. And chronic low-level inflammatory exposure may produce nothing a patient can point to on a single day — only the slow tax of inflammation that shows up over years in hearts, vessels, nutrition, and resilience. The absence of a dramatic symptom is not proof of clean water."
+    },
+    {
+     "id": "s16c",
+     "kicker": "Slide 16 · continued",
+     "title": "What contamination feels like",
+     "v": {
+      "t": "title",
+      "h": "What contamination feels like",
+      "sub": "Care partners, this is where your notebook becomes a medical instrument."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Care partners, this is where your notebook becomes a medical instrument. Date, shift, chair, symptoms, who else on the shift felt ill, what staff said, what was done. A single complaint is an anecdote; a dated pattern across patients is evidence that no honest quality program can wave away. The system respects paper. Bring paper."
+    },
+    {
+     "id": "s16d",
+     "kicker": "Slide 16 · continued",
+     "title": "What contamination feels like",
+     "v": {
+      "t": "title",
+      "h": "What contamination feels like",
+      "sub": "The history of aluminum teaches what happens when the fluid is suspected last."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "And clinicians: when a pattern appears, the differential diagnosis must include the water, the concentrates, and the machine disinfection record — early, not after weeks of treating the patient for the system's failure. The history of aluminum teaches what happens when the fluid is suspected last. Suspect it early. Test it. Tell the patients what you find."
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "title": "Surveys, deficiencies, and the locked drawer",
+   "scenes": [
+    {
+     "id": "s17a",
+     "kicker": "Slide 17",
+     "title": "Surveys, deficiencies, and the locked drawer",
+     "v": {
+      "t": "quote",
+      "q": "Federal oversight of dialysis facilities runs through CMS and state survey agencies.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "42 CFR Part 494 — Conditions for Coverage for ESRD Facilities",
+     "say": "Federal oversight of dialysis facilities runs through CMS and state survey agencies. Surveyors inspect against the Conditions for Coverage, and water and dialysate quality — system design, monitoring, testing records, staff competency — is a defined part of that inspection, with specific deficiency tags for failures in water quality, equipment maintenance, and related requirements. Facilities found deficient must submit plans of correction, and serious or repeated failures can jeopardize certification."
+    },
+    {
+     "id": "s17b",
+     "kicker": "Slide 17 · continued",
+     "title": "Surveys, deficiencies, and the locked drawer",
+     "v": {
+      "t": "title",
+      "h": "Surveys, deficiencies, and the locked drawer",
+      "sub": "The patient whose blood depends on them has no routine right, in practice, to see them laid out."
+     },
+     "voice": "am_michael",
+     "src": "42 CFR Part 494 — Conditions for Coverage for ESRD Facilities",
+     "say": "Here is the part patients rarely hear: survey reports and deficiency findings are, in principle, public information, and CMS publishes facility-level quality data through its Care Compare tools, including star ratings and measures for dialysis facilities. But the water logs themselves — the monthly cultures, the chlorine tests, the corrective actions — sit in the facility's files. The patient whose blood depends on them has no routine right, in practice, to see them laid out."
+    },
+    {
+     "id": "s17c",
+     "kicker": "Slide 17 · continued",
+     "title": "Surveys, deficiencies, and the locked drawer",
+     "v": {
+      "t": "title",
+      "h": "Surveys, deficiencies, and the locked drawer",
+      "sub": "We are asking for the safety record of a fluid manufactured for a named patient's treatment."
+     },
+     "voice": "af_heart",
+     "src": "42 CFR Part 494 — Conditions for Coverage for ESRD Facilities",
+     "say": "We are not asking for trade secrets. We are asking for the safety record of a fluid manufactured for a named patient's treatment. Imagine if a pharmacy refused to tell you whether the drug in your infusion had passed its quality checks, on the grounds that quality is an internal matter. The refusal would be scandalous. In dialysis water, the equivalent silence is routine."
+    },
+    {
+     "id": "s17d",
+     "kicker": "Slide 17 · continued",
+     "title": "Surveys, deficiencies, and the locked drawer",
+     "v": {
+      "t": "title",
+      "h": "Surveys, deficiencies, and the locked drawer",
+      "sub": "Ask whether water-related deficiencies have been cited, and what the plan of correction was."
+     },
+     "voice": "am_michael",
+     "src": "42 CFR Part 494 — Conditions for Coverage for ESRD Facilities",
+     "say": "So use what is public, and demand what should be. Look up your facility on Care Compare. Ask whether water-related deficiencies have been cited, and what the plan of correction was. Ask for the monthly water summary we described earlier. Put the request in writing, keep a copy, and note the response — including a non-response, which is also an answer, and not a reassuring one."
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "title": "Home dialysis: the back room moves into your house",
+   "scenes": [
+    {
+     "id": "s18a",
+     "kicker": "Slide 18",
+     "title": "Home dialysis: the back room moves into your house",
+     "v": {
+      "t": "quote",
+      "q": "But freedom includes inheriting the back room.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Everything we have said tonight changes shape when dialysis moves home — and home dialysis is growing because, for many patients, it offers freedom, gentler schedules, and a life not organized around a unit's clock. We support that freedom. But freedom includes inheriting the back room. In home hemodialysis, the water treatment system — often a portable reverse-osmosis unit with carbon prefiltration — sits in the patient's home, fed by the patient's plumbing, subject to the patient's municipal water."
+    },
+    {
+     "id": "s18b",
+     "kicker": "Slide 18 · continued",
+     "title": "Home dialysis: the back room moves into your house",
+     "v": {
+      "t": "title",
+      "h": "Home dialysis: the back room moves into your house",
+      "sub": "The patient and care partner become operators of a medical water plant."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The home program's responsibilities do not end at installation. Under the Conditions for Coverage, home training and support, equipment maintenance, and water quality monitoring remain the facility's obligations, delivered through training, scheduled testing of the home water and dialysate, and support when something alarms at midnight. The patient and care partner become operators of a medical water plant. They deserve training and backup worthy of that role."
+    },
+    {
+     "id": "s18c",
+     "kicker": "Slide 18 · continued",
+     "title": "Home dialysis: the back room moves into your house",
+     "v": {
+      "t": "title",
+      "h": "Home dialysis: the back room moves into your house",
+      "sub": "A utility switches to chloramine and the home carbon capacity is inadequate."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The risks at home are specific. A utility switches to chloramine and the home carbon capacity is inadequate. A water-main break or boil-water advisory affects the feed. Well water — where it is used — brings its own chemistry and bacterial load, and demands particular assessment before and during home therapy. A carbon filter change is missed because life, illness, and exhaustion intervene. None of these are character flaws. They are predictable events a program must design for."
+    },
+    {
+     "id": "s18d",
+     "kicker": "Slide 18 · continued",
+     "title": "Home dialysis: the back room moves into your house",
+     "v": {
+      "t": "title",
+      "h": "Home dialysis: the back room moves into your house",
+      "sub": "A program that answers crisply is a program that has thought about your safety."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "If you dialyze at home, or are considering it, your written questions include these: Who tests my water and dialysate, how often, and do I receive the results? What happens when results cross an action level? Who replaces carbon and membranes, on what schedule, and how is it tracked? What do I do during a boil-water advisory or after a main break? What is the after-hours number, and who answers it? A program that answers crisply is a program that has thought about your safety. A program that waves the questions away is asking you to carry risk it has not bothered to map."
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "title": "The city changes the water; who tells you?",
+   "scenes": [
+    {
+     "id": "s19a",
+     "kicker": "Slide 19",
+     "title": "The city changes the water; who tells you?",
+     "v": {
+      "t": "quote",
+      "q": "Utilities change disinfectants, adjust fluoridation, flush mains, repair breaks, and respond to contamination events and weather.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Municipal water is not a constant. Utilities change disinfectants, adjust fluoridation, flush mains, repair breaks, and respond to contamination events and weather. Seasonal changes alter source water. Construction stirs sediment. Each change is routine for the utility and potentially consequential for a dialysis unit or a home patient whose treatment system was tuned to yesterday's feed water."
+    },
+    {
+     "id": "s19b",
+     "kicker": "Slide 19 · continued",
+     "title": "The city changes the water; who tells you?",
+     "v": {
+      "t": "title",
+      "h": "The city changes the water; who tells you?",
+      "sub": "The EPA requires public notification for many drinking-water violations and emergencies, and utilities issue boil-water advisories when microbial…"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The EPA requires public notification for many drinking-water violations and emergencies, and utilities issue boil-water advisories when microbial contamination is possible. But a general public notice is not a dialysis safety plan. Dialysis facilities need direct, standing communication with their utilities — and home patients need to be on that notification chain through their programs, not left to catch a news segment."
+    },
+    {
+     "id": "s19c",
+     "kicker": "Slide 19 · continued",
+     "title": "The city changes the water; who tells you?",
+     "v": {
+      "t": "title",
+      "h": "The city changes the water; who tells you?",
+      "sub": "Insist on hearing them before an emergency, not during one."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Ask your unit, in writing: Are you registered with our water utility for advance notice of disinfectant changes and emergencies? When did the utility last change its disinfection, and what did you do in response? What is your procedure during a boil-water advisory — do you treat, do you test first, do you cancel, and how are patients informed? These questions have correct, documentable answers. Insist on hearing them before an emergency, not during one."
+    },
+    {
+     "id": "s19d",
+     "kicker": "Slide 19 · continued",
+     "title": "The city changes the water; who tells you?",
+     "v": {
+      "t": "title",
+      "h": "The city changes the water; who tells you?",
+      "sub": "That single fact determines how hard your carbon system must work."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "And care partners at home: register for your utility's alert system yourselves, today, as a backup layer. Know whether your water is disinfected with chlorine or chloramine — your utility's annual water quality report, the consumer confidence report, will say. That single fact determines how hard your carbon system must work. It should never be a surprise discovered after a hemoglobin drop."
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "title": "Concentrates, machines, and the rest of the fluid path",
+   "scenes": [
+    {
+     "id": "s20a",
+     "kicker": "Slide 20",
+     "title": "Concentrates, machines, and the rest of the fluid path",
+     "v": {
+      "t": "quote",
+      "q": "Water is the largest ingredient, but it is not the whole fluid path.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Water is the largest ingredient, but it is not the whole fluid path. Acid concentrate and bicarbonate concentrate are mixed with purified water to make dialysate, and bicarbonate — warm, near-neutral, and hospitable to bacterial growth — has a long history as a contamination source when central delivery systems are not cleaned, disinfected, and tested with discipline. Dry bicarbonate cartridges reduced some risks; they did not repeal microbiology."
+    },
+    {
+     "id": "s20b",
+     "kicker": "Slide 20 · continued",
+     "title": "Concentrates, machines, and the rest of the fluid path",
+     "v": {
+      "t": "title",
+      "h": "Concentrates, machines, and the rest of the fluid path",
+      "sub": "Machines, too, are part of the chain: disinfection between treatments and on schedule, rinsing verified so disinfectant does not reach the next patient…"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Machines, too, are part of the chain: disinfection between treatments and on schedule, rinsing verified so disinfectant does not reach the next patient, conductivity and temperature alarms functioning and not overridden into silence. Each step is documented. Each document is a promise. The patient's interest is not in any single step but in the integrity of the whole path from city main to dialyzer and back to drain. Trust in medicine should be earned in exactly this way: not by titles, not by brochures, not by the size of the corporation that owns the building, but by a demonstrable chain of competence that the patient is allowed to inspect. That is a conservative principle, an American principle, and a patient-first principle, and it applies to water as surely as to any drug or device."
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "title": "What you are told, and what you are not",
+   "scenes": [
+    {
+     "id": "s21a",
+     "kicker": "Slide 21",
+     "title": "What you are told, and what you are not",
+     "v": {
+      "t": "quote",
+      "q": "Patients are told their weight, their blood pressure, their Kt/V, their labs.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Let us name the information gap plainly. Patients are told their weight, their blood pressure, their Kt/V, their labs. They are counseled on diet, fluid, phosphorus, potassium. They sign consents. What they are almost never told: the source of the unit's water, whether it is chloraminated, when total chlorine was last tested, the latest bacterial and endotoxin results, whether action levels were crossed this year, whether the facility has been cited for water deficiencies, or what would happen — step by step — if a test came back bad on the morning of their treatment."
+    },
+    {
+     "id": "s21b",
+     "kicker": "Slide 21 · continued",
+     "title": "What you are told, and what you are not",
+     "v": {
+      "t": "title",
+      "h": "What you are told, and what you are not",
+      "sub": "The questions in tonight's action plan fit on one page."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "That gap cannot be justified by complexity. The monthly summary we proposed fits on one page. The questions in tonight's action plan fit on one page. The barrier is not information; it is habit, and perhaps a reluctance to invite scrutiny from the people with the most at stake. Scrutiny from patients is not a threat to good units. It is a threat only to units that cannot withstand it."
+    },
+    {
+     "id": "s21c",
+     "kicker": "Slide 21 · continued",
+     "title": "What you are told, and what you are not",
+     "v": {
+      "t": "title",
+      "h": "What you are told, and what you are not",
+      "sub": "Anything less is the old paternalism in modern dress, and patients and care partners have carried enough of that."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "There is also a dignity point, and we will not skip it. A person who gives four hours of their blood's circulation to a machine, three times a week, to stay alive, is not a passive recipient of a service. They are a partner in a high-risk, life-sustaining procedure. Partners get the safety data. Anything less is the old paternalism in modern dress, and patients and care partners have carried enough of that."
+    },
+    {
+     "id": "s21d",
+     "kicker": "Slide 21 · continued",
+     "title": "What you are told, and what you are not",
+     "v": {
+      "t": "title",
+      "h": "What you are told, and what you are not",
+      "sub": "The plan will be emailed to you."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "So tonight ends where every Cold Window session ends: not with despair, and not with a slogan, but with a written plan you can act on this week — questions to ask, records to request, alerts to register for, and a notebook to start. The plan will be emailed to you. Use it while the questions are fresh, and keep copies of everything you send and everything you receive."
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "title": "Questions to put in writing",
+   "scenes": [
+    {
+     "id": "s22a",
+     "kicker": "Slide 22",
+     "title": "Questions to put in writing",
+     "v": {
+      "t": "quote",
+      "q": "Here are the questions, and we will read them slowly, because they are the heart of tonight.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Here are the questions, and we will read them slowly, because they are the heart of tonight. One: What is our water source, and is it disinfected with chlorine or chloramine? Two: When was total chlorine last tested after the carbon beds, what was the result, and how often is it tested? Three: What were the most recent bacterial and endotoxin results for water and dialysate, against what limits and action levels, and when were they drawn?"
+    },
+    {
+     "id": "s22b",
+     "kicker": "Slide 22 · continued",
+     "title": "Questions to put in writing",
+     "v": {
+      "t": "title",
+      "h": "Questions to put in writing",
+      "sub": "Four: When was the last full chemical analysis of purified water, and did every contaminant meet the AAMI limits? Five: Has any action level been crossed in…"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Four: When was the last full chemical analysis of purified water, and did every contaminant meet the AAMI limits? Five: Has any action level been crossed in the past twelve months, and what corrective action was taken, on what dates? Six: When was the water system last disinfected, and how was it verified safe before returning to service? Seven: Has this facility been cited for water or equipment deficiencies, and may I see the plan of correction?"
+    },
+    {
+     "id": "s22c",
+     "kicker": "Slide 22 · continued",
+     "title": "Questions to put in writing",
+     "v": {
+      "t": "title",
+      "h": "Questions to put in writing",
+      "sub": "Eight, for home patients: Who tests my home water and dialysate, how often, and will I receive the results in writing? Nine: What is the procedure during a…"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Eight, for home patients: Who tests my home water and dialysate, how often, and will I receive the results in writing? Nine: What is the procedure during a boil-water advisory, a main break, or a utility disinfectant change, and how will I be notified? Ten: Who is responsible for the water system by name and role, and how do I reach that person with a concern?"
+    },
+    {
+     "id": "s22d",
+     "kicker": "Slide 22 · continued",
+     "title": "Questions to put in writing",
+     "v": {
+      "t": "title",
+      "h": "Questions to put in writing",
+      "sub": "If the answers are good, you have gained peace of mind that is actually based on evidence."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Put them in writing — email is fine — date them, keep a copy, and ask for a written reply. If the answers are good, you have gained peace of mind that is actually based on evidence. If the answers are evasive, you have gained information of a different kind, and you can take it to the medical director, to your nephrologist, to your ESRD Network, or to your state survey agency. Paper moves systems. Paper always has."
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "title": "Your action plan",
+   "scenes": [
+    {
+     "id": "s23a",
+     "kicker": "Slide 23",
+     "title": "Your action plan",
+     "v": {
+      "t": "quote",
+      "q": "Your action plan, emailed tonight, turns those questions into a checklist with dates.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "CMS Care Compare",
+     "say": "Your action plan, emailed tonight, turns those questions into a checklist with dates. This week: send the written questions. Register for your water utility's alerts and read its latest consumer confidence report to learn whether your water carries chlorine or chloramine. Start the symptom-and-shift notebook, especially if you have noticed fever, chills, or unusual fatigue in a pattern."
+    },
+    {
+     "id": "s23b",
+     "kicker": "Slide 23 · continued",
+     "title": "Your action plan",
+     "v": {
+      "t": "title",
+      "h": "Your action plan",
+      "sub": "This month: look up your facility on CMS Care Compare."
+     },
+     "voice": "am_michael",
+     "src": "CMS Care Compare",
+     "say": "This month: look up your facility on CMS Care Compare. Ask for the monthly water summary, and if it does not exist, ask why not — and propose it, in writing, as a patient-safety improvement. Home patients: confirm your testing schedule, your carbon and membrane replacement dates, and your boil-water procedure, and write the after-hours number where your care partner can find it at midnight."
+    },
+    {
+     "id": "s23c",
+     "kicker": "Slide 23 · continued",
+     "title": "Your action plan",
+     "v": {
+      "t": "title",
+      "h": "Your action plan",
+      "sub": "You are doing the quality-assurance work that the system claims to welcome."
+     },
+     "voice": "af_heart",
+     "src": "CMS Care Compare",
+     "say": "And if you encounter resistance — a refusal, a brush-off, a result you are not allowed to see — document it and escalate calmly: medical director, ESRD Network, state survey agency, CMS complaint process. You are not making trouble. You are doing the quality-assurance work that the system claims to welcome. The Cold Ischemia Foundation stands with patients and care partners who insist on evidence."
+    },
+    {
+     "id": "s23d",
+     "kicker": "Slide 23 · continued",
+     "title": "Your action plan",
+     "v": {
+      "t": "title",
+      "h": "Your action plan",
+      "sub": "You are the safety system that never clocks out."
+     },
+     "voice": "am_michael",
+     "src": "CMS Care Compare",
+     "say": "Before we close, a word of gratitude, because gratitude is where this foundation begins: to the donors and donor families whose gifts make transplantation possible, to the clinicians and technicians who run water systems carefully and answer hard questions honestly, and to the care partners who sit beside the chair and keep the notebook. You are the safety system that never clocks out."
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "title": "Closing",
+   "scenes": [
+    {
+     "id": "s24a",
+     "kicker": "Slide 24",
+     "title": "Closing",
+     "v": {
+      "t": "quote",
+      "q": "After tonight, you know how to find out — and you know that \"trust us\" is not an answer.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "The Kidney Clock",
+     "say": "What's in the water? After tonight, you know how to find out — and you know that \"trust us\" is not an answer. The standards exist. The tests exist. The records exist. What must exist, from now on, is your place in the loop: informed, documented, and impossible to keep in the dark."
+    },
+    {
+     "id": "s24b",
+     "kicker": "Slide 24 · continued",
+     "title": "Closing",
+     "v": {
+      "t": "title",
+      "h": "Closing",
+      "sub": "Register at coldischemia.foundation/webinar, and bring another patient or care partner with you next time."
+     },
+     "voice": "am_michael",
+     "src": "The Kidney Clock",
+     "say": "The Cold Window runs free on Tuesdays and Thursdays, eight to nine in the evening, Eastern. Register at coldischemia.foundation/webinar, and bring another patient or care partner with you next time. Everything we do is at coldischemia.foundation. And if you want to go deeper on your own time, The Kidney Clock is available through the link on this closing slide — entirely optional, offered once, with no pressure, as a resource for families who want it."
+    },
+    {
+     "id": "s24c",
+     "kicker": "Slide 24 · continued",
+     "title": "Closing",
+     "v": {
+      "t": "title",
+      "h": "Closing",
+      "sub": "Your action plan and tonight's sources will be emailed to you."
+     },
+     "voice": "af_heart",
+     "src": "The Kidney Clock",
+     "say": "Your action plan and tonight's sources will be emailed to you. Send the questions this week. Keep the copies. And remember: the water runs through your treatment, but the truth about the water should run to you. Good night, and thank you for being here."
+    }
+   ]
+  },
+  {
+   "id": "cqa",
+   "title": "Your questions, answered",
+   "scenes": [
+    {
+     "id": "qaa",
+     "kicker": "Questions",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Use the Ask a question button at any time"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Now, your questions. Use the Ask a question button on your screen at any time; every question goes to the Foundation, and you will get an answer by email. While you type, here are the questions people ask most often about tonight’s topic."
+    },
+    {
+     "id": "qab",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "My unit says their water is tested and fine."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "My unit says their water is tested and fine. Isn't asking for results accusing them of something?"
+    },
+    {
+     "id": "qac",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "I dialyze at home. Should I buy my own test kits?"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "I dialyze at home. Should I buy my own test kits?"
+    },
+    {
+     "id": "qad",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Our city just announced a switch to chloramine."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Our city just announced a switch to chloramine. What should happen?"
+    },
+    {
+     "id": "qae",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "I get chills after some treatments."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "I get chills after some treatments. Could it be the water?"
+    },
+    {
+     "id": "qaf",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Where do I complain if my facility won't answer?"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Where do I complain if my facility won't answer?",
+     "offer": true
+    }
+   ]
+  }
+ ],
+ "offer": {
+  "enabled": true,
+  "href": "https://payhip.com/b/c3HCL"
+ }
+}

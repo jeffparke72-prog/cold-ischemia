@@ -116,216 +116,308 @@ window.CW_SCHEDULE = [
 "date": "2027-02-11",
 "title": "Financial Clearance: Prove You Can Afford to Live",
 "desc": "Patients required to demonstrate they can pay for medications and care before listing, and how wealth quietly functions as a selection criterion.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-02-16",
 "title": "The Care Partner Requirement",
 "desc": "A care partner is effectively required for transplant, never compensated and never protected. What that requirement does to patients who have no one.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-02-18",
 "title": "Single and Waiting",
 "desc": "No spouse, no adult child, no transplant? How single patients navigate a system built on the assumption of unpaid family labor.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-02-23",
 "title": "The Transition Cliff",
 "desc": "Pediatric patients aging out into adult care: lost records, lost teams, lost momentum, and young people disappearing from follow-up.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-02-25",
 "title": "Young and on Dialysis",
 "desc": "Education derailed, careers stalled, independence postponed. What dialysis does to people in their teens and twenties while the system treats them as small adults.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-03-02",
 "title": "Pregnancy After Transplant: Fear-Based Counseling",
 "desc": "Guidance gaps, outdated warnings, and women counseled by fear instead of evidence about pregnancy after kidney transplant.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-03-04",
 "title": "The Subject Nobody Raises: Sexual Health",
 "desc": "Sexual dysfunction in kidney disease and after transplant: common, treatable, and almost never discussed by the care team.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-03-09",
 "title": "Depression Screening Theater",
 "desc": "Forms filled out, scores filed, nobody follows up. Mental health screening in dialysis and transplant that exists for compliance, not care.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-03-11",
 "title": "Brain Fog Is Not Noncompliance",
 "desc": "Cognitive impairment in kidney failure: dismissed complaints, medication errors blamed on patients, and no routine cognitive support.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-03-16",
 "title": "Can't Hear the Instructions",
 "desc": "Hearing and vision loss in dialysis units and clinics: instructions missed, consent misunderstood, and accessibility treated as optional.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-03-18",
 "title": "Consent in a Language You Don't Speak",
 "desc": "Interpreter access failures in evaluation, consent, and discharge. What patients sign when nobody explains it in their language.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-03-23",
 "title": "Rural Dialysis Deserts",
 "desc": "Hours of travel three days a week, units closing, and rural patients choosing between treatment and everything else in their lives.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-03-25",
 "title": "Home Dialysis: Empowerment or Cost-Shifting?",
 "desc": "The push home: real freedom for some, unpaid nursing labor and utility bills dumped on families for others. Who actually saves money.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-03-30",
 "title": "Peritonitis and Blame",
 "desc": "Peritoneal dialysis infections, training gaps, and how quickly complications become the patient's fault.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-04-01",
 "title": "Catheter Months: The Access Surgery Queue",
 "desc": "Patients dialyzing through catheters for months because access surgeons are booked, and the infection risk nobody owns.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-04-06",
 "title": "Access Complications Nobody Follows",
 "desc": "Steal syndrome, aneurysms, failed fistulas: complications after access creation that fall between surgeon, nephrologist, and unit.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-04-08",
 "title": "What's in the Water",
 "desc": "Dialysate water quality, contamination incidents, and how little patients are told about the safety systems their blood runs through.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-04-13",
 "title": "Infection Data Games",
 "desc": "Bloodstream infection reporting in dialysis: what facilities must report, what they can hide, and how to read the numbers yourself.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-04-15",
 "title": "Missed Treatment, Threatened Discharge",
 "desc": "Transportation failures, illness, and life emergencies treated as noncompliance, with discharge held over patients' heads.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-04-20",
 "title": "Involuntary Discharge: Blacklisted From Dialysis",
 "desc": "Patients discharged from units with nowhere to go: the process, the appeals that barely exist, and the ER as dialysis of last resort.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-04-22",
 "title": "Buying Around the Line",
 "desc": "Transplant tourism, concierge pathways, and every legal way money shortens the wait while the system calls itself equitable.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-04-27",
 "title": "Multiple Listing: Geography for Those Who Can Afford It",
 "desc": "Listing at several centers in several regions: who can afford the travel and testing, and what it does to everyone who cannot.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-04-29",
 "title": "Centers of Excellence, Networks of Exclusion",
 "desc": "Insurer-designated transplant networks that force patients away from their centers, their teams, and their homes.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-05-04",
 "title": "Medicare Advantage and the Transplant Trap",
 "desc": "Network restrictions, prior authorization, and why the plan that looked cheaper can become dangerous when a kidney offer comes.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-05-06",
 "title": "Medicaid Roulette",
 "desc": "Coverage for transplant and medications that depends entirely on which state you live in, and patients moving or going without.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-05-11",
 "title": "The Disability Benefits Trap",
 "desc": "Work attempts punished, benefits rules nobody explains, and patients afraid to earn because the safety net has tripwires.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-05-13",
 "title": "Working After Transplant",
 "desc": "Disclosure, accommodations, employer fear, and recipients pushed out of jobs they can still do.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-05-18",
 "title": "Your Records, Held Hostage",
 "desc": "Fees, delays, and incomplete records when patients request their own medical history to seek care elsewhere.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-05-20",
 "title": "The Second Opinion They Won't Share",
 "desc": "Centers refusing to release evaluations, repeating every test, and patients paying in time for institutional pride.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-05-25",
 "title": "Judged for Needing a Second Chance",
 "desc": "Retransplant candidates facing bias, longer waits, and quiet deprioritization after a first graft fails.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-05-27",
 "title": "Desensitization: Who Gets Offered a Way Through",
 "desc": "Highly sensitized patients, desensitization protocols offered at few centers, and who pays for the chance to match at all.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-06-01",
 "title": "Xenotransplantation: Headlines vs Evidence",
 "desc": "Pig kidney headlines, real trial data, and what patients should actually expect and demand before believing the timeline.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-06-03",
 "title": "The Artificial Kidney: Five Years Away, Every Year",
 "desc": "Decades of promises, where the technology truly stands, and how hope is marketed to people who cannot afford to wait on it.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-06-08",
 "title": "Clinical Trials: Who Gets Invited",
 "desc": "Exclusion criteria, geography, and referral patterns deciding which patients ever hear about trials that could help them.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-06-10",
 "title": "The Data They Collect on You",
 "desc": "Registries, quality reporting, and research built on patient data patients never see, never consent to meaningfully, and cannot correct.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-06-15",
 "title": "The Next Six Months: A Patient-Led Reckoning",
 "desc": "Six months of neglected topics, what the evidence showed, and patients and care partners setting the agenda for what this industry answers next.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
+},
+{
+"date": "2027-06-17",
+"title": "Warm and Alive: Normothermic Machine Perfusion",
+"desc": "Kidneys perfused at body temperature, viability assessment before transplant, and what warm perfusion changes for organs America currently discards.",
+"type": "Regular",
+"ep": true
+},
+{
+"date": "2027-06-22",
+"title": "Oxygen in the Cold: Hypothermic Oxygenated Perfusion",
+"desc": "HOPE and oxygenated hypothermic perfusion: the evidence, the COMPARE trial and beyond, and why oxygen during cold storage matters.",
+"type": "Regular",
+"ep": true
+},
+{
+"date": "2027-06-24",
+"title": "Repair Before Rescue: Reconditioning the Kidneys America Throws Away",
+"desc": "Ex vivo repair and drug delivery during perfusion — treating the organ on the machine instead of discarding it.",
+"type": "Regular",
+"ep": true
+},
+{
+"date": "2027-06-29",
+"title": "BHOC: Carrying Oxygen Where Blood Cannot Go",
+"desc": "The BHOC oxygen-carrier science, the published evidence, what it could mean for cold ischemia, and the honest limits.",
+"type": "Regular",
+"ep": true
+},
+{
+"date": "2027-07-01",
+"title": "Perfusion Plus BHOC: The Combination Nobody Is Testing Fast Enough",
+"desc": "Oxygen carriers with machine perfusion: preservation time, transport distance, and what longer safe preservation does to allocation and access.",
+"type": "Regular",
+"ep": true
+},
+{
+"date": "2027-07-06",
+"title": "Banking Life: Organ Preservation Beyond the Clock",
+"desc": "Cryopreservation, supercooling, and partial freezing — what true organ banking would change for patients who wait.",
+"type": "Regular",
+"ep": true
+},
+{
+"date": "2027-07-08",
+"title": "Consent for the Kidney of Tomorrow",
+"desc": "Consent, regulation, and patient rights as perfusion and BHOC organs reach people: who decides, who is told, who benefits first.",
+"type": "Regular",
+"ep": true
+},
+{
+"date": "2027-07-13",
+"title": "Why We Exist: The Cold Ischemia Foundation Mission",
+"desc": "A passionate mission session: care partners, independence, the individual against the average, and what the Foundation demands and builds next.",
+"type": "Regular",
+"ep": true
 }
 ];

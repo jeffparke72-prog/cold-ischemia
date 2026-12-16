@@ -1,0 +1,719 @@
+{
+ "title": "Access Complications Nobody Follows",
+ "subtitle": "Steal syndrome, aneurysms, failed fistulas: complications after access creation that fall between surgeon, nephrologist, and unit.",
+ "voice": "af_heart",
+ "date": "2027-04-06",
+ "package": "2027-04-06-access-complications",
+ "learn": [
+  [
+   "The arm nobody owns",
+   ""
+  ],
+  [
+   "A short history: how we got the fistula",
+   ""
+  ],
+  [
+   "What the consent conversation usually omits",
+   ""
+  ],
+  [
+   "Failed fistulas: maturation is not a promise",
+   ""
+  ],
+  [
+   "Stenosis and thrombosis: the narrowing nobody feels — until it clots",
+   ""
+  ],
+  [
+   "Steal syndrome: when the lifeline takes the hand's blood",
+   ""
+  ]
+ ],
+ "actionPlan": "Attendee Action Plan — Access Complications Nobody Follows\n\nThe Cold Window · Tuesday, April 6, 2027 · 8:00–9:00 PM Eastern\nCold Ischemia Foundation · https://www.coldischemia.foundation/webinar\n*Emailed to attendees at the end of the session with the full source list.*\n*Education only — urgent symptoms below need same-day in-person care.*\n\nThis week — examine and document\n☐ Compare both hands: temperature, color, sensation, strength, sores.\n      Photograph them side by side, dated.\n☐ Look at the access: growth of any bulge, thinning/shiny skin, redness,\n      warmth, drainage. Write down what you see.\n☐ Start a log: date, who cannulated, infiltrations, hand symptoms during\n      and after treatment, every intervention.\n\nThis week — get names and numbers in writing\n☐ Who, by name, owns my access plan? When was it last examined, and when\n      is the next scheduled examination?\n☐ What is the after-hours number that reaches a human?\n☐ Confirm bleeding first aid has been taught and documented: firm direct\n      pressure, arm raised, emergency services if it does not stop. Keep\n      clean gauze within reach at home.\n\nAsk your team (in writing; keep the answers)\n☐ What symptoms trigger a same-day call, and how fast is evaluation for a\n      cold, numb, or painful hand?\n☐ How many interventions has this access had, at what intervals — and at\n      what point do we discuss revision or a new access?\n☐ Is there an aneurysm or pseudoaneurysm? How is it measured, and what\n      change triggers surgery?\n☐ Who may cannulate my access, and how are infiltrations documented and\n      reviewed? Are needle sites rotated?\n☐ What is my next-access plan, and which veins are being protected?\n      (Wallet card: kidney patient — preserve arm veins; no PICC without\n      nephrology approval.)\n\nUrgent — same day, in person\n☐ Hand stays pale, blue, or severely painful; fingertip sores; pain at\n      rest or waking you at night.\n☐ Bleeding that does not stop with firm pressure — call emergency\n      services.\n☐ Fever, redness, warmth, or drainage around the access.\n\nIf answers don't come — escalate, with paper\n1. Unit nurse manager + nephrologist, in writing, with dates and symptoms.\n2. Facility administrator: ask for your access plan of care and how the\n   concern is tracked in the facility quality (QAPI) program — required under\n   Medicare Conditions for Coverage, 42 CFR Part 494.\n3. Your ESRD Network (patient grievances) and your state survey agency.\n4. Request your records: operative and intervention reports, examination\n   findings, cannulation notes.\n\nSources: KDOQI Vascular Access Guideline 2019 (Lok et al., *Am J Kidney\nDis* 2020); Dember et al., *JAMA* 2008; Society for Vascular Surgery access\nguideline 2008; NIDDK; National Kidney Foundation; CMS 42 CFR Part 494; CDC\nDialysis Safety; USRDS. Full links in `sources.md`.\n\nThe Cold Window is free, Tuesdays/Thursdays 8–9 PM Eastern:\nhttps://www.coldischemia.foundation/webinar · coldischemia.foundation",
+ "planUrl": "webinar/episodes/2027-04-06/plan.html",
+ "sourcesUrl": "webinar/episodes/2027-04-06/sources.html",
+ "chapters": [
+  {
+   "id": "c01",
+   "title": "Access Complications Nobody Follows",
+   "scenes": [
+    {
+     "id": "s01a",
+     "kicker": "Slide 1",
+     "title": "Access Complications Nobody Follows",
+     "v": {
+      "t": "title",
+      "h": "Access Complications Nobody Follows",
+      "sub": "Tuesday, April 6, 2027 · 8 PM Eastern"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Good evening, and welcome to The Cold Window. Tonight's session is \"Access Complications Nobody Follows.\" Steal syndrome. Aneurysms. Failed fistulas. The complications that arrive after the access is created — and then fall into the space between the surgeon who made it, the nephrologist who ordered it, and the dialysis unit that needles it three times a week. Everyone touches the access. Almost nobody owns what happens to it next. That gap is tonight's subject, and we are going to name it precisely, because a gap with a name can be closed, and a gap without one just keeps swallowing patients."
+    },
+    {
+     "id": "s01b",
+     "kicker": "Slide 1 · continued",
+     "title": "Access Complications Nobody Follows",
+     "v": {
+      "t": "title",
+      "h": "Access Complications Nobody Follows",
+      "sub": "Fingers tingle, then ache, then go numb."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Here is the scene too many families know. The hand goes cold during treatment. Fingers tingle, then ache, then go numb. The unit says tell your nephrologist. The nephrologist's office says call the surgeon. The surgeon's office says the fistula sounds fine and to follow up in clinic — in six weeks. Meanwhile the patient sits in the chair, watching a hand change color, doing the math nobody else will do: is this the price of staying alive, or is this a warning being ignored? Tonight we give you the language, the evidence, and the written questions that force an answer before a warning becomes a wound."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "title": "How tonight works, and what tonight is not",
+   "scenes": [
+    {
+     "id": "s02a",
+     "kicker": "Slide 2",
+     "title": "How tonight works, and what tonight is not",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "The arm nobody owns",
+       "Failed fistulas: maturation is not a promise",
+       "Steal signs: what to watch, and what cannot wait",
+       "Pseudoaneurysms and bleeding: the wall that is not a wall",
+       "Surveillance: watching on purpose, not by accident",
+       "The burden nobody charts: procedures, rides, and dread"
+      ]
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Tonight runs about fifty-five minutes of teaching, then your questions. Sources appear on every slide, and the full source list, with links, goes out with your action plan by email at the end, so nothing tonight rests on our say-so. We will be direct, and we will be conservative with the evidence: US sources, real guidelines, real trials, and where the evidence is thin we will say so out loud. One boundary, stated plainly. Tonight is education, not medical advice for your arm. A cold, pale, painful hand, bleeding that will not stop, skin breaking over a bulge, fever with a red access — those are not webinar questions. Those are same-day, in-person, urgent evaluations. What tonight can do is teach you what those signs mean, who is responsible for acting on them, and how to get that responsibility in writing before you need it at midnight."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "title": "The arm nobody owns",
+   "scenes": [
+    {
+     "id": "s03a",
+     "kicker": "Slide 3",
+     "title": "The arm nobody owns",
+     "v": {
+      "t": "quote",
+      "q": "Patent, prescribed, and used — and the patient's hand is still cold.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Start with the uncomfortable structure. A vascular access is created in an operating room or procedure suite, by a surgeon or interventionalist the patient may meet twice. It is prescribed and overseen, on paper, by a nephrologist who may round in the unit once a week or less. It is used, needled, taped, and watched — or not watched — by nurses and technicians whose names change with the schedule. And when something goes wrong, each of those parties can honestly say a true sentence that adds up to a lie. The surgeon: the access is patent. The nephrologist: I did not create it. The unit: we only follow the prescription. Patent, prescribed, and used — and the patient's hand is still cold. The Cold Ischemia Foundation was built by Jeff and Marie Parke out of exactly this kind of gap: the place where every professional's job description ends and the patient's problem continues. Tonight we map that gap complication by complication, and then we hand you the tool that closes it: a named owner, a written plan, and a date."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "title": "A short history: how we got the fistula",
+   "scenes": [
+    {
+     "id": "s04a",
+     "kicker": "Slide 4",
+     "title": "A short history: how we got the fistula",
+     "v": {
+      "t": "quote",
+      "q": "History matters here because the access was a miracle before it was a routine.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Brescia MJ, Cimino JE, Appel K, Hurwich BJ. Chronic Hemodialysis Using Venipuncture and…",
+     "say": "History matters here because the access was a miracle before it was a routine. In 1960, Belding Scribner in Seattle introduced an external shunt that let patients dialyze repeatedly instead of once — the invention that turned kidney failure from a death sentence into a chronic treatment. In 1966, Brescia, Cimino, and colleagues in New York described the arteriovenous fistula: surgically connecting an artery to a vein so the vein enlarges under arterial pressure and can be needled again and again. That operation, refined but recognizable, is still the gold standard the National Kidney Foundation's KDOQI guideline builds around. But notice what the miracle required. A vein was asked to do an artery's job. Flow that belonged to the hand was rerouted. A vessel wall was punctured hundreds of times a year. The complications we discuss tonight — steal, aneurysm, stenosis, failure to mature — are not betrayals of that design. They are the design's predictable costs, known for decades. What is not predictable, and not acceptable, is a system that creates the access with ceremony and then follows its complications by accident."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "title": "What the consent conversation usually omits",
+   "scenes": [
+    {
+     "id": "s05a",
+     "kicker": "Slide 5",
+     "title": "What the consent conversation usually omits",
+     "v": {
+      "t": "quote",
+      "q": "Informed consent that lists only the benefits of the best access is not consent.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Listen to how access creation is usually sold. A fistula is your lifeline. It lasts longer. It infects less than a catheter. All true, and all incomplete. How often does the consent conversation include the rest of the sentence? That the fistula may never mature and may need procedures to coax it along. That it can narrow, clot, balloon outward, or divert so much blood that the hand starves. That each fix — angioplasty, stent, revision, ligation — is another procedure, another ride, another day of a care partner's life. Informed consent that lists only the benefits of the best access is not consent. It is marketing with a signature line. A conservative, honest consent would say: here is what we are building, here is how it commonly fails, here is who watches for each failure, and here is the number you call at 2 a.m. If your consent conversation did not include that last sentence, tonight is how you go back and get it — in writing, after the fact if necessary, but in writing."
+    },
+    {
+     "id": "s05b",
+     "kicker": "Slide 5 · continued",
+     "title": "What the consent conversation usually omits",
+     "v": {
+      "t": "title",
+      "h": "What the consent conversation usually omits",
+      "sub": "Demand the teaching, hands-on, with return demonstration, and have it documented."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Think about what creation day actually feels like, because the system counts it as a beginning and the family experiences it as a verdict. Weeks of vein mapping, a surgical consult measured in minutes, a morning of fasting and waiting rooms, and then an arm wrapped and elevated and a new sound under the skin — the bruit, the thrill — that the patient is taught to check like a pulse of hope. Families check it at night. They check it after a nap, after a blood pressure cuff goes on the wrong arm in an emergency department, after anyone grabs that wrist. That vigilance is love, but it is also unpaid monitoring labor that the system quietly depends on while rarely training anyone to do it well. What exactly should the thrill feel like when it is healthy? What change matters — weaker, higher-pitched, present only in one spot? Who teaches the difference between a normal post-operative arm and swelling that signals trouble? If the answer is a discharge sheet and good wishes, then the most frequent examiner of the access — the patient, daily, for years — has been sent home without the training the job requires. Demand the teaching, hands-on, with return demonstration, and have it documented. An educated patient is not a courtesy. In access care, an educated patient is the surveillance system that actually shows up every day."
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "title": "Failed fistulas: maturation is not a promise",
+   "scenes": [
+    {
+     "id": "s06a",
+     "kicker": "Slide 6",
+     "title": "Failed fistulas: maturation is not a promise",
+     "v": {
+      "t": "quote",
+      "q": "\"Come back if there's a problem\" is not a maturation plan.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Dember LM, et al",
+     "say": "First complication: the fistula that never works. For a fistula to be usable, the vein must dilate and thicken — mature — enough to accept two needles and deliver adequate blood flow. In a landmark US trial published in JAMA, Dember and colleagues randomized patients receiving new fistulas and found that roughly six in ten fistulas in both study arms failed to mature sufficiently for dialysis, even though a drug reduced early clotting. Sit with that number. In a carefully run trial, with selected patients and expert centers, most new fistulas did not become usable as hoped. That does not make fistulas a bad choice; guidelines still favor them for many patients because, when they work, they tend to last and infect less. It makes the follow-up plan non-negotiable. Every new fistula needs a scheduled maturation check, a named clinician who examines it, and a pre-agreed trigger for imaging or intervention if it is not progressing. \"Come back if there's a problem\" is not a maturation plan. It is how a patient spends months with a catheter — the highest-risk access — while everyone waits for a vein that was never going to make it."
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "title": "Stenosis and thrombosis: the narrowing nobody feels — until it clots",
+   "scenes": [
+    {
+     "id": "s07a",
+     "kicker": "Slide 7",
+     "title": "Stenosis and thrombosis: the narrowing nobody feels — until it clots",
+     "v": {
+      "t": "quote",
+      "q": "Flow falls, pressures change, the thrill weakens, and one morning the access is silent: thrombosed.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Sidawy AN, et al",
+     "say": "narrowing and clotting. The vein segment near the surgical connection is prone to intimal hyperplasia — the vessel wall thickening inward, a healing response that overshoots. Flow falls, pressures change, the thrill weakens, and one morning the access is silent: thrombosed. The US guideline from the Society for Vascular Surgery and the KDOQI vascular access guideline both describe the same toolbox for rescue: angioplasty to stretch the narrowing, sometimes a stent, surgical revision, or thrombectomy to remove clot. Each rescue buys time and each carries its own recurrence, because stretching a vessel that wants to narrow often works for months, not forever. Here is the patient-first point. Recurrent stenosis is not a series of unrelated emergencies. It is a pattern, and patterns need a strategy: how many angioplasties before revision is discussed? Who tracks the interval between interventions, and who tells the patient when the access is telling us it is near the end? If nobody is counting, the patient pays for the arithmetic in missed treatments and emergency department visits."
+    },
+    {
+     "id": "s07b",
+     "kicker": "Slide 7 · continued",
+     "title": "Stenosis and thrombosis: the narrowing nobody feels — until it clots",
+     "v": {
+      "t": "title",
+      "h": "Stenosis and thrombosis: the narrowing nobody feels — until it clots",
+      "sub": "The interval between procedures is the real vital sign of an access, and shortening intervals are the access announcing its future."
+     },
+     "voice": "am_michael",
+     "src": "Sidawy AN, et al",
+     "say": "before anyone graphs it. A stenosis is found, an angioplasty is scheduled, dialysis is rearranged around it, a driver is found, sedation is given, the narrowing is stretched, and everyone exhales — for a while. Then the thrill changes again. The interval between procedures is the real vital sign of an access, and shortening intervals are the access announcing its future. Yet how many patients are ever shown that interval trend, plainly, with the implication stated: this access is consuming procedures at an accelerating rate, and here is what we propose before it fails outright? Without that conversation, each rescue feels like success and the eventual failure feels like betrayal, when in truth the trajectory was visible for months to anyone counting. Counting is a clinical act. If your team is not counting your interventions, your intervals, your infiltrations, and your symptom reports in one place, then start the count yourself and bring it to every appointment. Paper has a way of making patterns undeniable, and undeniable patterns are what finally move a system from reacting to planning."
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "title": "Steal syndrome: when the lifeline takes the hand's blood",
+   "scenes": [
+    {
+     "id": "s08a",
+     "kicker": "Slide 8",
+     "title": "Steal syndrome: when the lifeline takes the hand's blood",
+     "v": {
+      "t": "quote",
+      "q": "Third, and the heart of tonight: steal syndrome, formally dialysis access-associated steal syndrome.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Third, and the heart of tonight: steal syndrome, formally dialysis access-associated steal syndrome. The physics are simple and unforgiving. A fistula or graft is a low-resistance shortcut. Blood follows the path of least resistance, so a large share of arterial flow rushes into the vein instead of continuing down to the hand. In most patients, collateral vessels compensate and the hand is fine. In some — particularly older patients, people with diabetes or peripheral arterial disease, and those with upper-arm accesses — compensation fails. The hand is literally robbed: cold, pale or dusky, painful, weak. Symptoms often worsen during dialysis, when blood pressure falls and the machine's draw adds its demand. Reported rates vary widely across studies because definitions vary — mild symptoms are common, severe ischemia is not — and we will not insult you with a single precise percentage the literature does not support. What the literature and every guideline agree on is the direction of travel: untreated severe steal progresses from pain to numbness to tissue loss. That progression is the emergency. Not the percentage."
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "title": "Steal signs: what to watch, and what cannot wait",
+   "scenes": [
+    {
+     "id": "s09a",
+     "kicker": "Slide 9",
+     "title": "Steal signs: what to watch, and what cannot wait",
+     "v": {
+      "t": "quote",
+      "q": "Clinicians grade this severity, but you do not need a grade to act.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "So what does steal look like from the patient's chair? Early: a hand that feels cooler than the other, tingling or numbness during treatment, cramping, pain that eases when the arm is warmed or the access is compressed. Later: pain at rest, pain that wakes you at night, fingers that stay pale or turn dusky, sores on fingertips that heal slowly or not at all, weakness, a hand you stop using without deciding to. Clinicians grade this severity, but you do not need a grade to act. You need three rules. One: new hand pain, color change, or numbness on the access side is reported the same day, in person, and documented — not mentioned in passing at the next treatment. Two: fingertip sores, rest pain, or a hand that stays pale or blue is urgent, same-day surgical or vascular evaluation. Three: \"the fistula has a good thrill\" is never an answer to \"my hand is ischemic.\" A strong thrill can be the problem, not the reassurance. Care partners: photograph the hand next to the other hand, with the date. A dated photo ends arguments that memory loses."
+    },
+    {
+     "id": "s09b",
+     "kicker": "Slide 9 · continued",
+     "title": "Steal signs: what to watch, and what cannot wait",
+     "v": {
+      "t": "title",
+      "h": "Steal signs: what to watch, and what cannot wait",
+      "sub": "A word on diagnosis, because steal is where vague reassurance does the most damage."
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "A word on diagnosis, because steal is where vague reassurance does the most damage. The evaluation should be structured: a history that asks when symptoms occur relative to dialysis, an examination of both hands, pulse and capillary refill assessment, and, where indicated, noninvasive vascular testing such as finger pressures or duplex ultrasound, with angiography when an intervention is being planned. Compressing the access and watching the hand improve — the classic bedside clue — tells a story no one should wave away. What matters for tonight is not memorizing the test menu. It is insisting that symptoms produce a workup with findings recorded, rather than an opinion delivered from the doorway. Diabetes and peripheral arterial disease raise the risk, which means the patients least able to compensate are the ones whose complaints most deserve objective testing, not the ones whose symptoms get attributed to their other conditions and filed away. Attribution is not evaluation. If the chart says \"hand pain, likely neuropathy\" without a vascular examination, that sentence is a guess wearing a lab coat, and you are entitled to ask what testing supports it."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "title": "Fixing steal: the options, and the trade-offs nobody lays out",
+   "scenes": [
+    {
+     "id": "s10a",
+     "kicker": "Slide 10",
+     "title": "Fixing steal: the options, and the trade-offs nobody lays out",
+     "v": {
+      "t": "quote",
+      "q": "At the mild end: watchful waiting with documented examinations, warming, and treating contributing factors.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "When steal is confirmed, the options form a ladder, and patients deserve to see the whole ladder before anyone climbs it. At the mild end: watchful waiting with documented examinations, warming, and treating contributing factors. Then flow-reduction procedures — banding or plication — that narrow the access to send more blood to the hand, accepting some risk to the access itself. Then the operation with the ungainly name and the good track record: DRIL, distal revascularization with interval ligation, which builds a bypass to restore hand flow while keeping the access. There are related variants for grafts and for specific anatomies. And at the far end, when the hand cannot be saved with the access in place, ligation: tying off the lifeline to save the hand, and returning to a catheter while a new plan is made. Every rung trades access against hand. That is a values decision as much as a technical one, and it belongs in a conversation where the patient hears the trade-off in plain English — not in a procedure note written afterward. Ask which rung is proposed, why, what happens if it fails, and who decides the next step. In writing."
+    },
+    {
+     "id": "s10b",
+     "kicker": "Slide 10 · continued",
+     "title": "Fixing steal: the options, and the trade-offs nobody lays out",
+     "v": {
+      "t": "title",
+      "h": "Fixing steal: the options, and the trade-offs nobody lays out",
+      "sub": "Urgency is real in severe ischemia; manufactured hurry is not."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Consider the trade-off conversation as it too often happens: in a hallway, in ninety seconds, with the patient still groggy or the family member who drives not yet arrived. \"We may need to tie it off\" lands like a threat instead of a plan. A humane system would schedule that conversation, include the care partner, lay out the ladder with drawings, state the risk to the hand in plain words, state the risk to the access with equal honesty, and give the family a night to think when the situation allows a night. Hands are livelihoods and identities — the hand that buttons, types, holds a grandchild, plays an instrument. Accesses are lifelines. Choosing between them, or balancing them, is among the most consequential decisions in kidney care, and it deserves the same deliberateness as choosing a transplant center. If you are facing that decision, ask for the consult notes, the imaging, and a second vascular opinion if time permits. Urgency is real in severe ischemia; manufactured hurry is not. Learn to tell them apart, and insist the team do the same, out loud, in your presence."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "title": "Aneurysms: the bulge that grows by being used",
+   "scenes": [
+    {
+     "id": "s11a",
+     "kicker": "Slide 11",
+     "title": "Aneurysms: the bulge that grows by being used",
+     "v": {
+      "t": "quote",
+      "q": "Not every bulge is dangerous, and size alone is not the whole story.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "say": "Fourth: aneurysms. A true aneurysm in a fistula is a segment of vein wall that has dilated under years of arterial pressure and repeated needling — often exactly where the needles go in, because that is where the wall is weakest. The National Institute of Diabetes and Digestive and Kidney Diseases and the National Kidney Foundation both list aneurysm among the recognized long-term access complications patients should know by name. Not every bulge is dangerous, and size alone is not the whole story. What raises the stakes is change: rapid growth, thinning or shiny skin over the bulge, skin that breaks down, pain, or a segment so enlarged that cannulation sites run out and staff needle the same weakened spot because there is nowhere else. That last pattern deserves emphasis. When an access is used the same way in the same place for years, the unit's habit becomes the vessel's injury. Rotating needle sites — the rope-ladder technique — exists precisely to spread that injury out. If your access is needled in one spot because it is easy, that is not convenience. That is a complication being scheduled."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "title": "Pseudoaneurysms and bleeding: the wall that is not a wall",
+   "scenes": [
+    {
+     "id": "s12a",
+     "kicker": "Slide 12",
+     "title": "Pseudoaneurysms and bleeding: the wall that is not a wall",
+     "v": {
+      "t": "quote",
+      "q": "In a true aneurysm, the vessel wall stretches but remains a wall.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "A pseudoaneurysm is worse, and the difference matters. In a true aneurysm, the vessel wall stretches but remains a wall. In a pseudoaneurysm, blood has leaked through a hole — often a needle hole that did not seal, especially in grafts — and is contained only by surrounding tissue and clot. It can expand, it can infect, and it can rupture. Now add the scene nobody plans for: a patient at home, hours after treatment, when the scab over a needle site gives way and arterial-pressure blood comes in a stream. Every access patient and care partner should know the drill before they need it. Direct pressure, firm, with clean gauze or cloth. Arm raised. Do not peek every thirty seconds; pressure needs uninterrupted minutes. And call emergency services for bleeding that does not stop, because a fistula bleeds at arterial speed. Ask your unit, this week, whether you have been taught this and whether it is documented in your record. If the answer is no, that is not your failure. That is a training gap with your name on the risk."
+    },
+    {
+     "id": "s12b",
+     "kicker": "Slide 12 · continued",
+     "title": "Pseudoaneurysms and bleeding: the wall that is not a wall",
+     "v": {
+      "t": "title",
+      "h": "Pseudoaneurysms and bleeding: the wall that is not a wall",
+      "sub": "Pressure is direct and uninterrupted; lifting the gauze to check restarts the clock."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Picture the home bleeding drill as it should be taught, because imagination at 2 a.m. is a poor instructor. The kit is simple: clean gauze, a firm surface to press against, a phone within reach, and a household that has rehearsed who presses, who calls, and who unlocks the door for responders. Pressure is direct and uninterrupted; lifting the gauze to check restarts the clock. The arm stays raised. Blood loss from an access can be fast enough to cause lightheadedness, which is why the call for help happens early, not after ten minutes of solitary heroism. Care partners should hear this plainly tonight: you are not expected to be calm, you are expected to have a rehearsed sequence, and rehearsal is the unit's job to offer before the emergency, not yours to invent during it. Ask for that training at the next treatment, practice the hand placement on the actual access with staff watching, and write the steps on the refrigerator. A refrigerator door has saved more families than a patient portal ever will, because it works at 2 a.m. without a password."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "title": "The rest of the map: infection, heart strain, nerve injury",
+   "scenes": [
+    {
+     "id": "s13a",
+     "kicker": "Slide 13",
+     "title": "The rest of the map: infection, heart strain, nerve injury",
+     "v": {
+      "t": "quote",
+      "q": "The map is the argument: this many failure modes require a watcher, by name.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Centers for Disease Control and Prevention",
+     "say": "Access complications do not stop at the three in tonight's title, and a complete map keeps families from being blindsided. Infection: any access can infect, catheters most readily, grafts more than fistulas, and an infected access can seed the bloodstream — which is why the Centers for Disease Control and Prevention runs a dedicated dialysis safety program and why redness, warmth, drainage, or fever around an access is a same-day report, never a wait-and-see. Heart strain: a high-flow fistula returns extra blood to the heart every minute of every day, and in a vulnerable heart that workload can contribute to high-output heart failure — breathlessness and swelling that get blamed on fluid alone while the access flow goes unmeasured. Nerve injury: surgery and swelling near the access can injure nerves, leaving numbness or weakness that patients are told to live with without ever being told its name. None of these is rare enough to omit from consent, and none is followed well by a system with no named owner. The map is the argument: this many failure modes require a watcher, by name."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "title": "Cannulation: the unit's hands, the patient's vessel",
+   "scenes": [
+    {
+     "id": "s14a",
+     "kicker": "Slide 14",
+     "title": "Cannulation: the unit's hands, the patient's vessel",
+     "v": {
+      "t": "quote",
+      "q": "Patients feel the difference in their skin before anyone charts it.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Now the part of the story that happens in the chair, three times a week. The best access in the world can be ruined by needling: infiltrations that blow out the vein, hematomas that compress it, the same site punctured until the wall gives way, needles placed by whoever is available rather than whoever is skilled with that access. KDOQI's guideline treats cannulation as a clinical skill with technique choices — rope-ladder rotation, buttonhole where appropriate, ultrasound guidance for difficult accesses — not as a task anyone can pick up. Patients feel the difference in their skin before anyone charts it. So here is a conservative, reasonable demand: know who is allowed to needle your access, ask what the plan is after a bad stick, and expect infiltrations to be documented and reviewed, not absorbed as routine. A care partner who keeps a simple log — date, who cannulated, any infiltration, how the hand felt — is not being difficult. That log is the longitudinal record the system itself so often fails to keep, and it changes conversations from impressions to evidence."
+    },
+    {
+     "id": "s14b",
+     "kicker": "Slide 14 · continued",
+     "title": "Cannulation: the unit's hands, the patient's vessel",
+     "v": {
+      "t": "title",
+      "h": "Cannulation: the unit's hands, the patient's vessel",
+      "sub": "\"Difficult stick.\" \"Fragile veins.\" \"Patient moved.\" Sometimes those phrases are true."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Listen, too, for the language that hides cannulation injury. \"Difficult stick.\" \"Fragile veins.\" \"Patient moved.\" Sometimes those phrases are true. Sometimes they are the chart's way of billing the patient's body for the unit's staffing. A conservative reading of the evidence treats repeated infiltration as a signal to change something: the cannulator, the technique, the needle gauge or length, the use of ultrasound, the assessment of whether the access itself has narrowed or deepened. If nothing changes after the third bad stick except the patient's dread, then the system has chosen the one variable it can ignore — the person in the chair. Patients are allowed to say, calmly and in writing, that they want a cannulation plan: who sticks, what technique, what happens after an infiltration, and how the plan is reviewed. That is not micromanagement. That is a patient protecting the vessel their life runs through, with the same seriousness a surgeon would protect an operative field."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "title": "Surveillance: watching on purpose, not by accident",
+   "scenes": [
+    {
+     "id": "s15a",
+     "kicker": "Slide 15",
+     "title": "Surveillance: watching on purpose, not by accident",
+     "v": {
+      "t": "quote",
+      "q": "The scandal is not that medicine lacks a perfect surveillance test.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "How should an access be watched? Honestly, because this is where guidelines require nuance. The KDOQI vascular access guideline emphasizes regular clinical monitoring — looking, feeling the thrill, listening, examining the hand, asking about symptoms — as the foundation, and it is cautious about routine pre-emptive procedures driven by measurements alone, because fixing every narrowing found on a scan has not reliably extended access life. Ultrasound and flow measurements have real roles, especially when the examination changes or maturation stalls. The scandal is not that medicine lacks a perfect surveillance test. The scandal is when neither happens: no documented examination, no symptom questions, no flow trend, nothing — until the access clots or the hand declares an emergency. Watching on purpose means a scheduled examination by a named clinician, findings written down, compared with last time, and a threshold agreed in advance for when a change triggers imaging or referral. Ask your team which of those four elements exists for your access today. Most patients discover the honest answer is: the chair, the needles, and hope."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "title": "The responsibility gap, drawn plainly",
+   "scenes": [
+    {
+     "id": "s16a",
+     "kicker": "Slide 16",
+     "title": "The responsibility gap, drawn plainly",
+     "v": {
+      "t": "quote",
+      "q": "The nephrologist prescribes dialysis and is nominally responsible for the access plan.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Draw the org chart the patient actually lives in. The surgeon creates and revises. The interventionalist angioplasties and stents. The nephrologist prescribes dialysis and is nominally responsible for the access plan. The unit cannulates and observes. The hospital treats the emergency. Five parties, five partial views, and — here is the design flaw — no single named owner of the access over time, whose job is the whole story: maturation, function, complications, and the endgame when this access fails. Referrals become messages in bottles. Records do not travel. The access center sees a stenosis; nobody sees the pattern of four stenoses in eight months plus a cooling hand plus a growing bulge, because nobody's job is the pattern. Families become the integration layer, carrying printouts between offices, repeating the history to strangers. Marie Parke's years as Jeff's care partner through three transplants taught this Foundation what that unpaid integration work costs. A system that requires a Marie to function, and then does not even give her a named person to call, is not a care team. It is a relay race where the baton is the patient."
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "title": "What federal rules already require",
+   "scenes": [
+    {
+     "id": "s17a",
+     "kicker": "Slide 17",
+     "title": "What federal rules already require",
+     "v": {
+      "t": "quote",
+      "q": "Patients do not need to become regulators.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Centers for Medicare & Medicaid Services",
+     "say": "Here is the good news buried in regulation: the rules already say much of what we are demanding. Medicare's Conditions for Coverage for ESRD facilities, at 42 CFR Part 494, require an interdisciplinary team assessment and a plan of care for every patient, and they require facilities to run a quality assessment and performance improvement program — QAPI — that tracks problems and fixes them. Vascular access is not an afterthought in that framework; access type and complications are core quality territory, and the federal ESRD program has measured access outcomes for years. So when a unit cannot tell you who owns your access plan, when complications are not tracked as patterns, when your reported hand symptoms vanish into a chart nobody reviews — that is not merely disappointing. It is arguably out of step with the conditions under which the facility is paid by Medicare. Patients do not need to become regulators. They need one sentence, delivered calmly and in writing: please show me my access plan of care and who is responsible for it. Watch how much movement that sentence creates."
+    },
+    {
+     "id": "s17b",
+     "kicker": "Slide 17 · continued",
+     "title": "What federal rules already require",
+     "v": {
+      "t": "title",
+      "h": "What federal rules already require",
+      "sub": "Facilities respond to documented quality signals; that is what QAPI programs are for."
+     },
+     "voice": "af_heart",
+     "src": "Centers for Medicare & Medicaid Services",
+     "say": "Regulation deserves one more minute, because families often believe complaining is futile and the structure says otherwise. The ESRD Networks, funded by Medicare, exist in part to receive patient concerns and to work with facilities on quality; grievance routes are a designed feature of the program, not an act of rebellion. State survey agencies inspect against the Conditions for Coverage. The plan of care and interdisciplinary assessment requirements mean your access should appear, by name and status, in documents you may request and read. None of this guarantees a perfect outcome. All of it refutes the shrug. When a family moves from verbal complaint to dated, written, record-backed concern — copied to the right oversight body — the conversation changes because the audience changes. Facilities respond to documented quality signals; that is what QAPI programs are for. Your log, your photographs, and your written questions are not just personal armor. Properly submitted, they become the quality data the system claims to want, in the one form it cannot misplace: writing, with dates, from the person who was actually there."
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "title": "The burden nobody charts: procedures, rides, and dread",
+   "scenes": [
+    {
+     "id": "s18a",
+     "kicker": "Slide 18",
+     "title": "The burden nobody charts: procedures, rides, and dread",
+     "v": {
+      "t": "quote",
+      "q": "A plan that is clinically reasonable and humanly impossible is not a plan.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Count what an access complication actually costs a family, because the chart never does. Each intervention is a ride arranged, a care partner's workday rearranged, fasting, sedation, a recovery, a missed or shortened treatment, a catheter bridge with its own infection risk while the access heals. Repeated procedures teach dread: the patient who has been stuck badly starts flinching before the needle appears, and staff call it anxiety instead of memory. Body image carries its own weight — the bulging, scarred arm hidden under long sleeves in July, the hand that no longer opens jars. The United States Renal Data System counts treatments, hospitalizations, and deaths with great precision. It does not count the Tuesday afternoons. That is not an argument against data; it is an argument that the patient's ledger is real even when the system's ledger ignores it. When you weigh one more angioplasty against a revision or a new access, insist the burden be part of the discussion — your burden, itemized, out loud. A plan that is clinically reasonable and humanly impossible is not a plan. It is a prescription for quiet nonadherence and louder blame."
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "title": "Protecting the next access before you need it",
+   "scenes": [
+    {
+     "id": "s19a",
+     "kicker": "Slide 19",
+     "title": "Protecting the next access before you need it",
+     "v": {
+      "t": "quote",
+      "q": "Every access is finite, so tonight includes the future tense.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Every access is finite, so tonight includes the future tense. Veins are a non-renewable resource in kidney disease. KDOQI's guidance on vein preservation is blunt in spirit: protect the arm veins of patients who may need a fistula, avoid unnecessary PICC lines and subclavian catheters that can scar central veins, and think about the next access while the current one still works. Yet patients still receive PICCs in hospital stays where nobody checks the kidney history, and still learn afterward that a vessel they needed was spent by a team treating something else. The defense is unglamorous and effective: a wallet card and a chart flag that say kidney patient — preserve arm veins, no PICC without nephrology approval — plus a care partner willing to say it out loud in an emergency department. And when an access is failing by pattern, the next-access conversation belongs months early, while choices exist, not in the crisis week when a catheter becomes the default. Planning ahead is not pessimism. In access care, planning ahead is the entire difference between a strategy and a scramble."
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "title": "Questions to demand in writing",
+   "scenes": [
+    {
+     "id": "s20a",
+     "kicker": "Slide 20",
+     "title": "Questions to demand in writing",
+     "v": {
+      "t": "quote",
+      "q": "Written questions get written answers, and written answers create accountability that hallway reassurance never will.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Now the slide to photograph. These are the questions to put in writing — to the unit, the nephrologist, and the surgeon — and to keep the answers with your records. Who, by name, owns my access plan? When was my access last examined, what was found, and when is the next scheduled examination? What symptoms should trigger a same-day call, and what number reaches a human after hours? If my hand is cold, numb, or painful, what is the evaluation pathway and how fast does it happen? How many interventions has this access had, at what intervals, and at what point do we discuss revision or a new access instead of another angioplasty? Is there an aneurysm or pseudoaneurysm, how is it being measured, and what change triggers surgery? Who is permitted to cannulate my access, and how are infiltrations documented and reviewed? And finally: what is my next-access plan, and which veins are we protecting for it? Written questions get written answers, and written answers create accountability that hallway reassurance never will."
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "title": "Escalation: when the answer is a shrug",
+   "scenes": [
+    {
+     "id": "s21a",
+     "kicker": "Slide 21",
+     "title": "Escalation: when the answer is a shrug",
+     "v": {
+      "t": "quote",
+      "q": "Throughout, request your records: access procedure reports, cannulation and infiltration notes, examination findings.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "What if you ask, and the system shrugs? Escalate in order, and keep paper at every step. First, the unit's nurse manager and your nephrologist, in writing, with dates and symptoms. Second, the facility administrator, citing your plan of care and asking how the concern is being tracked in the facility's quality program. Third, your ESRD Network — the federally funded regional body that takes patient grievances about dialysis care seriously and can intervene with facilities. Fourth, your state survey agency, which inspects facilities against those same Medicare Conditions for Coverage. Throughout, request your records: access procedure reports, cannulation and infiltration notes, examination findings. Records turn \"we were never told\" into a checkable claim. And if the hand is threatened — rest pain, sores, color change that does not resolve — skip the ladder and seek urgent vascular evaluation the same day, emergency care if necessary. Escalation is not hostility. It is the patient using the accountability structure that already exists, because the alternative — silent endurance — has a complication rate of its own, and it is not low."
+    },
+    {
+     "id": "s21b",
+     "kicker": "Slide 21 · continued",
+     "title": "Escalation: when the answer is a shrug",
+     "v": {
+      "t": "title",
+      "h": "Escalation: when the answer is a shrug",
+      "sub": "You are the ones who notice the hand first."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "And a final word for the care partners in the room tonight, because this Foundation refuses to treat you as furniture in someone else's treatment. You are the ones who notice the hand first. You drive to the access center, you hold the gauze, you keep the log nobody asked you to keep, you repeat the history to the fourth new clinician this year. That work is skilled, consequential, and almost entirely unrecognized in the chart — yet the whole follow-up system silently runs on it. So tonight's demands include you: be named in the plan of care as the contact who reports symptoms, be taught the bleeding drill and the steal signs directly, not through the patient, and be given the after-hours number in your own phone. If a team will not recognize the care partner as part of the surveillance system, it is not running a surveillance system. It is running on your vigilance and calling it theirs. Marie Parke's example stands at the center of this Foundation precisely because Jeff's survival ran through her attention. The least the system can do is write that attention into the plan, train it, and answer when it calls."
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "title": "Your action plan for this week",
+   "scenes": [
+    {
+     "id": "s22a",
+     "kicker": "Slide 22",
+     "title": "Your action plan for this week",
+     "v": {
+      "t": "quote",
+      "q": "Your action plan arrives by email tonight, but here is its spine.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Your action plan arrives by email tonight, but here is its spine. This week: examine both hands side by side and note temperature, color, sensation, and any sores; photograph them with the date. Look at the access itself for growth, skin thinning, redness, or drainage, and write down what you see. Ask the unit who owns your access plan and when it was last examined, and get the after-hours number. Confirm you have been taught bleeding first aid — firm pressure, arm raised, emergency call if it does not stop — and that gauze lives where you can reach it. Start the log: cannulation, infiltrations, hand symptoms, interventions. Put the written questions from tonight to your team and calendar the follow-up if answers do not come. None of this requires permission. All of it converts you from the person complications happen to, into the person whose records make complications impossible to ignore. That conversion — from object of the system to witness with documents — is the whole philosophy of this Foundation in one habit."
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "title": "Questions from the audience",
+   "scenes": [
+    {
+     "id": "s23a",
+     "kicker": "Slide 23",
+     "title": "Questions from the audience",
+     "v": {
+      "t": "quote",
+      "q": "Anything urgent gets urgent in-person care first, and tonight's material second.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "We will take your questions now. If you are living with a cold hand, a growing bulge, a fistula that never matured, or a team that cannot tell you who is in charge of your access, you are in the right room, and your question is probably the one three other families came to ask. While questions come in, remember the boundary from the start of the hour: we can explain, we can equip, we cannot examine your arm through a screen. Anything urgent gets urgent in-person care first, and tonight's material second. With that, let's hear from you."
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "title": "Closing",
+   "scenes": [
+    {
+     "id": "s24a",
+     "kicker": "Slide 24",
+     "title": "Closing",
+     "v": {
+      "t": "quote",
+      "q": "Everyone touches the access; almost nobody owns what happens to it next.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Close with the sentence we opened with, now earned. Everyone touches the access; almost nobody owns what happens to it next. That is not a law of nature. It is a habit of a system, and habits change when patients arrive with names, dates, photographs, logs, and written questions that require written answers. Steal syndrome, aneurysms, and failed fistulas are medical problems with real treatments. The follow-up gap is an organizational problem with a real fix: a named owner, a scheduled examination, an agreed trigger, and a plan for the next access before the crisis. Demand those four things, kindly and relentlessly, and you will have done more for your arm than any single procedure can."
+    },
+    {
+     "id": "s24b",
+     "kicker": "Slide 24 · continued",
+     "title": "Closing",
+     "v": {
+      "t": "title",
+      "h": "Closing",
+      "sub": "The Cold Window meets Tuesdays and Thursdays, eight to nine Eastern, free, always."
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "The Cold Window meets Tuesdays and Thursdays, eight to nine Eastern, free, always. Register and bring another family at coldischemia.foundation/webinar, and find the Foundation at coldischemia.foundation. Your action plan and sources are on their way by email. If tonight helped and you want a deeper tool for planning ahead, The Kidney Clock is available from the Foundation — no pressure, tonight or ever; the education is free and stays free. Thank you for spending the hour with us. Protect the hand. Protect the veins. Get it in writing. Good night."
+    }
+   ]
+  },
+  {
+   "id": "cqa",
+   "title": "Your questions, answered",
+   "scenes": [
+    {
+     "id": "qaa",
+     "kicker": "Questions",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Use the Ask a question button at any time"
+     },
+     "voice": "af_heart",
+     "src": "Centers for Medicare & Medicaid Services",
+     "say": "Now, your questions. Use the Ask a question button on your screen at any time; every question goes to the Foundation, and you will get an answer by email. While you type, here are the questions people ask most often about tonight’s topic."
+    },
+    {
+     "id": "qab",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Do not accept \"that's normal\" without an examination recorded in the chart."
+     },
+     "voice": "am_michael",
+     "src": "Centers for Medicare & Medicaid Services",
+     "say": "is quiet. Keep answers educational; redirect urgent symptoms to same-day in-person care. My hand gets cold and tingly only during dialysis. Is that steal? It can be an early form: blood pressure falls during treatment and the access draws flow, so symptoms that appear in the chair and ease afterward fit the pattern. It can also have other causes, which is why it needs a documented examination — hand temperature, color, pulses, sensation — ideally compared during and after treatment, plus a referral pathway if it persists or worsens. Report it in writing, with dates, and ask what finding would trigger vascular referral. Do not accept \"that's normal\" without an examination recorded in the chart."
+    },
+    {
+     "id": "qac",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Also ask about needle-site rotation, because repeatedly needling the bulge accelerates the problem."
+     },
+     "voice": "am_michael",
+     "src": "Centers for Medicare & Medicaid Services",
+     "say": "The bulge on my fistula keeps growing but doesn't hurt. Should I worry? Growth deserves measurement, not panic and not dismissal. Ask whether it is a true aneurysm or a pseudoaneurysm, how large it is, whether the skin over it is thinning, and how often it will be re-measured. Rapid growth, skin breakdown, pain, or running out of cannulation sites are triggers for surgical review. Also ask about needle-site rotation, because repeatedly needling the bulge accelerates the problem. My fistula never matured and I've had a catheter for months. What now? Ask for the maturation record: when it was examined, what imaging showed, whether a narrowing or competing vein was found, and what intervention was offered or why none was. Roughly six in ten new fistulas failed to mature in a major US trial, so this is common — but common is not the same as acceptable to leave unplanned. You are entitled to a dated plan: salvage attempt, new access creation, or a deliberate decision, with catheter-risk reduction in the meantime."
+    },
+    {
+     "id": "qad",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Request the procedure reports and keep your own tally."
+     },
+     "voice": "am_michael",
+     "src": "Centers for Medicare & Medicaid Services",
+     "say": "How many angioplasties is too many? There is no universal number, which is exactly why the pattern must be tracked. Ask how many interventions this access has had, the interval between them, and whether shortening intervals have triggered a revision or new-access discussion. A team that cannot state the count and the intervals is not managing the access; it is reacting to it. Request the procedure reports and keep your own tally. Who do I call at night if the access bleeds or my hand turns pale? That answer should exist before you need it: a named after-hours number from your unit or nephrology practice, plus bleeding first aid — firm direct pressure, arm raised, emergency services if bleeding does not stop. A hand that stays pale, blue, or severely painful is an emergency-department problem the same night. If your team has never given you this pathway, put the request in writing this week and keep the reply."
+    },
+    {
+     "id": "qae",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Frame it around the record: dates, infiltrations, outcomes."
+     },
+     "voice": "am_michael",
+     "src": "Centers for Medicare & Medicaid Services",
+     "say": "Can I refuse to let a particular staff member needle my access? You can raise cannulation concerns with the nurse manager and ask how competency for your access is assigned and documented, especially after infiltrations. Frame it around the record: dates, infiltrations, outcomes. Facilities must maintain a plan of care and a quality program under Medicare's Conditions for Coverage, and repeated cannulation injury is a quality issue, not a personality conflict. Keep the log; it makes the conversation factual. Does a bigger fistula flow mean better dialysis — so should I want maximum flow? No. Adequate flow for dialysis is the goal; excessive flow is what drives steal and can strain the heart. If you have hand symptoms or breathlessness, asking whether access flow has been measured and what range your team targets is a legitimate, guideline-consistent question. More is not better in a system where the hand and the heart pay for the surplus."
+    },
+    {
+     "id": "qaf",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Keep copies outside the portal as well as in it."
+     },
+     "voice": "am_michael",
+     "src": "Centers for Medicare & Medicaid Services",
+     "say": "What records should I keep at home? Access creation and revision operative reports, every intervention report, examination findings, your cannulation and symptom log, dated hand photographs, the written questions you sent and the answers you received, and your next-access and vein-preservation plan. Keep copies outside the portal as well as in it. When teams change — and they change — your file is the only continuous record of your arm.",
+     "offer": true
+    }
+   ]
+  }
+ ],
+ "offer": {
+  "enabled": true,
+  "href": "https://payhip.com/b/c3HCL"
+ }
+}

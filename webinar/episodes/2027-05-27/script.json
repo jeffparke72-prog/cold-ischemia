@@ -1,0 +1,582 @@
+{
+ "title": "Desensitization: Who Gets Offered a Way Through",
+ "subtitle": "Highly sensitized patients, desensitization protocols offered at few centers, and who pays for the chance to match at all.",
+ "voice": "af_heart",
+ "date": "2027-05-27",
+ "package": "2027-05-27-desensitization",
+ "learn": [
+  [
+   "The pattern, in one life",
+   ""
+  ],
+  [
+   "How a person becomes sensitized",
+   ""
+  ],
+  [
+   "cPRA: the number that governs your wait",
+   ""
+  ],
+  [
+   "The match-run math nobody shows you",
+   ""
+  ],
+  [
+   "Who the highly sensitized are",
+   ""
+  ],
+  [
+   "What allocation gives: the sliding scale",
+   ""
+  ]
+ ],
+ "actionPlan": "Attendee Action Plan — Desensitization: Who Gets Offered a Way Through\n\nThe Cold Window · Thursday, May 27, 2027 · 8:00–9:00 PM Eastern\nCold Ischemia Foundation · Free webinar, Tuesdays/Thursdays 8–9 PM Eastern\nRegister: https://www.coldischemia.foundation/webinar\n\n*Emailed to attendees at the end of the session. Bring this page — and\nyour care partner — to your next transplant appointment. Put every\nrequest in writing and keep every answer.*\n\nThis week: seven steps from managed to evaluated\n\n1. Know your exact number. Ask for your cPRA to the decimal place\n   (99.5% and 99.95% are both called \"100%\" but imply very different\n   compatible-donor pools), your unacceptable-antigen list, and your\n   center's MFI threshold for listing antigens as unacceptable.\n2. Ask whether your center desensitizes. Living donor, deceased\n   donor, or both? Request its written criteria and its own rejection,\n   graft-loss, and patient-survival outcomes for sensitized recipients.\n3. If it doesn't, get a documented referral. Not a suggestion to\n   \"look into it\" — a named center that performs desensitization, with\n   your HLA records sent.\n4. Enter paired donation in parallel. If you have a willing but\n   incompatible living donor, confirm exchange enrollment and ask for\n   your realistic match probability (candidates at PRA 98+ were 83% less\n   likely to match in the National Kidney Registry study).\n5. Start the coverage determination now. IVIG/rituximab use in\n   desensitization is off-label and Medicare coverage runs through\n   non-uniform local determinations. Get prior authorization and the\n   appeal route in writing before a donor offer forces the question.\n6. Check imlifidase status by date. At research time a federal\n   decision was expected December 19, 2026. Verify current approval,\n   label criteria, center adoption, and coverage — and ask about trials\n   if it is unavailable to you.\n7. Schedule an antibody re-review. Sensitization changes over time.\n   Ask when your profile was last reviewed and whether weaker\n   specificities could be delisted under a monitored protocol.\n\nNumbers to carry into the room\n\n- ~3,000 match runs for a 95% chance of one acceptable donor at\n  cPRA 99.9% (Clin J Am Soc Nephrol 2016).\n- 80.6% vs 30.5% eight-year survival: desensitization +\n  incompatible living-donor transplant vs remaining on dialysis\n  (Montgomery et al., NEJM 2011; replicated across 22 US centers).\n- eGFR 51.5 vs 19.3 at 12 months, imlifidase vs control, in\n  cPRA ≥99.9% patients (ConfIdeS Phase 3 topline, Sept 2025).\n\nIf you are refused\n\nAsk which sentence you are hearing: \"your antibodies are too strong for\nany protocol,\" \"our program does not do this,\" or \"your coverage will\nnot pay.\" Each has a different remedy — another protocol, another\ncenter, or an appeal. Get the reason in writing.\n\n*Sources for every claim: see sources.md, emailed with this plan.\nThis plan is education, not medical advice for your individual case.*",
+ "planUrl": "webinar/episodes/2027-05-27/plan.html",
+ "sourcesUrl": "webinar/episodes/2027-05-27/sources.html",
+ "chapters": [
+  {
+   "id": "c01",
+   "title": "Desensitization: Who Gets Offered a Way Through",
+   "scenes": [
+    {
+     "id": "s01a",
+     "kicker": "Slide 1",
+     "title": "Desensitization: Who Gets Offered a Way Through",
+     "v": {
+      "t": "title",
+      "h": "Desensitization",
+      "sub": "Who Gets Offered a Way Through · Thursday, May 27, 2027 · 8 PM Eastern"
+     },
+     "voice": "af_heart",
+     "src": "Montgomery et al., N Engl J Med 2011 — https://pubmed.ncbi.nlm.nih.gov/21793744/*",
+     "say": "Good evening, and welcome to The Cold Window. Tonight's session is \"Desensitization: Who Gets Offered a Way Through.\" Some patients wait for a kidney because kidneys are scarce. Highly sensitized patients wait for a second reason, on top of scarcity: their own immune system has learned to recognize almost every donor as foreign, and it stands ready to attack. For them, the question is not only when an organ will be offered. It is whether any organ can safely be accepted at all — and whether anyone will offer them a medical way through that barrier. Desensitization is that way through: treatments that lower, remove, or temporarily disable the antibodies that make a transplant impossible. It exists. It has saved lives, and the evidence for it is older and stronger than many patients are ever told. But it is offered at some centers and not others, to some patients and not others, under criteria that are rarely published and almost never explained to the person whose life depends on them. Tonight we follow the evidence in order: what sensitization is, how the allocation system tries — and partly fails — to compensate for it, what desensitization actually involves, what the newest drug data show, who gets offered any of it, and who pays for the chance to match at all. Bring a notebook. By the end of the hour you will know the exact questions that separate a real evaluation from a polite dismissal."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "title": "How tonight works",
+   "scenes": [
+    {
+     "id": "s02a",
+     "kicker": "Slide 2",
+     "title": "How tonight works",
+     "v": {
+      "t": "checklist",
+      "items": [
+       "The pattern, in one life",
+       "The match-run math nobody shows you",
+       "Where priority runs out",
+       "The survival evidence: waiting is not the safe option",
+       "The ConfIdeS trial: results in the hardest group",
+       "Who pays for the chance to match"
+      ]
+     },
+     "voice": "af_heart",
+     "src": "OPTN/UNOS candidate Q&A on kidney allocation — https://UNOS.org/wp-content/uploads/Brochure-103-Kidney-allocation.pdf*",
+     "say": "Here is how the hour runs. First, the biology in plain language: what antibodies are, how a person becomes sensitized, and what the number called cPRA really means — including the decimal places that quietly decide who gets transplanted and who does not. Second, the system: the priority points the national allocation system awards for sensitization, where those points work, and where the math still leaves the hardest-to-match patients behind. Third, the treatments: the classic desensitization protocols built on plasma exchange and immune globulin, the survival evidence behind them, their real risks, and the newer enzyme therapy, imlifidase, that can clear antibodies within hours — with an honest account of where its federal approval stood when this session was researched, and a warning to check its current status. Fourth, the gatekeeping: why the same patient can be told \"impossible\" at one center and \"we do this every month\" at another, how coverage decisions shape who is offered treatment, and what that means for women and for people waiting for a second or third transplant. We will be direct, and we will be fair. Desensitization is not magic and it is not for everyone; tonight says so plainly. Sources appear on every slide, and the full list goes out with your action plan by email at the end. Questions go in writing in the chat; we take them near the end."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "title": "The pattern, in one life",
+   "scenes": [
+    {
+     "id": "s03a",
+     "kicker": "Slide 3",
+     "title": "The pattern, in one life",
+     "v": {
+      "t": "quote",
+      "q": "Her cPRA — we will define it properly in a few minutes — is 99.9 percent.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Approach to the Highly Sensitized Kidney Transplant Candidate, Clin J Am Soc Nephrol 2016 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4822662/*",
+     "say": "Consider a composite patient — not one person's chart, but a pattern patients describe again and again. She received her first kidney in her thirties. It worked for eleven years, and then it failed, the way transplanted kidneys eventually can. She went back on dialysis and back on the list, and that is when she learned the sentence nobody had said out loud during those eleven good years: the transplant itself had sensitized her. Her immune system now carries antibodies against the tissue types of nearly every donor in the country. Her cPRA — we will define it properly in a few minutes — is 99.9 percent. In plain terms, roughly one donor in a thousand might be compatible, before blood type and geography narrow the field further. Years pass. The phone does not ring. At her center she is told to keep waiting, that the system gives her priority, that something will come. Nobody mentions desensitization. Nobody mentions paired donation. Nobody tells her that other centers run protocols for exactly her situation, or that a clinical trial enrolled patients with her exact number. She is not refused treatment. She is simply never offered the conversation. That distinction — between being evaluated and being managed — is tonight's subject. A way through exists for some patients. The scandal is not that it is imperfect. The scandal is that who gets offered it depends so heavily on where they happen to be listed, and on whether they know enough to ask."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "title": "How a person becomes sensitized",
+   "scenes": [
+    {
+     "id": "s04a",
+     "kicker": "Slide 4",
+     "title": "How a person becomes sensitized",
+     "v": {
+      "t": "quote",
+      "q": "Notice what is not on that list: anything the patient did wrong.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Sensitizing events and HLA alloimmunization — https://pubmed.ncbi.nlm.nih.gov:443/26036480/*",
+     "say": "Start with the biology, because the vocabulary hides it. Every cell in your body carries markers called HLA — human leukocyte antigens — that tell your immune system \"this is me.\" A donor kidney carries the donor's markers, not yours. If your immune system has met foreign HLA before, it may have built antibodies against those markers: targeted proteins that recognize them instantly and can trigger rapid rejection. That prior meeting happens in three main ways. A previous transplant is the strongest sensitizing event, because the body lived with foreign tissue for years. Pregnancy is next: a mother is exposed to the father's HLA markers carried by the baby, and many women develop antibodies from that exposure — which is one reason sensitization falls so heavily on women, a point we will return to. Blood transfusion is the third route, generally weaker than the other two but real. Notice what is not on that list: anything the patient did wrong. Sensitization is not noncompliance. It is the predictable immunological receipt for a prior transplant that gave someone years of life, for carrying a child, or for accepting blood that kept them alive. When a center treats a highly sensitized patient as a difficult case rather than an injured one, it has the moral arithmetic backwards. The system benefited from that first transplant's success. It owes the patient a serious plan for the second."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "title": "cPRA: the number that governs your wait",
+   "scenes": [
+    {
+     "id": "s05a",
+     "kicker": "Slide 5",
+     "title": "cPRA: the number that governs your wait",
+     "v": {
+      "t": "quote",
+      "q": "Your sensitization is summarized in one number: cPRA, calculated panel reactive antibody.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Maldonado et al., Clinical Transplantation 2023 — http://onlinelibrary.wiley.com/doi/full/10.1111/ctr.14946*",
+     "say": "Your sensitization is summarized in one number: cPRA, calculated panel reactive antibody. It estimates the percentage of the donor population your antibodies would react against. A cPRA of zero means no listed antibodies block you. A cPRA of 80 percent means roughly four out of five donors are immunologically off the table before anyone considers blood type, size, or distance. A cPRA of 99 percent means about one donor in a hundred might be acceptable. And here is the part patients are rarely shown: the scale does not stop at whole numbers, and the decimal places are where lives are decided. A patient at 99.5 percent and a patient at 99.95 percent both appear in conversation as \"99\" or even \"100,\" but the second patient has roughly ten times fewer compatible donors than the first. A patient at 99.9 percent is looking for about one compatible donor in a thousand. At 99.99, one in ten thousand. The allocation system rounds these people into the same category and awards them the same points, as we will see, while their actual chances differ by orders of magnitude. So the first act of self-advocacy tonight is simple: know your exact cPRA, to the decimal, and know which antigens your center has listed as unacceptable for you. That list, not the headline number alone, is the document that governs your wait — and it is yours to see."
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "title": "The match-run math nobody shows you",
+   "scenes": [
+    {
+     "id": "s06a",
+     "kicker": "Slide 6",
+     "title": "The match-run math nobody shows you",
+     "v": {
+      "t": "quote",
+      "q": "At a cPRA of 50 percent, about five match runs.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Approach to the Highly Sensitized Kidney Transplant Candidate, Table 4 — https://pmc.ncbi.nlm.nih.gov/articles/PMC4822662/*",
+     "say": "Let us make the math concrete, because \"hard to match\" sounds like an inconvenience until you count it. Researchers have estimated how many donor match runs it takes to have a 95 percent chance of finding one acceptable donor, at each level of sensitization. At a cPRA of 50 percent, about five match runs. At 80 percent, about fourteen. At 90 percent, twenty-nine. At 95 percent, fifty-nine. Then the curve turns vertical. At 99 percent, roughly three hundred match runs. At 99.5, six hundred. At 99.9, three thousand. At 99.99, thirty thousand. Read that again slowly. The distance between 95 and 99.9 is not four points on a scale; it is the distance between a difficult wait and a wait that can consume the rest of a life on dialysis. This is why the language of \"priority\" can mislead. Priority moves you to the front of the line for kidneys you can accept. It does not create kidneys you can accept. If only one donor in a thousand is compatible, being first in line for that one donor still means waiting for that one donor to appear, in your blood type, in reachable distance, while you stay healthy enough to receive it. Desensitization matters precisely because it attacks the denominator: it can convert some incompatible donors into acceptable ones, instead of asking a patient to outlive the arithmetic."
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "title": "Who the highly sensitized are",
+   "scenes": [
+    {
+     "id": "s07a",
+     "kicker": "Slide 7",
+     "title": "Who the highly sensitized are",
+     "v": {
+      "t": "quote",
+      "q": "Both groups are routinely told, in effect, to wait harder.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "High sensitization at waitlist placement, national analysis — https://pmc.ncbi.nlm.nih.gov/articles/PMC11168827/table/t2/*",
+     "say": "How many people are we talking about, and who are they? In a large national analysis of candidates at waitlist placement, about 4 percent had a cPRA of 80 to 100 percent — the range commonly called highly sensitized — while broader reviews estimate roughly 15 percent of wait-listed candidates have some degree of sensitization. The burden is not evenly spread. In that same national analysis, 7 percent of women were in the 80-to-100 range at listing, compared with 2 percent of men, and after adjustment women's odds of high sensitization were more than four times men's. That gap has a biological explanation — pregnancy — and it deserves to be named every time this topic is discussed, because a system that shrugs at sensitization is shrugging disproportionately at mothers. Prior transplant recipients are the other great group: the people the system already transplanted once, whose grafts failed, and who now face the hardest second wait in medicine. Younger candidates also carry higher rates than older ones, which means more years of life are at stake in every year of delay. Keep this picture in mind when we reach coverage and center availability: the patients most likely to need desensitization are women sensitized by pregnancy and patients sensitized by a previous graft. Neither group chose their antibodies. Both groups are routinely told, in effect, to wait harder."
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "title": "What allocation gives: the sliding scale",
+   "scenes": [
+    {
+     "id": "s08a",
+     "kicker": "Slide 8",
+     "title": "What allocation gives: the sliding scale",
+     "v": {
+      "t": "quote",
+      "q": "To its credit, the national allocation system does try to compensate.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Frontiers in Immunology 2021 desensitization overview — https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2021.696467/pdf*",
+     "say": "To its credit, the national allocation system does try to compensate. Since December 2014, the kidney allocation system has awarded priority points on a sliding scale that begins at a cPRA of 20 percent and rises steeply — exponentially — as sensitization approaches 100. The old system gave a flat four points to everyone at 80 percent or above, whether their compatible pool was one donor in five or one in a thousand. The current scale is more honest about the math. A candidate at 98 percent receives about 24.4 points. At 99 percent, about 50.1 points. At 100 percent, about 202.1 points — and since each point is roughly equivalent to a year of waiting time, that is a deliberate statement that the most sensitized candidates should contend for offers almost as soon as they are listed. Candidates at 98 percent and above also receive broader sharing priority, so compatible kidneys are offered to them across a wider geography before going to less sensitized candidates nearby. The early results were dramatic: reviews report the median waiting time for candidates at 98 to 100 percent fell from more than nineteen years to about 3.2 years after the change, and the share of deceased-donor transplants going to patients at 98 percent or above rose from about 2.5 percent to over 13 percent. That is real progress, and tonight does not pretend otherwise. But a median is a hiding place. It describes the middle patient and conceals the tail — and the tail is where our composite patient lives."
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "title": "Where priority runs out",
+   "scenes": [
+    {
+     "id": "s09a",
+     "kicker": "Slide 9",
+     "title": "Where priority runs out",
+     "v": {
+      "t": "quote",
+      "q": "First, the rounding problem from Slide 5 returns with consequences.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Seminars in Nephrology 2022, kidney allocation fairness — https://www.seminarsinnephrology.org/article/S0270-9295(22)00056-0/pdf*",
+     "say": "Here is where priority runs out. First, the rounding problem from Slide 5 returns with consequences. Candidates whose cPRA rounds to 100 percent but sits between 99.5 and 99.95 percent received transplants at a rate above their share of the waiting list after the 2014 changes. Candidates above 99.95 percent — the truly hardest to match — received far fewer transplants than their share of the list: about 1.1 percent of transplants against 3.2 percent of the active waitlist in the analysis we cite. The same points, the same category, radically different outcomes. Policymakers have discussed recalibrating points to the first or second decimal place; discussion is not delivery. Second, geography changed around these patients. In March 2021, allocation moved from local donor service areas to 250-nautical-mile circles, a reform aimed at geographic equity. Simulation suggested transplants would rise for several groups, including sensitized candidates up to 98 percent, with no change above 98. But at least one later analysis found access decreased for candidates at 99 and 100 percent after the change. Third, and simplest: points cannot fix biology. A candidate at 99.9 percent with top priority still needs a compatible donor to exist, die, be recovered, and be offered — three thousand match runs for a 95 percent chance, remember. Priority is necessary. For the tail of the distribution, priority alone is a promise the arithmetic cannot keep. That is the gap desensitization is meant to fill."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "title": "The unacceptable-antigen list: your center's handwriting",
+   "scenes": [
+    {
+     "id": "s10a",
+     "kicker": "Slide 10",
+     "title": "The unacceptable-antigen list: your center's handwriting",
+     "v": {
+      "t": "quote",
+      "q": "Conservative thresholds protect against rejection; nobody tonight argues for recklessness.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Center-defined unacceptable antigens, Am J Transplant — https://www.amjtransplant.org/article/S1600-6135(22)25521-X/fulltext*",
+     "say": "Now a fact that surprises almost every patient who hears it: your cPRA is not purely a measurement. It is partly a decision. Your center's HLA laboratory decides which antigens to list as unacceptable for you, based on antibody strength, usually expressed as MFI — mean fluorescence intensity — on a laboratory assay. Cross that center's threshold, and the antigen goes on your list; every donor carrying it is excluded, and your cPRA rises. Stay below it, and that donor remains possible. And centers set that threshold very differently. In the national kidney exchange program's own published analysis, some centers routinely excluded donors at an antibody strength of 1,000 MFI, while others accepted donor-specific antibodies above 10,000 MFI and used desensitization protocols to proceed. Same blood, same antibodies, same patient — a tenfold difference in what counts as impossible, depending on the building you are listed in. Conservative thresholds protect against rejection; nobody tonight argues for recklessness. But a threshold is a risk judgment, and risk judgments belong in a conversation with the patient who bears both sides of the risk: the risk of rejection if you proceed, and the risk of dying on dialysis if you never do. When a center will not show you your unacceptable-antigen list, will not state its threshold, and will not discuss whether weaker antibodies could be delisted with a desensitization plan, it is not practicing caution. It is practicing custody — custody of a decision that should be shared."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "title": "Paired donation: powerful, and not enough",
+   "scenes": [
+    {
+     "id": "s11a",
+     "kicker": "Slide 11",
+     "title": "Paired donation: powerful, and not enough",
+     "v": {
+      "t": "quote",
+      "q": "In a study of nearly 1,900 registry candidates, half obtained an exchange transplant.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Kidney exchange match rates, Am J Transplant — https://www.amjtransplant.org/article/S1600-6135(22)09583-1/fulltext*",
+     "say": "Before desensitization, the standard advice to a sensitized patient with a willing but incompatible living donor is kidney paired donation: your donor gives to a stranger, and you receive a compatible kidney from another pair in the exchange. It is a genuinely good system, and the National Kidney Registry, the largest exchange clearinghouse in the country, has transplanted many hard-to-match patients — in its first nine years, about 23 percent of its recipients had a cPRA above 80 percent, compared with about 4 percent of living-donor recipients nationally. But paired donation obeys the same arithmetic as everything else tonight. In a study of nearly 1,900 registry candidates, half obtained an exchange transplant. Candidates with antibody levels of 80 to 97 percent were 23 percent less likely to be matched than unsensitized candidates. Candidates at 98 percent or above were 83 percent less likely to be matched, and their median time to an exchange transplant stretched beyond a year — if it came at all. Blood type compounds it: type O candidates were 67 percent less likely to match than type A. So the honest counseling is this: enter the exchange, absolutely, and enter it early — and if you are at 98 percent or above, understand that the exchange alone is unlikely to rescue you, and any center that presents it as the whole plan is presenting a lottery ticket as a strategy. The exchange and desensitization are not rivals. For the hardest to match, they are two halves of one plan, and you are entitled to hear about both."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "title": "Classic desensitization: what it actually involves",
+   "scenes": [
+    {
+     "id": "s12a",
+     "kicker": "Slide 12",
+     "title": "Classic desensitization: what it actually involves",
+     "v": {
+      "t": "quote",
+      "q": "Patients should also hear the unglamorous truth: this means repeated sessions, central access, infusions, biopsies, and intensive monitoring afterward.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Montgomery et al., N Engl J Med 2011 — https://pubmed.ncbi.nlm.nih.gov/21793744/*",
+     "say": "So what is classic desensitization, in practice, without the brochure language? The best-known protocol, pioneered at Johns Hopkins, uses plasmapheresis — plasma exchange — to physically remove antibodies from the blood over a series of sessions, paired with low-dose intravenous immune globulin, IVIG, after each session to help keep antibodies from returning. Other centers build variations: high-dose IVIG, rituximab to deplete the B cells that manufacture antibodies, sometimes additional agents aimed at antibody-producing plasma cells or at the complement system that executes rejection. The details differ; the logic is one logic — lower the antibody level below the threshold where transplant becomes survivable, transplant into that window, then monitor closely for rebound. Timing shapes everything. With a living donor, the transplant date is known, so treatment can be scheduled over days to a couple of weeks beforehand. With a deceased donor, the offer arrives unannounced and the organ cannot wait days, which is why classic protocols fit living donation far more easily — and why a therapy that works within hours, which we reach shortly, matters so much. Patients should also hear the unglamorous truth: this means repeated sessions, central access, infusions, biopsies, and intensive monitoring afterward. It is a serious undertaking, usually at a center with a dedicated program and an HLA laboratory that does this work routinely. That is exactly why availability is uneven — and exactly why \"we don't do that here\" must trigger a referral, not end the conversation."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "title": "The survival evidence: waiting is not the safe option",
+   "scenes": [
+    {
+     "id": "s13a",
+     "kicker": "Slide 13",
+     "title": "The survival evidence: waiting is not the safe option",
+     "v": {
+      "t": "quote",
+      "q": "Comparable patients who stayed on dialysis waiting, without transplant, had eight-year survival of 30.5 percent.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Johns Hopkins, incompatible living-donor transplant survival — https://hub.jhu.edu/2016/03/09/incompatible-kidney-transplants-survival/*",
+     "say": "Now the evidence that should be read aloud in every evaluation of a highly sensitized patient. In the Johns Hopkins study published in the New England Journal of Medicine in 2011, 211 sensitized patients were desensitized with plasma exchange and low-dose IVIG and transplanted from living donors. Their survival at eight years was 80.6 percent. Comparable patients who stayed on dialysis waiting, without transplant, had eight-year survival of 30.5 percent. Those who waited and might eventually receive a compatible kidney sat in between, at 49.1 percent. The desensitized group's advantage more than doubled over time. A later multicenter study asked whether that result held beyond one expert center: 1,025 incompatible living-donor transplants across 22 centers in the United States. Eight-year survival was about 76.5 percent for the incompatible-transplant recipients, against 43.9 percent for matched patients who remained on the waiting list without transplant, and 62.9 percent for those who waited and eventually received a compatible organ. Sit with what that means. The choice facing a highly sensitized patient is not \"risky transplant versus safe waiting.\" Waiting is the dangerous option; dialysis mortality is the baseline every alternative must be measured against, and desensitization clears that bar by a wide margin in the published data. A center that recites the risks of desensitization without reciting the risks of the wait is not giving informed consent. It is giving half of it — the half that leads to doing nothing."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "title": "The risks, stated plainly",
+   "scenes": [
+    {
+     "id": "s14a",
+     "kicker": "Slide 14",
+     "title": "The risks, stated plainly",
+     "v": {
+      "t": "quote",
+      "q": "None of this reverses the survival evidence from the last slide.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Desensitization strategies review, Transplant International 2020 — https://public-pages-files-2025.frontierspartnerships.org/journals/transplant-international/articles/10.1111/tri.13532/pdf*",
+     "say": "And now the other half, stated just as plainly, because patients deserve the whole ledger. Desensitization does not erase immunological memory. Antibodies can rebound after transplant, and antibody-mediated rejection — the graft under attack by the very antibodies that were lowered — is the central risk. Reported rates vary widely by protocol and patient selection, which is itself information: outcomes depend heavily on how strong the antibodies were, how they were measured, and how experienced the center is. The treatments carry their own burdens. Plasma exchange and immune suppression raise infection risk; rituximab and similar agents suppress parts of the immune system for months; IVIG is a blood product with its own adverse effects; and the intensified immunosuppression after an incompatible transplant must be weighed against infection and cancer risk over years. Some grafts are lost to rejection despite everything, and a failed desensitized transplant can leave a patient more sensitized than before — a cost that must be discussed before, not discovered after. None of this reverses the survival evidence from the last slide. It does mean desensitization is a decision for a prepared patient at a prepared center, with antibody monitoring, protocol biopsies where indicated, and a rescue plan agreed in advance. The conservative position — and this Foundation is conservative about evidence — is not \"never.\" It is \"only with eyes open, numbers on the table, and a center that can show you its own outcomes.\" If a center offers desensitization without quoting its rejection and graft-loss rates, that is a red flag. If it refuses desensitization without quoting your waitlist mortality, that is also a red flag. Symmetry is the standard."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "title": "Imlifidase: clearing antibodies in hours",
+   "scenes": [
+    {
+     "id": "s15a",
+     "kicker": "Slide 15",
+     "title": "Imlifidase: clearing antibodies in hours",
+     "v": {
+      "t": "quote",
+      "q": "The newest approach attacks the timing problem directly.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Prime Therapeutics, FDA decisions expected December 2026 — https://www.primetherapeutics.com/fda-decisions-expected-december-2026*",
+     "say": "The newest approach attacks the timing problem directly. Imlifidase is an enzyme, originally derived from a bacterium, that cleaves IgG — the class of antibody that includes the anti-HLA antibodies blocking transplant — effectively disabling them within hours of a single intravenous infusion given in the day before transplant. A positive crossmatch, the laboratory test that says \"this donor will be attacked,\" can convert to negative, opening a window in which the transplant can proceed. Because it works in hours rather than days, it fits the deceased-donor reality that classic protocols struggle with: the organ arrives, the enzyme is given, the crossmatch is rechecked, and surgery proceeds. It has been conditionally approved in Europe and the United Kingdom for highly sensitized adults with a positive crossmatch against an available deceased donor. In the United States, it has carried federal Fast Track and Orphan Drug designations, and its pivotal trial enrolled exactly the patients tonight is about: adults with a cPRA of 99.9 percent or higher — the tail of the tail, the three-thousand-match-run patients — who had a positive crossmatch against a deceased donor. Understand what this drug is and is not. It does not delete the cells that make antibodies, so rebound is expected and must be managed. It clears the field for a window. Whether that window, well managed, produces durable grafts is an empirical question — and the trial data, next, are the strongest answer we have so far."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "title": "The ConfIdeS trial: results in the hardest group",
+   "scenes": [
+    {
+     "id": "s16a",
+     "kicker": "Slide 16",
+     "title": "The ConfIdeS trial: results in the hardest group",
+     "v": {
+      "t": "quote",
+      "q": "The primary endpoint was kidney function at twelve months, measured by estimated glomerular filtration rate.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Hansa Biopharma ConfIdeS topline results, September 24, 2025 —…",
+     "say": "The pivotal United States trial is called ConfIdeS. It randomized 64 highly sensitized adults — cPRA 99.9 percent or higher, positive crossmatch against a deceased donor — to imlifidase or to a control arm of institution-specific desensitization, which could mean plasma exchange, IVIG, rituximab, or related therapy, or simply remaining on the waiting list for a more compatible offer. The primary endpoint was kidney function at twelve months, measured by estimated glomerular filtration rate. The reported topline result: mean eGFR of 51.5 in the imlifidase group against 19.3 in the control group — a difference of about 32 points, statistically significant at p less than 0.0001. Dialysis dependence at twelve months was 16 percent with imlifidase against 56 percent in the control arm. Patient survival was 97 percent versus 100 percent, and no graft losses due to rejection were reported in the imlifidase arm. Read those numbers the way a patient should. The control arm is not a straw man; it is what actually happens to these patients now — a patchwork of center protocols or continued waiting — and more than half of them were on dialysis a year later. The imlifidase arm, in the hardest-to-match population ever enrolled in a trial like this, mostly had functioning kidneys. Sixty-four patients is not a large trial, follow-up continues for years under the accelerated approval framework, and topline results are not the same as full peer-reviewed publication. All true. It is also true that this is the first randomized evidence aimed squarely at the patients the current system leaves behind."
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "title": "Approval status: check the date before you believe anyone",
+   "scenes": [
+    {
+     "id": "s17a",
+     "kicker": "Slide 17",
+     "title": "Approval status: check the date before you believe anyone",
+     "v": {
+      "t": "quote",
+      "q": "When this session was researched, imlifidase was not yet approved in the United States.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Five-year imlifidase outcomes, Transplantation Direct 2025 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11723687/*",
+     "say": "Now the regulatory honesty slide, and we will model the behavior we ask of centers. When this session was researched, imlifidase was not yet approved in the United States. The manufacturer submitted its biologics license application in December 2025 under the accelerated approval pathway, and a federal decision date of December 19, 2026 was reported. This session airs May 27, 2027 — after that date. So hear this clearly: whatever you are told about this drug, by anyone, including us, check the current status and the date of the claim. If it was approved, the questions become coverage, center adoption, and which patients qualify under the label. If it was delayed or refused, the questions become why, and what happens to the patients the trial just proved could be transplanted. Either way, do not accept a shrug. And notice the deeper pattern this drug exposes. A therapy can clear a randomized trial in the hardest population in transplantation and still reach patients slowly — through approval timelines, coverage decisions, hospital formulary committees, and center-by-center adoption — while the patients it was designed for continue to accrue dialysis years. That is not an argument against safety review; accelerated approval with long-term follow-up is a reasonable structure, and five-year data from earlier imlifidase cohorts are genuinely reassuring: in one single-site series, seven of eight participants were alive at five years, antibody rebound was common but generally weaker than before treatment, and no new antibody-mediated rejection appeared after the first thirty days. It is an argument for urgency and transparency at every step after the science is done — because for a patient at 99.9 percent, administrative time is not neutral. It is dialysis time."
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "title": "Who gets offered a way through",
+   "scenes": [
+    {
+     "id": "s18a",
+     "kicker": "Slide 18",
+     "title": "Who gets offered a way through",
+     "v": {
+      "t": "quote",
+      "q": "The multicenter survival study drew on 22 centers performing incompatible living-donor transplants.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Center-defined unacceptable antigens, Am J Transplant — https://www.amjtransplant.org/article/S1600-6135(22)25521-X/fulltext*",
+     "say": "We now reach tonight's title question. Desensitization is not a national service; it is a collection of center programs. The multicenter survival study drew on 22 centers performing incompatible living-donor transplants. The imlifidase trial ran at a limited set of United States sites. Hundreds of other programs list highly sensitized patients, collect the waiting time, and offer no protocol at all — and there is no public, patient-facing registry that tells you, center by center, \"we desensitize, here are our criteria, here are our outcomes.\" Selection inside programs is real and partly legitimate: antibody strength, crossmatch pattern, prior transplant history, infection risk, and the ability to sustain intensive monitoring all bear on whether proceeding is wise. But legitimacy requires daylight. When criteria are unpublished, a refusal cannot be distinguished from a resource decision, a risk-aversion decision, or a coverage decision wearing clinical clothing. The patient hears \"you are not a candidate\" and cannot tell whether that sentence means \"your antibodies are too strong for any protocol,\" \"our program does not do this,\" or \"your insurance will not pay for this.\" Those are three different sentences with three different remedies — another protocol, another center, or an appeal — and collapsing them into one vague refusal is a failure of candor. The demand is modest and conservative: publish the criteria, state the reason, document the referral. A center that cannot desensitize you owes you the name of one that can, in writing, without making you discover it through a support group at midnight."
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "title": "Who pays for the chance to match",
+   "scenes": [
+    {
+     "id": "s19a",
+     "kicker": "Slide 19",
+     "title": "Who pays for the chance to match",
+     "v": {
+      "t": "quote",
+      "q": "Follow the money, because it quietly decides who is offered what.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "CMS Local Coverage Determination L35093, Immune Globulin — https://www.cms.gov/medicare-coverage-database/details/lcd-details.aspx?LCDId=35093*",
+     "say": "Follow the money, because it quietly decides who is offered what. The drugs at the heart of classic desensitization — IVIG, rituximab — are used off-label for this purpose; there is no tidy federal label that makes coverage automatic. Medicare coverage for immune globulin runs through local coverage determinations, and the published documents are not uniform: one Medicare contractor's determination lists HLA and ABO desensitization protocols for prevention of acute humoral rejection in renal transplantation among covered off-label uses, while other plan policies treat desensitization use as experimental or evaluate it case by case. Translation: whether the same protocol is covered can depend on your payer, your contractor's jurisdiction, and the quality of the prior-authorization fight your center is willing to wage. Centers know this, and a center that expects denial may simply not offer the protocol — a financial decision the patient experiences as a medical one. Now the other side of the ledger, because it is decisive. When the multicenter survival study was published, its senior author estimated that adding desensitization to a transplant costing perhaps 100,000 dollars might bring it to 110,000 or 120,000 — and noted that incompatible transplantation costs roughly a tenth of keeping that same patient on dialysis while waiting. Those are 2016 figures and should be quoted as such, but the structure has not changed: dialysis is the expensive option, paid year after year, while desensitization is a bounded cost that can end the dialysis years. A payer that denies desensitization as too costly while funding indefinite dialysis is not saving money. It is spending more to achieve a worse outcome, and it should be made to say so in writing, in the denial letter, where it can be appealed and quoted."
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "title": "The equity ledger",
+   "scenes": [
+    {
+     "id": "s20a",
+     "kicker": "Slide 20",
+     "title": "The equity ledger",
+     "v": {
+      "t": "quote",
+      "q": "Lay the facts from tonight side by side and an equity ledger appears.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Kidney exchange match rates, Am J Transplant — https://www.amjtransplant.org/article/S1600-6135(22)09583-1/fulltext*",
+     "say": "Lay the facts from tonight side by side and an equity ledger appears. Women are highly sensitized at several times the rate of men, largely because of pregnancy — the most ordinary, life-giving event there is. Prior transplant recipients, the system's own success stories, face the hardest waits for a second organ. The allocation system compensates with points, but the compensation rounds away the decimal places where the hardest cases live, and above 99.95 percent patients still receive transplants well below their share of the list. Paired donation helps many and leaves the 98-and-above group 83 percent less likely to match. Desensitization works, with survival advantages measured in decades of life, but it is concentrated in a minority of centers with unpublished criteria. Coverage for its core drugs is off-label and jurisdiction-dependent. And the first therapy ever randomized in the 99.9-and-above population has had to run the full gauntlet of approval and adoption while its target patients wait. None of this requires bad intent to produce a bad result. It requires only a system that treats the hardest-to-match as an edge case instead of a defined population with a defined claim. Our position is the conservative one: a defined population deserves a defined pathway — published center criteria, a national picture of where desensitization is actually offered, coverage policy that matches the survival evidence, and allocation points that respect the decimals. Patients did not choose their antibodies. The system chooses, every day, how hard to work around them."
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "title": "What to demand, in writing",
+   "scenes": [
+    {
+     "id": "s21a",
+     "kicker": "Slide 21",
+     "title": "What to demand, in writing",
+     "v": {
+      "t": "quote",
+      "q": "Either way, you will no longer be waiting in the dark.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Approach to the Highly Sensitized Kidney Transplant Candidate — https://pmc.ncbi.nlm.nih.gov/articles/PMC4822662/*",
+     "say": "Here is the practical core of the evening — the demands, in writing, that turn a managed patient into an evaluated one. One: your exact cPRA to the decimal, your unacceptable-antigen list, and your center's MFI threshold for listing antigens as unacceptable. Two: whether your center performs desensitization — living donor, deceased donor, or both — and if so, its written criteria and its own rejection, graft-loss, and patient-survival outcomes for sensitized recipients. Three: if your center does not desensitize, a documented referral to a center that does, with your HLA records sent, not a suggestion to \"look into it.\" Four: simultaneous enrollment in paired donation if you have a willing incompatible donor, with honest match-probability counseling for your cPRA level. Five: a coverage determination before you need it — which drugs, which payer, what prior authorization, what appeal route — so a donor offer is not lost to paperwork. Six: the current status of imlifidase and any trial or expanded-access route relevant to your number, checked by date, not by memory. Seven: a scheduled re-review of your antibody profile, because sensitization changes over time and a list written years ago should not govern forever without examination. Put every request in writing, keep every answer, and bring your care partner into the paper trail. If the answers are good, you will know you are in the right place. If the answers are evasions, you will have the documents that make a second center, an appeal, or a complaint possible. Either way, you will no longer be waiting in the dark."
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "title": "For care partners and living donors",
+   "scenes": [
+    {
+     "id": "s22a",
+     "kicker": "Slide 22",
+     "title": "For care partners and living donors",
+     "v": {
+      "t": "quote",
+      "q": "Ask which routes were actually evaluated for your pair, and get the answer in writing.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Johns Hopkins, incompatible living-donor transplant survival — https://hub.jhu.edu/2016/03/09/incompatible-kidney-transplants-survival/*",
+     "say": "A word to the care partners and potential living donors in the room, because sensitization drafts you into this story too. If you are a willing donor who was told you are incompatible, hear this precisely: incompatible is not the same as unusable. Your kidney may still reach your person through paired donation, or reach them directly through a desensitization protocol, and the survival evidence for incompatible living-donor transplantation after desensitization is among the strongest in this field. Ask which routes were actually evaluated for your pair, and get the answer in writing. If you are a care partner, your job in this specific fight is documentation and stamina: the antibody records, the threshold, the criteria, the referral letter, the coverage determination, the dates. Centers respond differently to a patient with a folder than to a patient with a feeling, and that is not a criticism of feelings — it is a description of institutions. And if you are the patient, let them help. The highly sensitized wait is measured in years of dialysis, and nobody should carry both the treatment and the bureaucracy alone. Jeff and Marie Parke built this Foundation on a simple observation from their own road through three transplants: the care partner is not a visitor in this system. The care partner is half the team. Tonight's action plan is written for the team, not just the patient — use it together, this week, while the questions are fresh."
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "title": "Questions in writing",
+   "scenes": [
+    {
+     "id": "s23a",
+     "kicker": "Slide 23",
+     "title": "Questions in writing",
+     "v": {
+      "t": "quote",
+      "q": "While questions come in, hold three numbers from tonight.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "af_heart",
+     "src": "Hansa Biopharma ConfIdeS topline results —…",
+     "say": "We turn now to your questions, in writing, in the chat — as always on The Cold Window, so that every question is recorded and the ones we cannot reach tonight still get answered through the Foundation. Ask the hard version. If your center told you desensitization was impossible, tell us your cPRA and what reason you were given. If you were desensitized, tell us what the monitoring actually looked like, because the next patient needs the unvarnished version. If you are a clinician or an HLA laboratory professional watching, correct us where we are wrong — with sources, the same standard we hold ourselves to. While questions come in, hold three numbers from tonight. Three thousand: the approximate match runs a patient at 99.9 percent needs for a 95 percent chance of one compatible donor. Eighty point six versus thirty point five: eight-year survival with desensitization and incompatible living-donor transplant versus remaining on dialysis in the landmark study. And fifty-one point five versus nineteen point three: twelve-month kidney function with imlifidase versus standard care or continued waiting in the first randomized trial in the hardest-to-match patients. Those three numbers, together, are the argument: the wait is brutal, the established treatment works, and the newest treatment works in the group everyone else left behind. What remains is not science. What remains is offering it — widely, transparently, and with coverage that matches the evidence. Ask your questions now."
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "title": "Your action plan",
+   "scenes": [
+    {
+     "id": "s24a",
+     "kicker": "Slide 24",
+     "title": "Your action plan",
+     "v": {
+      "t": "quote",
+      "q": "Start the coverage determination now, not when an organ is offered.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Your action plan is being emailed to you at the end of this session, and it fits on one page because it is meant to be used, not admired. This week: get your exact cPRA and unacceptable-antigen list. Ask your center, in writing, whether it desensitizes, under what criteria, with what outcomes — or for a documented referral to a center that does. If you have a willing incompatible donor, confirm paired-donation enrollment and ask for your realistic match probability. Start the coverage determination now, not when an organ is offered. Check the current status of imlifidase by date. And schedule the re-review of your antibody profile. Seven steps, each one a letter or a documented conversation, each one moving you from managed to evaluated. Do them with your care partner. Keep the folder. If a center answers well, you have found your team. If it answers with evasion, you have the paper trail that opens the next door. The highly sensitized have waited longer than anyone in this system, through no fault of their own, and the evidence that a way through exists is no longer thin or new. What has been missing is the offer. Tonight's work is to make sure you know how to demand it — politely, in writing, and with the numbers in your hand."
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "title": "Closing",
+   "scenes": [
+    {
+     "id": "s25a",
+     "kicker": "Slide 25",
+     "title": "Closing",
+     "v": {
+      "t": "quote",
+      "q": "Thank you for spending this hour with The Cold Window.",
+      "by": "The Cold Window · Cold Ischemia Foundation"
+     },
+     "voice": "am_michael",
+     "src": "Full source list for this session: Sources link on the closing screen",
+     "say": "Thank you for spending this hour with The Cold Window. We are the Cold Ischemia Foundation — independent, patient- and care-partner-led, taking no funding from the drug, dialysis, hospital, insurer, or advocacy groups we scrutinize — and this webinar is free every Tuesday and Thursday, eight to nine Eastern. Register for future sessions at coldischemia.foundation/webinar, and bring the person who sits beside you in the dialysis unit, because this information belongs to the team. If tonight's session gave you language for a conversation you have been unable to start, use it this week, and tell us what answers you get — the written questions and the replies you share are how the next session gets sharper. One quiet note before we close: the Foundation's book, The Kidney Clock, is available for those who want it, linked on this slide — no pressure, tonight or ever; the webinar stays free either way. To the highly sensitized patients listening: your antibodies are not a character flaw, your wait is not a personal failure, and \"keep waiting\" is not a treatment plan. A way through exists for many of you. You deserve to be offered it, evaluated for it, and told the truth about it — in writing, with numbers. We will see you Thursday. Good night, and take care of each other."
+    }
+   ]
+  },
+  {
+   "id": "cqa",
+   "title": "Your questions, answered",
+   "scenes": [
+    {
+     "id": "qaa",
+     "kicker": "Questions",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Use the Ask a question button at any time"
+     },
+     "voice": "af_heart",
+     "src": "Montgomery RA et al; Kidney Organ Allocation System: How to Be Fair",
+     "say": "Now, your questions. Use the Ask a question button on your screen at any time; every question goes to the Foundation, and you will get an answer by email. While you type, here are the questions people ask most often about tonight’s topic."
+    },
+    {
+     "id": "qab",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Ask for your exact value to the decimal and your unacceptable-antigen list."
+     },
+     "voice": "am_michael",
+     "src": "Montgomery RA et al; Kidney Organ Allocation System: How to Be Fair",
+     "say": "Prompt 1: \"My cPRA is 100%. Does that mean no donor can ever match me?\" Not necessarily. \"100%\" is a rounded category. A cPRA of 99.5% and 99.95% both round to 100 but imply very different compatible pools. Ask for your exact value to the decimal and your unacceptable-antigen list. Even at 99.9%, desensitization and imlifidase-trial populations show transplantation can be made possible for selected patients — which is why evaluation at a center that does this work matters more than the headline number. Prompt 2: \"My center says desensitization is too risky. How do I answer?\" Ask for both sides of the ledger in writing: their rejection and graft-loss rates for desensitized patients, and your expected wait and waitlist mortality at your cPRA. The published comparison is 80.6% eight-year survival after desensitization and incompatible living-donor transplant versus 30.5% remaining on dialysis (Montgomery 2011), replicated across 22 centers. Risk quoted without the risk of waiting is half an informed consent. Prompt 3: \"Is imlifidase available to me now?\""
+    },
+    {
+     "id": "qac",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "Do not accept an undated answer from anyone, including us."
+     },
+     "voice": "am_michael",
+     "src": "Montgomery RA et al; Kidney Organ Allocation System: How to Be Fair",
+     "say": "Check the current federal status by date — at research time a decision was expected December 19, 2026, and this session airs after that date, so the answer must be verified live, including label criteria and coverage. Do not accept an undated answer from anyone, including us. If approved, ask whether your center has adopted it and whether you meet label criteria; if not, ask about trials. Prompt 4: \"Will insurance pay for desensitization?\" It varies. IVIG and rituximab use here is off-label; Medicare immune-globulin coverage runs through local determinations that are not uniform, and some plan policies treat desensitization as experimental. Get a coverage determination and prior authorization in advance, in writing, with the appeal route identified — before a donor offer forces the question under time pressure. Prompt 5: \"Should I enter paired donation or pursue desensitization?\""
+    },
+    {
+     "id": "qad",
+     "kicker": "Questions · continued",
+     "title": "Your questions, answered",
+     "v": {
+      "t": "title",
+      "h": "Your questions, answered",
+      "sub": "For most sensitized patients with a willing donor, both — simultaneously."
+     },
+     "voice": "am_michael",
+     "src": "Montgomery RA et al; Kidney Organ Allocation System: How to Be Fair",
+     "say": "For most sensitized patients with a willing donor, both — simultaneously. Paired donation transplants many hard-to-match patients, but candidates at PRA 98+ were 83% less likely to match in the National Kidney Registry study. A center presenting exchange as the only plan for a 99% patient owes you that number and a desensitization evaluation alongside it. Prompt 6: \"Can my unacceptable-antigen list be changed?\" It can be reviewed. Centers set different MFI thresholds — published analysis found some excluding at 1,000 MFI and others proceeding above 10,000 with desensitization. Ask for your list, the threshold, when it was last reviewed, and whether weaker specificities could be delisted under a monitored protocol. That is a shared risk decision, not a laboratory secret.",
+     "offer": true
+    }
+   ]
+  }
+ ],
+ "offer": {
+  "enabled": true,
+  "href": "https://payhip.com/b/c3HCL"
+ }
+}
