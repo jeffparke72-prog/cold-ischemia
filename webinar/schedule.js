@@ -11,7 +11,8 @@ window.CW_SCHEDULE = [
 "date": "2026-12-22",
 "title": "Protecting the Scorecard: When Centers Say No to Protect Themselves",
 "desc": "Transplant centers judged on outcomes decline usable kidneys and higher-risk patients to protect their numbers. The patient pays for the center's report card.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2026-12-24",
@@ -24,7 +25,8 @@ window.CW_SCHEDULE = [
 "date": "2026-12-29",
 "title": "The Coverage That Covers Almost Nothing",
 "desc": "The post-36-month immunosuppressant fix pays for the drugs and almost nothing else — not labs, not visits, not complications. Enrollment traps and who falls out.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2026-12-31",
@@ -37,67 +39,78 @@ window.CW_SCHEDULE = [
 "date": "2027-01-05",
 "title": "Prior Authorization: Permission to Stay Alive",
 "desc": "Insurers requiring approval for the medications keeping transplant recipients alive. Delay as a business model, and how to fight denials in writing.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-01-07",
 "title": "Your ZIP Code Decides: Geography, Allocation, and Who Waits",
 "desc": "Where you live shapes how long you wait and which centers will take you. Allocation rules, distance, and center networks quietly ration access while the system calls itself national and fair.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-01-12",
 "title": "Consent Theater: Signing What Nobody Explained",
 "desc": "Forms signed under pressure, risks recited instead of explained, then patients blamed for \"noncompliance\" with plans they never truly agreed to.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-01-14",
 "title": "Biopsy Roulette: Good Kidneys Discarded on a Sample",
 "desc": "A needle sample from one spot on a kidney used to judge the whole organ. Sampling error, frozen-section limits, and how many usable kidneys are thrown away on unreliable reads.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-01-19",
 "title": "The KDPI Label: A Number That Scares Everyone",
 "desc": "How a single percentile score frightens centers into declining and patients into refusing, and what the number actually does and does not predict.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-01-21",
 "title": "The Social Worker Bottleneck",
 "desc": "Psychosocial clearance as gatekeeping: overloaded social workers, subjective judgments, and patients delayed or denied for support problems nobody helps them solve.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-01-26",
 "title": "Teeth Holding a Transplant Hostage",
 "desc": "Dental clearance requirements that stall listing for months, who pays for the dental work, and why a cavity can cost a kidney.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-01-28",
 "title": "The Screening Gauntlet",
 "desc": "Cancer screening requirements that go beyond guidelines, repeat testing with no expiration logic, and evaluation clocks that reset while patients wait.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-02-02",
 "title": "Frailty: The Label That Delists",
 "desc": "Subjective frailty judgments used to remove patients from consideration, with no offer of rehabilitation, nutrition, or support to reverse the label.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-02-04",
 "title": "BMI Cutoffs: Arbitrary Lines, Real Consequences",
 "desc": "Weight thresholds that vary wildly by center, the weak evidence behind hard cutoffs, and patients told to lose weight on dialysis with no help doing it.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-02-09",
 "title": "Moral Judgments Dressed as Medicine",
 "desc": "Smoking, alcohol, and substance abstinence rules in listing decisions: where the evidence ends and moral gatekeeping begins.",
-"type": "Regular"
+"type": "Regular",
+"ep": true
 },
 {
 "date": "2027-02-11",

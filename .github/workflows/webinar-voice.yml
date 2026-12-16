@@ -1,0 +1,97 @@
+# Renders the narration (am_michael voice, Kokoro v1.0) for every webinar episode whose script changed,
+# one parallel job per episode, then commits the audio in a single commit.
+# Runs when an episode script or the renderer changes, or by hand from the Actions tab.
+name: Render webinar narration
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "webinar/episodes/**/script.json"
+      - "_tools/webinar-voice.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: webinar-voice
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      eps: ${{ steps.p.outputs.eps }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.11"}
+      - run: pip install -q numpy soundfile
+      - id: p
+        run: echo "eps=$(python _tools/webinar-voice.py --plan)" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.eps != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        ep: ${{ fromJson(needs.plan.outputs.eps) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.11"}
+      - name: Install
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+          pip install -q kokoro-onnx soundfile numpy
+      - uses: actions/cache@v4
+        id: model
+        with:
+          path: ~/kk
+          key: kokoro-v1.0
+      - name: Download voice model
+        if: steps.model.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/kk
+          curl -sSL -o ~/kk/model.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sSL -o ~/kk/voices.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - name: Render ${{ matrix.ep }}
+        run: python _tools/webinar-voice.py ~/kk ${{ matrix.ep }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audio-${{ matrix.ep }}
+          path: webinar/episodes/${{ matrix.ep }}/audio
+          retention-days: 3
+
+  commit:
+    needs: render
+    if: always() && needs.render.result != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audio-*
+          path: art
+      - name: Commit audio
+        run: |
+          for d in art/audio-*; do
+            ep="${d#art/audio-}"
+            mkdir -p "webinar/episodes/$ep/audio"
+            rsync -a --delete "$d/" "webinar/episodes/$ep/audio/"
+          done
+          git config user.name "cif-voice-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add webinar/episodes
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -q -m "Webinar: narration for $(ls art | sed 's/audio-//' | tr '\n' ' ')"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 8; done
+          exit 1

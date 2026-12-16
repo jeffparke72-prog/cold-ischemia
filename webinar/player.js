@@ -353,12 +353,18 @@
 
   /* ---------- plan & finish ---------- */
   function planText() {
+    if (S && S.actionPlan) return S.actionPlan + (S.planUrl ? '\n\nPrintable version: ' + CFG.base + S.planUrl : '') + (S.sourcesUrl ? '\nSources: ' + CFG.base + S.sourcesUrl : '');
     var items = flat.filter(function (sc) { return sc.tip && state.plan[sc.id]; });
     if (!items.length) items = flat.filter(function (sc) { return sc.tip && state.tips[sc.id]; }).slice(0, 8);
     return items.map(function (sc, i) { return (i + 1) + '. ' + sc.tip.h + ': ' + sc.tip.t; }).join('\n\n');
   }
   $('notesBtn').onclick = function () { var d = $('drawer'); if (d.classList.contains('in')) { d.classList.remove('in'); return; } renderPlan(d); d.classList.add('in'); d.scrollIntoView({ behavior: 'smooth' }); };
   function renderPlan(el) {
+    if (S.actionPlan) {
+      el.innerHTML = '<h3>Tonight\'s action plan</h3><p class="mut">This is the plan that goes to your inbox at the end of the session.</p><pre class="aplan">' + esc(S.actionPlan) + '</pre>' +
+        '<div class="planact"><button class="btn pri" id="mailPlan">Email me my plan</button>' + (S.planUrl ? '<a class="btn" href="' + esc(S.planUrl) + '" target="_blank" rel="noopener">Open printable plan</a>' : '') + (S.sourcesUrl ? '<a class="btn" href="' + esc(S.sourcesUrl) + '" target="_blank" rel="noopener">Sources</a>' : '') + '</div><div id="planMsg" class="mut"></div>';
+      $('mailPlan').onclick = mailPlan; return;
+    }
     var items = flat.filter(function (sc) { return sc.tip && (state.plan[sc.id] || state.tips[sc.id]); });
     el.innerHTML = '<h3>My action plan</h3><p class="mut">Tips you added are checked. Tap any tip to add or remove it.</p>' +
       (items.length ? items.map(function (sc) { return '<label class="nt"><input type="checkbox" data-id="' + sc.id + '"' + (state.plan[sc.id] ? ' checked' : '') + '> <span><b>' + esc(sc.tip.h) + '</b><br>' + esc(sc.tip.t) + '</span></label>'; }).join('') : '<div class="nt">Tips appear here as you watch.</div>') +
@@ -378,8 +384,8 @@
     $('slide').style.display = 'none'; $('cap').style.display = 'none'; [].forEach.call(document.querySelectorAll('.tip'), function (t) { t.classList.remove('in'); });
     var nxt = nextSession(Date.now()), o = S.offer;
     $('end').innerHTML = '<div class="k">Thank you for being here</div><h2>Now you know what most families never hear.</h2>' +
-      '<p class="mut big">You answered ' + right + ' of ' + qs.length + ' checkpoints correctly and built an action plan with ' + Object.keys(state.plan).length + ' steps.</p>' +
-      '<div class="cta"><button class="btn pri" id="endPlan">Email me my action plan</button><button class="btn" id="endAsk">Ask Jeff a question</button><button class="btn" id="shareBtn">Share the webinar</button></div><div id="endPlanMsg" class="mut"></div>' +
+      (S.actionPlan ? '<p class="mut big">Your action plan for tonight is ready. If you signed in, it is on its way to your inbox now.</p>' : '<p class="mut big">You answered ' + right + ' of ' + qs.length + ' checkpoints correctly and built an action plan with ' + Object.keys(state.plan).length + ' steps.</p>') +
+      '<div class="cta"><button class="btn pri" id="endPlan">Email me my action plan</button>' + (S.planUrl ? '<a class="btn" href="' + esc(S.planUrl) + '" target="_blank" rel="noopener">Open the action plan</a>' : '') + (S.sourcesUrl ? '<a class="btn" href="' + esc(S.sourcesUrl) + '" target="_blank" rel="noopener">Sources</a>' : '') + '<button class="btn" id="endAsk">Ask Jeff a question</button><button class="btn" id="shareBtn">Share the webinar</button></div><div id="endPlanMsg" class="mut"></div>' +
       '<div class="kit"><div class="k">Keep going</div><h3>Your toolkit</h3><p class="mut" style="margin:0">Everything from tonight, in tools you can use tomorrow.</p><div class="kitg">' +
       '<a class="kitc" href="kidney-transplant-centers.html" target="_blank" rel="noopener"><span class="k">Free</span><b>Programs by state</b><p>Every kidney program in your state, with phone numbers, so you can compare evaluation times and list in more than one place.</p><span class="go">Open the directory →</span></a>' +
       '<a class="kitc" href="living-donor-guide.html" target="_blank" rel="noopener"><span class="k">Free</span><b>Living donor guide</b><p>What a donor goes through, what is covered, and how to share your need without asking anyone directly.</p><span class="go">Get the guide →</span></a>' +
@@ -393,6 +399,7 @@
       (nxt ? '<p class="mut">Know someone who should see this? ' + (CFG.encoreEvery ? 'A new session starts every ' + CFG.encoreEvery + ' minutes; the' : 'We go live ' + (CFG.scheduleText || '') + '. The') + ' next is ' + esc(when(nxt, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' })) + '.</p>' : '') +
       '';
     $('end').classList.add('in');
+    if (S.actionPlan && reg && reg.email && !store.get('mailed_' + (EP || 'main'), false)) { store.set('mailed_' + (EP || 'main'), true); mailPlan(); }
     $('endPlan').onclick = mailPlan; $('endAsk').onclick = function () { $('askPanel').classList.add('in'); };
     $('shareBtn').onclick = function () { var url = CFG.url, t = 'The Cold Window, a free webinar from the Cold Ischemia Foundation'; if (navigator.share) navigator.share({ title: t, url: url }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { $('shareBtn').textContent = 'Link copied'; }); };
     $('volForm').onsubmit = function (e) { e.preventDefault(); var picks = [].map.call($('volForm').querySelectorAll('input[type=checkbox]:checked'), function (c) { return c.value; });

@@ -1,5 +1,5 @@
 /* CIF Navigator offline cache. Bump VERSION whenever app files change. */
-var VERSION = "cifnav-v3";
+var VERSION = "cifnav-v4";
 var FILES = ["./", "index.html", "data.js", "manifest.webmanifest", "privacy.html", "icons/icon-192.png", "icons/icon-512.png",
   "icons/maskable-512.png", "icons/apple-touch-icon.png", "../fonts/playfairdisplay-900-normal.woff2", "../fonts/playfairdisplay-400-italic.woff2"];
 self.addEventListener("install", function (e) { e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); })); });
