@@ -245,6 +245,7 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
 .vcard .vk{font-family:var(--head);font-size:26px;color:var(--txt);letter-spacing:.01em}.vcard .vl{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .vbars{display:flex;align-items:center;gap:6px;height:90px}.vbars i{display:block;width:7px;height:8px;border-radius:4px;background:var(--gold);opacity:.85;transition:height .08s}
 .side.vm .vbars i{background:var(--teal2,#4fc1b2)}
+.flyer{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0 6px;padding:14px 16px;border:1px solid var(--gold);border-radius:12px;background:var(--ink2)}.flyer>div{flex:1 1 220px}.flyer b{display:block;font-family:var(--head);font-size:19px}.flyer span{font-size:13px;color:var(--mut)}
 </style>
 </head>
 <body>
@@ -260,7 +261,7 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
    <div class="k">The Cold Ischemia Foundation's inaugural webinar · Free</div>
    <h1>The Cold <em>Window.</em></h1>
    <p class="lede">What really happens between a donor's last heartbeat and a patient's new beginning, and the rules, rights and hidden doors that can make your own road easier. Presented by Jeff A. Parke. Ask questions while it plays and get answers back.</p>
-   <div class="facts"><span class="fact" id="runtime">About an hour</span><span class="fact" id="runtime2">Tuesdays &amp; Thursdays · 8 PM Eastern</span><a class="fact" href="#schedule" style="text-decoration:none">See the full schedule ↓</a><span class="fact">Live questions</span><span class="fact">Your own action plan</span><span class="fact">Sources on every slide</span></div>
+   <div class="facts"><span class="fact" id="runtime">About an hour</span><span class="fact" id="runtime2">Tuesdays &amp; Thursdays · 8 PM Eastern</span><a class="fact" href="#schedule" style="text-decoration:none">See the full schedule ↓</a><a class="fact" href="webinar/the-cold-window-flyer.pdf" download style="text-decoration:none">Download the flyer (PDF)</a><span class="fact">Live questions</span><span class="fact">Your own action plan</span><span class="fact">Sources on every slide</span></div>
    <div class="cdw" id="countdown" hidden><div class="k">Next session · <span id="cdWhen"></span></div><div class="cd" id="cd"></div></div>
    <div class="regbox" id="signup" style="scroll-margin-top:90px">
     <form id="regForm" novalidate>
@@ -330,9 +331,23 @@ body.finished .bar,body.finished .chips,body.finished .tipm{display:none!importa
 <section id="schedule" class="wrap sched" style="scroll-margin-top:90px">
  <div class="k">Every Tuesday and Thursday · 8:00 to 9:00 PM Eastern</div>
  <h2>Session schedule</h2>
+ <div class="flyer">
+  <div><b>The Cold Window flyer</b><span>All 60 sessions with key takeaways · 7 pages · PDF</span></div>
+  <a class="btn pri" href="webinar/the-cold-window-flyer.pdf" download="The-Cold-Window-flyer.pdf">Download PDF</a>
+  <a class="btn" href="webinar/the-cold-window-flyer.pdf" target="_blank" rel="noopener">Open</a>
+  <button class="btn" type="button" id="flyerShare">Share</button>
+  <span class="mut" id="flyerMsg"></span>
+ </div>
  <p class="mut">Each session has its own topic, including Christmas Eve and New Year's Eve. Pick any session in the sign-up box above, and come back to this page a few minutes before 8 PM Eastern.</p>
  <div id="schedList"></div>
 </section>
+<script>
+(function(){var b=document.getElementById('flyerShare');if(!b)return;var url='https://www.coldischemia.foundation/webinar/the-cold-window-flyer.pdf',m=document.getElementById('flyerMsg');
+b.onclick=function(){var d={title:'The Cold Window \u00b7 free webinar flyer',text:'60 free sessions, Tuesdays & Thursdays 8\u20139 PM Eastern. Register: https://www.coldischemia.foundation/webinar',url:url};
+ if(navigator.share){navigator.share(d).catch(function(){});return;}
+ try{navigator.clipboard.writeText(url).then(function(){m.textContent='Link copied: '+url;});}catch(e){m.textContent=url;}};})();
+</script>
+
 <script>
 document.addEventListener('DOMContentLoaded',function(){var L=window.CW_SCHEDULE||[],el=document.getElementById('schedList');if(!el||!L.length)return;
  var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'}),next=null,h='',mo='';
