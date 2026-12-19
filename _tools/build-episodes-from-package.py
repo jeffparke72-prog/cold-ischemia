@@ -342,6 +342,7 @@ def build(pkg_name, block, schedule):
         body = markdown.markdown(md.replace('- [ ]', '- \u2610'), extensions=['sane_lists'])
         body = re.sub(r'<a href="[^"]*">([^<]*)</a>', r'\1', body)
         body = re.sub(r'(?<![">])(https?://[^\s<"]+?)([.,;)]?)(?=[\s<])', r'<a href="\1" target="_blank" rel="noopener">\1</a>\2', body)
+        body = body.replace('href="https://www.coldischemia.foundation/webinar"', 'href="https://www.coldischemia.foundation/webinar.html"')
         open(os.path.join(od, name), 'w').write(PAGE.format(title=html.escape(label + ' \u00b7 ' + title), body=body))
     sc_all = [x for c in chapters for x in c['scenes']]
     words = sum(len(x['say'].split()) for x in sc_all)
@@ -353,7 +354,7 @@ PAGE = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name=
 <title>{title}</title><meta name="robots" content="noindex">
 <style>body{{font:17px/1.6 Georgia,serif;color:#1a1f2b;max-width:760px;margin:0 auto;padding:28px 20px 60px}}h1{{font-size:28px;line-height:1.2}}h2{{font-size:20px;margin-top:28px;border-bottom:1px solid #ddd;padding-bottom:4px}}
 a{{color:#1d6f66;word-break:break-word}}li{{margin:4px 0}}.bar{{display:flex;gap:10px;margin-bottom:18px;font:14px system-ui,sans-serif}}.bar a,.bar button{{border:1px solid #1d6f66;padding:6px 12px;border-radius:6px;background:#fff;color:#1d6f66;text-decoration:none;cursor:pointer}}
-@media print{{.bar{{display:none}}}}</style></head><body><div class="bar"><a href="/webinar">\u2190 The Cold Window</a><button onclick="print()">Print</button></div>{body}</body></html>'''
+@media print{{.bar{{display:none}}}}</style></head><body><div class="bar"><a href="/webinar.html">\u2190 The Cold Window</a><button onclick="print()">Print</button></div>{body}</body></html>'''
 
 
 def schedule_from(md):
