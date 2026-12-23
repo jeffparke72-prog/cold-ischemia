@@ -1,6 +1,6 @@
 {
 "version": 3,
-"updated": "2026-12-23T17:50:16.712748+00:00",
+"updated": "2026-12-23T22:49:08.654680+00:00",
 "sources": [
 {
 "name": "PubMed: transplant, donation & kidney failure research",
@@ -94,17 +94,17 @@
 "name": "Google News: transplant & organ donation policy",
 "category": "News",
 "url": "https://news.google.com/rss/search?q=%22organ+transplant%22+OR+%22organ+donation%22+OR+%22organ+procurement%22+OR+OPTN+OR+UNOS+when:7d&hl=en-US&gl=US&ceid=US:en",
-"ok": true,
-"count": 30,
-"error": null
+"ok": false,
+"count": 0,
+"error": "ValueError: HTTPError: HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google News: kidney disease, dialysis & ESRD",
 "category": "News",
 "url": "https://news.google.com/rss/search?q=dialysis+OR+%22kidney+disease%22+OR+%22kidney+failure%22+OR+ESRD+OR+%22kidney+transplant%22+when:7d&hl=en-US&gl=US&ceid=US:en",
-"ok": true,
-"count": 30,
-"error": null
+"ok": false,
+"count": 0,
+"error": "ValueError: HTTPError: HTTP Error 429: Too Many Requests"
 },
 {
 "name": "KFF Health News",
@@ -132,6 +132,28 @@
 }
 ],
 "items": [
+{
+"title": "When Therapeutic Is Toxic: A Biopsy-Confirmed Case of Valproic Acid–Associated Acute Tubular Necrosis",
+"link": "https://www.sciencedirect.com/science/article/pii/S2590059526003626?dgcid=rss_sd_all",
+"summary": "By Gabriel Z. Salazar, Michael Asamoah, James M. Pullman, Dmitry Samsonov",
+"outlet": "",
+"published": "2026-12-23T22:48:16.091019+00:00",
+"id": "e51c664efbba9519",
+"source": "Kidney Medicine",
+"category": "Journals",
+"first_seen": "2026-12-23T22:49:08.654680+00:00"
+},
+{
+"title": "Delphi Consensus Framework for Glomerular Disease Centers of Excellence",
+"link": "https://www.sciencedirect.com/science/article/pii/S2468024926033760?dgcid=rss_sd_all",
+"summary": "By Zohreh Gholizadeh Ghozloujeh, Ali Poyan Mehr, Richard Glassock, Jai Radhakrishnan, Anjay Rastogi, Hans-Joachim Anders, Andreas Kronbichler, Jonathan E. Zuckerman, Maria José Soler, Duvuru Geetha, Jason M. Kidd, Dana V.…",
+"outlet": "",
+"published": "2026-12-23T22:48:15.532103+00:00",
+"id": "c25951b4c88b8751",
+"source": "Kidney International Reports",
+"category": "Journals",
+"first_seen": "2026-12-23T22:49:08.654680+00:00"
+},
 {
 "title": "This N.L. woman needs a kidney. So she put an ad for a donor on her car - CBC",
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNl9zZzVqTWtfWUNlLXRKVU1RaHAxM0xnOU1od2V1R0FZamRJWVJJOXJKZzBOWG5vTUxTRU1CM0hEcWFhUmpZWTRfZFFWYXRmVXV1a194S25NRXNzQV9xUVVYcXAwQkdnUER4WHlMbjktWmlZREpWM3BhZ2tjX1pzRXJVRmJFUkNadXVkdzZ4aw?oc=5",
@@ -230,6 +252,28 @@
 "source": "Google News: transplant & organ donation policy",
 "category": "News",
 "first_seen": "2026-12-23T17:50:16.712748+00:00"
+},
+{
+"title": "The Journey to Corneal Transplantation in Ghana: A Short History.",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43233438/",
+"summary": "Amoah K, Lartey S, Fordjuor G et al. International ophthalmology clinics",
+"outlet": "Int Ophthalmol Clin",
+"published": "2026-12-23T12:00:00+00:00",
+"id": "9016cdfb2b52e700",
+"source": "PubMed: transplant, donation & kidney failure research",
+"category": "Research",
+"first_seen": "2026-12-23T22:49:08.654680+00:00"
+},
+{
+"title": "Toward Standardized Portal Venous Flow Measurements in Pediatric Liver Transplantation.",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43233357/",
+"summary": "Moratilla-Lapeña L, Velayos M, Serradilla J et al. Transplantation",
+"outlet": "Transplantation",
+"published": "2026-12-23T12:00:00+00:00",
+"id": "99e94d5ba5fc9861",
+"source": "PubMed: living organ donation",
+"category": "Research",
+"first_seen": "2026-12-23T22:49:08.654680+00:00"
 },
 {
 "title": "Post-Donation Adjustment and Long-Term Follow-Up of Living Kidney Donors: An Explanatory Sequential Mixed-Methods Study.",
@@ -5584,50 +5628,6 @@
 "outlet": "Bloomberg Law News",
 "published": "2026-12-12T01:12:00+00:00",
 "id": "acd9db0bae243750",
-"source": "Google News: kidney disease, dialysis & ESRD",
-"category": "News",
-"first_seen": "2026-12-12T09:21:35.536789+00:00"
-},
-{
-"title": "Former OU softball player Tiare Jennings says she needs kidney transplant amid FSGS fight - KOKH",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZC1MdjBLdDJ4TUNoSkVEd0Y5LWFKWk8xbXNHclZaOXNsa0xsLVVlXzNFNkpCNTFvdW55eEx1T1ZWdVc3WGhSRkQ5aS1zazkxZEk1V1dpaWVDT01xUEs2RjA2T21EN0o5cmJEYUVlZ3hlVFJwcnV6eGJOakVQZmViSk5FM0txTHpuR1MzNnU4WmZRYVJ5V1p6VnI3Ni03VTNSVjQ5UURuRGlhTFpieUVIRzIzaUMzc1NSZ0Z3?oc=5",
-"summary": "Former OU softball player Tiare Jennings says she needs kidney transplant amid FSGS fight KOKH",
-"outlet": "KOKH",
-"published": "2026-12-11T23:56:19+00:00",
-"id": "c298794ec5143e62",
-"source": "Google News: kidney disease, dialysis & ESRD",
-"category": "News",
-"first_seen": "2026-12-12T09:21:35.536789+00:00"
-},
-{
-"title": "Arkansas Organ Donation Group Avoids CMS Decertification List - NewsBreak: Local News & Alerts",
-"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdklXU3hjQ2NxaTlMZXExeUZfa29nejROeG83YURyVGVHZlA0VmY4azJmdlRuLVIwOFNTMGw0VE5yMWJIck1vTHJnRnc4VWdTaFBzRmg1SVBreThjVjY5QzVQS0hPVDZ4V2VjeXBQSndhZnBaWm5PMy11QUs2UlRLbG5OcUNNeWRSMWRQRjJXUWViUnZDQkR0RzluV056SWZEN0FUTFdjcENwWExuTmk1RDZkcWlMaFZfbEl3ZGZDLWZWQUFOOFpJWDU5WlhQY21CWENWeDlTcXNNQm5PQnpmNG4xWmVzOHZ4cERNeDR2NTY?oc=5",
-"summary": "Arkansas Organ Donation Group Avoids CMS Decertification List NewsBreak: Local News & Alerts",
-"outlet": "NewsBreak: Local News & Alerts",
-"published": "2026-12-11T23:25:44+00:00",
-"id": "9cf07445326bfee5",
-"source": "Google News: transplant & organ donation policy",
-"category": "News",
-"first_seen": "2026-12-13T01:27:45.776771+00:00"
-},
-{
-"title": "Feds order Texas organ donation center to close, citing poor performance - Dallas News",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd2FKQUs0TkhXb0k5SUEzME8yNk1Yb25DanpoMklTdlE2M3NtQm9PTkFtZm9BeEJQSXNvS1dvWXg5eVRSaUxRVUJaalI4OHpsS2F5R09LZXRTQmJsNmVWOU5uWnFxaWVQSEpTUGFlT2RaYVU2Z2pxUkREdlFzQzV1TlR3OFhSRDBaZHlVOGlNRkJIMnkzZDJxMy01OHhKeXdOV05kaTNydGRtQQ?oc=5",
-"summary": "Feds order Texas organ donation center to close, citing poor performance Dallas News",
-"outlet": "Dallas News",
-"published": "2026-12-11T23:20:45+00:00",
-"id": "45af7a5087d400ad",
-"source": "Google News: transplant & organ donation policy",
-"category": "News",
-"first_seen": "2026-12-12T09:21:35.536789+00:00"
-},
-{
-"title": "Toxicological mechanisms of bisphenol A-induced chronic kidney disease: - Bioengineer.org",
-"link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNNlRDc0RvMEcyTmc4WTQ0MWM3QTZXNGQ4QkpwN3Q3emU1QzR2UjFfanQ3V0xwenExR3JVbzdUN1BQVl9SS1k2bXpmSHJDVmZhWjZvdDBBb3V2ZFhMV0xDeDRHTlg0UnlLSkhadU1FbEV0enZ6M1lQc3Q3S2lyUXQ1VGQzTThhcGx3X0c1UGlNMFpMRG9pQkxuclZ0ZGhfSS1aWnloQ0xUZ3Q1M2lWVERwOVBoQ0xMeGtLelJpWURUZmRwekxFRVdrUWdtam1XYlczajFQRE9jRG16NDZLTUNhTGZOcWl1Y1lodGRESXh6UFJrZE9ySDdwdy15UHZ2eVVubm9NTDR5elZqX0ZRNFUtSVlpREV6Sm41S1d1VnRNaUU0R2hiQkRabmxPTEJoMDVUdUZPWldvRjhwMDd3?oc=5",
-"summary": "Toxicological mechanisms of bisphenol A-induced chronic kidney disease: Bioengineer.org",
-"outlet": "Bioengineer.org",
-"published": "2026-12-11T21:38:41+00:00",
-"id": "362bd2be06a71819",
 "source": "Google News: kidney disease, dialysis & ESRD",
 "category": "News",
 "first_seen": "2026-12-12T09:21:35.536789+00:00"
