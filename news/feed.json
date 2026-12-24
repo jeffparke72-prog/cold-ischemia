@@ -1,6 +1,6 @@
 {
 "version": 3,
-"updated": "2026-12-23T22:49:08.654680+00:00",
+"updated": "2026-12-24T03:08:24.354562+00:00",
 "sources": [
 {
 "name": "PubMed: transplant, donation & kidney failure research",
@@ -78,9 +78,9 @@
 "name": "medRxiv: Nephrology preprints",
 "category": "Research",
 "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=Nephrology",
-"ok": true,
-"count": 30,
-"error": null
+"ok": false,
+"count": 0,
+"error": "ValueError: HTTPError: HTTP Error 500: Internal Server Error"
 },
 {
 "name": "Federal Register: organ transplant policy",
@@ -94,17 +94,17 @@
 "name": "Google News: transplant & organ donation policy",
 "category": "News",
 "url": "https://news.google.com/rss/search?q=%22organ+transplant%22+OR+%22organ+donation%22+OR+%22organ+procurement%22+OR+OPTN+OR+UNOS+when:7d&hl=en-US&gl=US&ceid=US:en",
-"ok": false,
-"count": 0,
-"error": "ValueError: HTTPError: HTTP Error 429: Too Many Requests"
+"ok": true,
+"count": 30,
+"error": null
 },
 {
 "name": "Google News: kidney disease, dialysis & ESRD",
 "category": "News",
 "url": "https://news.google.com/rss/search?q=dialysis+OR+%22kidney+disease%22+OR+%22kidney+failure%22+OR+ESRD+OR+%22kidney+transplant%22+when:7d&hl=en-US&gl=US&ceid=US:en",
-"ok": false,
-"count": 0,
-"error": "ValueError: HTTPError: HTTP Error 429: Too Many Requests"
+"ok": true,
+"count": 30,
+"error": null
 },
 {
 "name": "KFF Health News",
@@ -133,11 +133,33 @@
 ],
 "items": [
 {
+"title": "Rocky Mount Fire Department employee remains hopeful as she awaits lifesaving kidney transplant - WRAL",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHdNdlZuS2pacXFFeG1Eb2JoYXRxZk1XNlV6ZlpYS212eld2WUZ6R0VPUnJNcExHV1h4eWFYdlNEVDFvRXBjZkgtTFVzU0xHR0E4RWZHTUIwMlBDYnA0OHQ1UzBCeTVIYU05aDVCVnJ1b1owR252WjNRODluNE5ITXpyZkdqbWZzMHhTVXFVcFRMRDN0OGxN?oc=5",
+"summary": "Rocky Mount Fire Department employee remains hopeful as she awaits lifesaving kidney transplant WRAL",
+"outlet": "WRAL",
+"published": "2026-12-24T01:59:16+00:00",
+"id": "16eebc9d424556fe",
+"source": "Google News: kidney disease, dialysis & ESRD",
+"category": "News",
+"first_seen": "2026-12-24T03:08:24.354562+00:00"
+},
+{
+"title": "Korean father saves 5 lives through organ donation after brain hemorrhage - Chosunbiz",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX1ZsOHFwbmwtd2x3YkxHNi1GU2ZLZ2xuT0lIT1l2cmxJS3VsZ09jXzNfOHlXN0E2QXk4dGVQRTV1ZjVfOGNpSk5UbkVjMTFmMHd6MmNLSXFNUDhnUlgwc3RuV0g0blE0RVhTQ0Z4V0ZHWm9XWXZWMXJib1hlb0xxTdIBlAFBVV95cUxQUVJGX0xsTTFxLXBtbXlOeS02c041U3AxdkN0bzVFZFZkei04a2tSRVNDYmEtYjk5bDdfMGdDVmtWOG10TlVkLXpPWUkzWkFLME93M2dLTFhsb2hiNVZLR3FmVmdZUmJMVDZhOW1wVFdneFlVVFdQazV3dnVKZlZCcU1aT3dGSmRzRjYwcHFxck1zYXFi?oc=5",
+"summary": "Korean father saves 5 lives through organ donation after brain hemorrhage Chosunbiz",
+"outlet": "Chosunbiz",
+"published": "2026-12-24T00:52:00+00:00",
+"id": "78cd287d0712a8ff",
+"source": "Google News: transplant & organ donation policy",
+"category": "News",
+"first_seen": "2026-12-24T03:08:24.354562+00:00"
+},
+{
 "title": "When Therapeutic Is Toxic: A Biopsy-Confirmed Case of Valproic Acid–Associated Acute Tubular Necrosis",
 "link": "https://www.sciencedirect.com/science/article/pii/S2590059526003626?dgcid=rss_sd_all",
 "summary": "By Gabriel Z. Salazar, Michael Asamoah, James M. Pullman, Dmitry Samsonov",
 "outlet": "",
-"published": "2026-12-23T22:48:16.091019+00:00",
+"published": "2026-12-23T22:49:08.654680+00:00",
 "id": "e51c664efbba9519",
 "source": "Kidney Medicine",
 "category": "Journals",
@@ -148,11 +170,44 @@
 "link": "https://www.sciencedirect.com/science/article/pii/S2468024926033760?dgcid=rss_sd_all",
 "summary": "By Zohreh Gholizadeh Ghozloujeh, Ali Poyan Mehr, Richard Glassock, Jai Radhakrishnan, Anjay Rastogi, Hans-Joachim Anders, Andreas Kronbichler, Jonathan E. Zuckerman, Maria José Soler, Duvuru Geetha, Jason M. Kidd, Dana V.…",
 "outlet": "",
-"published": "2026-12-23T22:48:15.532103+00:00",
+"published": "2026-12-23T22:49:08.654680+00:00",
 "id": "c25951b4c88b8751",
 "source": "Kidney International Reports",
 "category": "Journals",
 "first_seen": "2026-12-23T22:49:08.654680+00:00"
+},
+{
+"title": "A year after kidney transplant, retired CBS 17 meteorologist Bill Reh celebrates gift of life - CBS 17",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ1l6ZmZhLUs4czNWS0FzNEJ2LTlfWnpCTFEwWjlnQlhTbk9vS0Y0eVU5V2xIVmU0cWRkcmVrMVBBamMxaU95QlUxU3NYTTJYUk5TekNkRmowVXZMNGx4ckF3dmRtb1lpMlNDekt4SXNtTkFzVUhtc3h3Z3NjUW9MekxOaW1rQ3lCQmNuRjY5QjVpMTJ1TDlXYU5fd0JkMEtUY21QcFpIdlRtX3N6UlhiOHBMUGtWQUF0SnBudkpNblFILXQ3eE1udkJBdXRDTm1UV0FBcktfSDLSAd4BQVVfeXFMTmEzSjRaR2NCRkVKWlRtZXFDRnJlLUY1VEJncTNJeHEyUE1EYU9oQlZOc3hTMEVRR3BoazNMMnlKcFRxVE0yRVctMWVBRTJtMWdrNG9UV3AyZGEyX1V0VldMbGIwbTJ3STJya2N3Sko2UnJJT1FoUmk2T1VUUTFpWU80UTF1eVV2QkxPdmVYOFFERENubFBBM1ZuTUo5NF8xWi1RUmYwZzFOMFl2eG9sd19teHdMOVc0djhBVUpiQWVtbmVXcnZqald4Y3NTb3NzeUFNMThYcEM0NzNEUnh3?oc=5",
+"summary": "A year after kidney transplant, retired CBS 17 meteorologist Bill Reh celebrates gift of life CBS 17",
+"outlet": "CBS 17",
+"published": "2026-12-23T22:35:09+00:00",
+"id": "1c85aa36e5a18317",
+"source": "Google News: kidney disease, dialysis & ESRD",
+"category": "News",
+"first_seen": "2026-12-24T03:08:24.354562+00:00"
+},
+{
+"title": "Bend man and his dog to ride 5,000 miles in support of organ donation - Your Oregon News",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzB0Sk9SSmVKbTRHQ1ZGYUE0RTV6a1BqajFrOHdoUFBiNlB2Q3FYUE5xV2ZMdlZLa09KTzJfMlFFM2RRRkdEdzM4Wmg3QllFVzlEV1hleHUyX3l5Q1hzN2V3RWs5bWxzekduaFVqaXdPbGdkeEk2SHprdEZ5MGxRVDJSQ0lFQlotUllHUlRFYjBobkJoQ29uZTZKVXNnU0w5WWJhYV9vRFJqMWc?oc=5",
+"summary": "Bend man and his dog to ride 5,000 miles in support of organ donation Your Oregon News",
+"outlet": "Your Oregon News",
+"published": "2026-12-23T21:47:26+00:00",
+"id": "70e6cbccca3042cc",
+"source": "Google News: transplant & organ donation policy",
+"category": "News",
+"first_seen": "2026-12-24T03:08:24.354562+00:00"
+},
+{
+"title": "In Brief: Troy parishioner in late-stage kidney failure seeks donor - Detroit Catholic",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNGFDa2U5T2ZiZWFKSlJmTW1MRHo1b1h3R0I1eWpzZ0RCMTdvRWtqMjAzUmJPNlhVSGpBaTFjTUNJSE1sWFp4OGx4VVBnSkl0XzJyellQLUpqVXgwd2E2dVRtcnlQZjJKX2htOHlfZmtYekMzaFJ2RHdJblVaOWZ6U2swOVFSUDhnOWtTWW45a014akM4RUhLUHVSeGVGRlJkS3NHQzRn?oc=5",
+"summary": "In Brief: Troy parishioner in late-stage kidney failure seeks donor Detroit Catholic",
+"outlet": "Detroit Catholic",
+"published": "2026-12-23T18:27:12+00:00",
+"id": "fc5f2e8e87e56d6f",
+"source": "Google News: kidney disease, dialysis & ESRD",
+"category": "News",
+"first_seen": "2026-12-24T03:08:24.354562+00:00"
 },
 {
 "title": "This N.L. woman needs a kidney. So she put an ad for a donor on her car - CBC",
@@ -170,11 +225,22 @@
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1RlZ1ZvdWU4NXRQbTFjblBSbW03Y3lYWHBWX3lQTHNMc1o1Y0FoNEJtZFlrS1c4TzFMWWVWRkd0Uk9ERU05LTFlMnRnUlFrNDZSTnMtX2ZyQmlwb2JKdkdOOGZCRU9QcENrVEFZQTN0alZ4dmFLTlRaSlhlODM4aVc0aWktNkZySFN2c0dNR3ZGZw?oc=5",
 "summary": "ESOT Consensus Maps Kidney Transplant Immunosuppression Choices Bioengineer.org",
 "outlet": "Bioengineer.org",
-"published": "2026-12-23T15:11:24+00:00",
+"published": "2026-12-23T15:12:20+00:00",
 "id": "7a0c8927b8d7be0d",
 "source": "Google News: kidney disease, dialysis & ESRD",
 "category": "News",
 "first_seen": "2026-12-23T17:50:16.712748+00:00"
+},
+{
+"title": "Pennsylvania Hospital Performs Its First Fully Robotic Kidney Transplant - Tomorrow’s World Today",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc29iWFhQOFMzTzJYLVgzazAzWm4xajN0YXhvQW9wdXVnbmZDbjBFajZJRTFxMW8tMGlZZkhRNlYtelV2UWdiN2FDYnFrSVNOSDY5OEFrTmFGZTdyT0p0SERsV1NrMWRwemRwS1JDUEhacGpVV1hJYzVRUUJQUW5sdUFIRVlrMW9xSWhjV3h1MUNyeTZHZEZoNWpqRldMR1J6UWMwdGhtVTVlSVE2cEx3XzBQLWc4SEdFQUE?oc=5",
+"summary": "Pennsylvania Hospital Performs Its First Fully Robotic Kidney Transplant Tomorrow’s World Today",
+"outlet": "Tomorrow’s World Today",
+"published": "2026-12-23T15:11:14+00:00",
+"id": "cf7e901bd8d75431",
+"source": "Google News: kidney disease, dialysis & ESRD",
+"category": "News",
+"first_seen": "2026-12-24T03:08:24.354562+00:00"
 },
 {
 "title": "This Day in History: December 23 Sees First Successful Kidney Transplant - RiverBender.com",
@@ -562,6 +628,17 @@
 "first_seen": "2026-12-22T23:29:34.917899+00:00"
 },
 {
+"title": "South Florida Donor Network Honors Organ Donors at Miami HEAT Game - South Florida Caribbean News",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90d0xiWkZKSHE5SzlKTWluTGV3SjJUaWM1ZGM3ekt2RlRteVMxOEVqa2JNSENDYmhCUC1fMVZxdHlEUGJPcjdxcVl3V0l0aXY3SjhoSEZrbWZIaWlraHZ1RWk0SHVGOVByUnFKbzR5M2pIeWJmdXhRaUZGVGo?oc=5",
+"summary": "South Florida Donor Network Honors Organ Donors at Miami HEAT Game South Florida Caribbean News",
+"outlet": "South Florida Caribbean News",
+"published": "2026-12-22T21:49:23+00:00",
+"id": "e19f841d3fb95de5",
+"source": "Google News: transplant & organ donation policy",
+"category": "News",
+"first_seen": "2026-12-23T17:50:16.712748+00:00"
+},
+{
 "title": "Kidney Disease-Focused LEAD Model Track Moves Upstream - HCI Innovation Group",
 "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVVZXNEZMYnUxMTN6U1F5NS1CYldkUVdqNEo3NjJ0Znc3U2tTa3E1RkFlUU1zNnNEUDBZRVJveG5fNTcxRTNlTm1NeVdZcXdmX1k5ZVdKNGNCLXRNWW84aC12QmY2QThVRmhjaDQ4aFdtZmRMc3ZGZWk1djU3aG8waDBGV0tnTG5UVXY1R2M2LTQ2ZDRUckJiU1JRWDI0czlKbWtUbXdiWGVWVDNJcVRpSEVEeE5FYkVIRzdLLVY5ZERRX3BOQldhb3VHVUVabEN3cW9PSlNQcE1lS25jTTVOZEpRR2dKUF9P?oc=5",
 "summary": "Kidney Disease-Focused LEAD Model Track Moves Upstream HCI Innovation Group",
@@ -637,6 +714,17 @@
 "source": "Google News: kidney disease, dialysis & ESRD",
 "category": "News",
 "first_seen": "2026-12-23T10:48:31.787144+00:00"
+},
+{
+"title": "Tuscaloosa County woman in stage 5 kidney failure asking for financial assistance - Yahoo",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHpZby0zeXYxRHhLcGg1cGQzMl9jSGNvUUtyTTF1b0hGSHBGSkhJdnJ6REpPdkFvUkVuRTNJVkFGWmxsVl9fcjJ1VnVZNjdpU0M0TDU1VFRvdlo2RTY2a2JRVkV6emxRY2Y2Q3hZcHNmMld2QnZWWV9oZFF3cnUyclNWUHE4TVNWR2F1YWJR?oc=5",
+"summary": "Tuscaloosa County woman in stage 5 kidney failure asking for financial assistance Yahoo",
+"outlet": "Yahoo",
+"published": "2026-12-22T17:39:38+00:00",
+"id": "8b7bfb743427da3a",
+"source": "Google News: kidney disease, dialysis & ESRD",
+"category": "News",
+"first_seen": "2026-12-24T03:08:24.354562+00:00"
 },
 {
 "title": "Illegal immigrant with kidney failure 'receiving full medical attention' in custody: ICE - KMTR",
@@ -782,6 +870,17 @@
 "first_seen": "2026-12-22T18:12:24.200874+00:00"
 },
 {
+"title": "DaVita Welcomes K-LEAD, Calls for Continued Progress in Improving Kidney Care Outcomes and Affordability - DaVita Kidney Care",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOclU3a3RfbGloYTd0QWl4UnZ5UWdyQXFwX2lnMUtiRHZDUHZlVWRYQmxueXpmWjlMdFZQTUl2Vk5qYU9xNXI1ZkFnM2YwOVBDLUNJdjVuRFpkWW9lYUFNSURKYnJ1TnRORE93cnNnd214bDIteXFYaGRTSmVLUXVnT1V4OVdsdmUxYnk3cEZnWTg5Mnl0Vl9scmxFQ3VITTczLW8wZGNXUm5iTmxxU1BjTWwyYjI4bk1hMm43ODRGbUJHdkRzemw3RE80RmtiZENWdFRDc09GNUVndUFSUUh2bmt2RHlfT3F6OU95d2t4SQ?oc=5",
+"summary": "DaVita Welcomes K-LEAD, Calls for Continued Progress in Improving Kidney Care Outcomes and Affordability DaVita Kidney Care",
+"outlet": "DaVita Kidney Care",
+"published": "2026-12-22T15:54:00+00:00",
+"id": "5e26086b08198cd2",
+"source": "Google News: kidney disease, dialysis & ESRD",
+"category": "News",
+"first_seen": "2026-12-24T03:08:24.354562+00:00"
+},
+{
 "title": "Woburn honors the life-changing gift of organ donation - WCVB",
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV21EOFN6aU5yNzkxLTdXazRqQTZzQktwbzJULTFwUTRSQ2FWNjJjZlBPdWJtSVVyamNtRm94aEUxdUNPTEtLejNGR1ZKQVgxMzNOci1CNWdsNjZrdU9laWJmRWo1dVdVc2hTbTMyTjF2TW5wdVV4NkJfTUw4OWJuaE1kdw?oc=5",
 "summary": "Woburn honors the life-changing gift of organ donation WCVB",
@@ -824,17 +923,6 @@
 "source": "Healio Nephrology",
 "category": "News",
 "first_seen": "2026-12-22T18:12:24.200874+00:00"
-},
-{
-"title": "South Florida Donor Network Honors Organ Donors at Miami HEAT Game - South Florida Caribbean News",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90d0xiWkZKSHE5SzlKTWluTGV3SjJUaWM1ZGM3ekt2RlRteVMxOEVqa2JNSENDYmhCUC1fMVZxdHlEUGJPcjdxcVl3V0l0aXY3SjhoSEZrbWZIaWlraHZ1RWk0SHVGOVByUnFKbzR5M2pIeWJmdXhRaUZGVGo?oc=5",
-"summary": "South Florida Donor Network Honors Organ Donors at Miami HEAT Game South Florida Caribbean News",
-"outlet": "South Florida Caribbean News",
-"published": "2026-12-22T12:46:52+00:00",
-"id": "e19f841d3fb95de5",
-"source": "Google News: transplant & organ donation policy",
-"category": "News",
-"first_seen": "2026-12-23T17:50:16.712748+00:00"
 },
 {
 "title": "Healthcare professionals needed in data center discussions",
@@ -934,6 +1022,17 @@
 "source": "Google News: transplant & organ donation policy",
 "category": "News",
 "first_seen": "2026-12-23T03:34:42.934044+00:00"
+},
+{
+"title": "Datos clave: AZIO no registra ingresos por IA; proyectos del Ejército por unos $144.6 millones esperan fianzas - TradingView",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FanRfWE5mb3pmQ0RPeFlkY0JIT2pDWmhFQjFZazN1WFlvTEZlbnk0WlZiLWt4VGhCRm9wOFZFczFpOWxFelR2NjA4cU5FMzQzWU5XR2VBTk42RllFVzdQOWJucXZieEplX2JZUERR?oc=5",
+"summary": "Datos clave: AZIO no registra ingresos por IA; proyectos del Ejército por unos $144.6 millones esperan fianzas TradingView",
+"outlet": "TradingView",
+"published": "2026-12-22T08:00:00+00:00",
+"id": "106c66832e65d798",
+"source": "Google News: transplant & organ donation policy",
+"category": "News",
+"first_seen": "2026-12-24T03:08:24.354562+00:00"
 },
 {
 "title": "SNUH researchers propose precision medicine approach to diabetic kidney disease - Korea Biomedical Review",
@@ -5532,105 +5631,6 @@
 "source": "Kidney Medicine",
 "category": "Journals",
 "first_seen": "2026-12-13T14:57:04.467032+00:00"
-},
-{
-"title": "Echocardiographic Surveillance in Pediatric Hemodialysis Patients: The Role of Age-adjusted Z-Scores for Early Detection of Diastolic Dysfunction",
-"link": "https://www.sciencedirect.com/science/article/pii/S2590059526004127?dgcid=rss_sd_all",
-"summary": "By Wacharee Seeherunvong, Chryso P. Katsoufis, Marissa J. DeFreitas, Tara Gavcovich, Sethuraman Swaminathan, Carolyn L. Abitbol, Michael Freundlich",
-"outlet": "",
-"published": "2026-12-12T12:00:00+00:00",
-"id": "9a58a38e937a0a78",
-"source": "Kidney Medicine",
-"category": "Journals",
-"first_seen": "2026-12-13T14:57:04.467032+00:00"
-},
-{
-"title": "Kidney Disease Review Maps Mitochondrial and Inflammatory Signals - Bioengineer.org",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSlZ1VTNSRWtJLXd1MVhtMkpYYk81SHlqTEpBSHRRVEQybHNKU3dOcEZDdjVxQ0VsZHFWNURlQjV4ckpabHZzTWY3M2JXTjVIaXlicHJWc1VJeHdBcFJJWG9pSjlHTGxOaTJacWF1ZjBuc3VRMEplYkgzTFFZWnpuT3QzdlVSRXNrdzNGYXFRbnJkLUJf?oc=5",
-"summary": "Kidney Disease Review Maps Mitochondrial and Inflammatory Signals Bioengineer.org",
-"outlet": "Bioengineer.org",
-"published": "2026-12-12T11:23:42+00:00",
-"id": "30cfdca8e9d6a2ab",
-"source": "Google News: kidney disease, dialysis & ESRD",
-"category": "News",
-"first_seen": "2026-12-13T01:27:45.776771+00:00"
-},
-{
-"title": "Feds target Hawaii organ donation coordinator for possible closure - Hawaii Tribune-Herald",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNWRvZ25KTFJzMjk0ZVdoZ016MEZOdnBIMWhUeUI2czl6aVNiQmhhUkV2QXRVenVGeXJ6U1dNRi1NRnU3U2xLdkRnLS1fdFNmaEExYUZHb1hBaGIxNEItRk80RU55UzRVMDN2NG80aGp0YWxmZG1hLU5HYmVQQW03bmxDWTdnbUN4MWhhUDNVSV9hU25LUmlZamJuYy1KdlBia1l2eVJTZURnOHpfYXBqVDZ5VWdjU180QUlDS3VsNGNCLTFNOHc?oc=5",
-"summary": "Feds target Hawaii organ donation coordinator for possible closure Hawaii Tribune-Herald",
-"outlet": "Hawaii Tribune-Herald",
-"published": "2026-12-12T10:09:00+00:00",
-"id": "e41298e09fc0ca60",
-"source": "Google News: transplant & organ donation policy",
-"category": "News",
-"first_seen": "2026-12-13T14:57:04.467032+00:00"
-},
-{
-"title": "Army Veteran and Single Mom of 4 Has Waited 11 Years for a Lifesaving Kidney Donor - Military.com",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU1lkOXNnT3BFbjBEZXpuNXR0a1dJZ3Zab2Fla0Vza245bTZRYXdIbGlaQVpBM0w1SUMwUEZfZmY0MVp5QTJZODhHSWZMUm5ONEQ5MktsaXhaV2psQlFpZXhCV2NZc3VDZU9XVjJYRDdaa0tNbXpzU0luNURnZ3gxQ3BUVy1hNjZvR0JzRFVKNFVjRGpUZGxVVXZB?oc=5",
-"summary": "Army Veteran and Single Mom of 4 Has Waited 11 Years for a Lifesaving Kidney Donor Military.com",
-"outlet": "Military.com",
-"published": "2026-12-12T10:00:15+00:00",
-"id": "60c9e473fe6830f8",
-"source": "Google News: kidney disease, dialysis & ESRD",
-"category": "News",
-"first_seen": "2026-12-13T01:27:45.776771+00:00"
-},
-{
-"title": "Bariatric Surgery Benefits Obese Patients With Kidney Disease - General Surgery News",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcUdRQlA0SzBDMERNX3VtUVVqc0ZGeXcyZjZRa0VOT0xabGtNTldaa3dnOFFpbU9ueXh2UWZXX0hTclpHblJZXzE4QUpEQ1VRVXR1Z0JrMW9tZ3FjUVFSOWdjcUhJUEFackMxZkdNUjNpd1lhRDVlRVZxcURPVzJNd0NtS1pTQ0xIZExtY3ZqUGNldW5wR2RLSml0SUhCRFlHd1lFcjREc3JKbjZEaFNPNTV3NmRZSnlyWDFydU5CU1RfZThEUFBOeldUUW0?oc=5",
-"summary": "Bariatric Surgery Benefits Obese Patients With Kidney Disease General Surgery News",
-"outlet": "General Surgery News",
-"published": "2026-12-12T08:57:36+00:00",
-"id": "2ccc45c58a65d1a5",
-"source": "Google News: kidney disease, dialysis & ESRD",
-"category": "News",
-"first_seen": "2026-12-12T09:21:35.536789+00:00"
-},
-{
-"title": "U.S. to decertify 10 organ donation groups in largest ever crackdown - The Washington Post",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVdlMDR5bnRTSFljOWlDeUg2MVQyNVBJNGZyRTg5ZXd6dHJmUDNfWm0tdFYtM1hIaFNid3FYdlVMMlNsTDZsRFhSWmw0UnMyQ043RlNqTlk2Nl96cjNmdHBPY2FCdHlEYjR4OXl2SmhvdEZIVTV4cEFFU3NzNVd1S1NUN3czVXU1U0tKWGpyVUl0SF9rM0tTWFE3VlRzTlVPWGF3VjhKamdjQ3lNLUxj?oc=5",
-"summary": "U.S. to decertify 10 organ donation groups in largest ever crackdown The Washington Post",
-"outlet": "The Washington Post",
-"published": "2026-12-12T05:48:40+00:00",
-"id": "01a98af66a81fa62",
-"source": "Google News: transplant & organ donation policy",
-"category": "News",
-"first_seen": "2026-12-12T09:21:35.536789+00:00"
-},
-{
-"title": "Peritoneal Dialysis AI-Nurse Drafts Received Higher Ratings Than Nurse-Only Drafts - Bioengineer.org",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbU9mTVpGdHB2NnpJY2lkVG1sMDV5OUI3dklWV08yQ1lsWTZHU0FmRWgxS29KVEZDRlc1ZHFyaFJvNEdVNXlja2NpQ21VVFZ1dklBTWV1dUFNZUUxSDhiNVBGTHpQbV9xX3Vad2NTQkY0cTQ3SUlyQm95V2FZejlvUk9HWU9GX1dMZUFOckctMTR6V3ZmWEVjWmRsYThTNmk1RHRsYXI4WDJ5NlE?oc=5",
-"summary": "Peritoneal Dialysis AI-Nurse Drafts Received Higher Ratings Than Nurse-Only Drafts Bioengineer.org",
-"outlet": "Bioengineer.org",
-"published": "2026-12-12T02:53:42+00:00",
-"id": "9e7c68d0a5793cc3",
-"source": "Google News: kidney disease, dialysis & ESRD",
-"category": "News",
-"first_seen": "2026-12-12T09:21:35.536789+00:00"
-},
-{
-"title": "ARNi Linked to Lower Risks in Heart Failure With Acute Kidney Disease - Bioengineer.org",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk1FQ21ySVhxMkpQY194NmgwU0RoZ2lSYkN6Szk3NE5TSGVjblJBWU45RHhpOHdZTnd0NTZ1Y3V3cDA5MFU2NDdNWnMxdUttTWMwQTlLb0NjYWhTU0FSSVk0aWVJeVVPT0JfSEctdGNLQzgxVnNzN3lkRjV2MXYxcmExRUpFSHdZODRpOUFuSUxwNTJmaTVPRlVB?oc=5",
-"summary": "ARNi Linked to Lower Risks in Heart Failure With Acute Kidney Disease Bioengineer.org",
-"outlet": "Bioengineer.org",
-"published": "2026-12-12T02:23:42+00:00",
-"id": "d4ae49b645dd1a4f",
-"source": "Google News: kidney disease, dialysis & ESRD",
-"category": "News",
-"first_seen": "2026-12-12T09:21:35.536789+00:00"
-},
-{
-"title": "Kidney Transplant Discrimination Class Action Can Go to Trial - Bloomberg Law News",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWh5dUJQeWk5UENZLW9BeWxEVGg3aTRyaloxMlNLcnRwM0h0MlRmZXVPVi1ZSnhENENSd3NqX1JWSG5MR01rME93MnpJRlVDVXg4QnpoQktQWmhyMVMyWWNXbDJCc0tPSkxkT18yRTRRM05TVUtSbURmNVpGQWpfeUNXS2VCMWd5YVpqNklvRzRoS3pZNjFhSnBON2NiZ2dRWEwtRw?oc=5",
-"summary": "Kidney Transplant Discrimination Class Action Can Go to Trial Bloomberg Law News",
-"outlet": "Bloomberg Law News",
-"published": "2026-12-12T01:12:00+00:00",
-"id": "acd9db0bae243750",
-"source": "Google News: kidney disease, dialysis & ESRD",
-"category": "News",
-"first_seen": "2026-12-12T09:21:35.536789+00:00"
 }
 ]
 }
