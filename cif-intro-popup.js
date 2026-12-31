@@ -241,7 +241,9 @@
     document.body.appendChild(pill);
     initAudio();
     if (reduceMotion || seen) { showPillOnly(); return; }
-    setTimeout(open, OPEN_DELAY_MS);
+    /* wait until the opening statement (cif-opening.js) has finished or been skipped */
+    var go = function () { setTimeout(open, OPEN_DELAY_MS); };
+    if (window.cifOpening) window.cifOpening.onDone(go); else go();
   }
   if (document.readyState === 'complete') boot();
   else window.addEventListener('load', boot);

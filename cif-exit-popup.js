@@ -448,6 +448,7 @@
 
   function open(href) {
     if (shown) return;
+    if (window.cifOpening && !window.cifOpening.done) return;   /* never over the opening statement */
     var intro = document.querySelector('.cifp');
     if (intro && !intro.hidden) return;              /* never over the introduction pop-up */
     shown = true; pendingHref = href || null;
