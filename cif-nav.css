@@ -24,6 +24,9 @@ nav.cifnav .cn-dd a.on{color:#c8902a}
 nav.cifnav .cn-r{display:flex;gap:8px;flex-shrink:0}
 nav.cifnav .cn-r a{font-size:10px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:8px 14px;border-radius:2px;white-space:nowrap}
 nav.cifnav .cn-t{color:rgba(216,207,196,.68);border:1px solid rgba(100,140,200,.26)}
+nav.cifnav .cn-play{color:#030509;background:#e8b84a;border-color:#e8b84a;font-weight:600}
+nav.cifnav .cn-play:hover{background:#ffd873;color:#030509}
+@media(min-width:901px) and (max-width:1240px){nav.cifnav .cn-b{display:none}nav.cifnav .cn-gb{padding:0 8px;letter-spacing:1px;gap:5px}nav.cifnav .cn-r a{padding:8px 10px;letter-spacing:1px}}
 nav.cifnav .cn-t:hover{color:#c8902a;border-color:rgba(200,144,42,.55)}
 nav.cifnav .cn-s{color:#e8b84a;border-color:rgba(232,184,74,.6);background:rgba(200,144,42,.1)}
 nav.cifnav .cn-s:hover{background:rgba(200,144,42,.22);color:#f3d27a}

@@ -1,0 +1,4179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>18 Holes Through the System | Cold Ischemia Foundation</title>
+<meta name="description" content="A free 18-hole mini-golf game from the Cold Ischemia Foundation. Putt past red tape, gatekeepers and sponsor sand, answer the question at every hole, and open the ledger." />
+<link rel="icon" type="image/png" href="../cold-ischemia-logo-mark.png" />
+<link rel="canonical" href="https://www.coldischemia.foundation/18-holes/" />
+<meta name="theme-color" content="#060f1c" />
+<meta property="og:type" content="website" /><meta property="og:site_name" content="Cold Ischemia Foundation" />
+<meta property="og:title" content="18 Holes Through the System" />
+<meta property="og:description" content="Putt past red tape, gatekeepers and sponsor sand. Answer right and the ball stays down. Answer wrong and it flies back to the tee. Free, no sign-up." />
+<meta property="og:url" content="https://www.coldischemia.foundation/18-holes/" /><meta property="og:image" content="https://www.coldischemia.foundation/18-holes/share.jpg" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://www.coldischemia.foundation/18-holes/share.jpg" />
+<style>
+  @font-face { font-family: "CIF Anton"; src: url(../fonts/anton-400-normal.woff2) format("woff2"); font-display: swap; }
+  @font-face { font-family: "CIF Playfair"; src: url(../fonts/playfairdisplay-900-normal.woff2) format("woff2"); font-weight: 600 900; font-display: swap; }
+  :root {
+    --navy-950: #060f1c;
+    --navy-900: #0b182c;
+    --navy-850: #10213b;
+    --navy-800: #162b4b;
+    --navy-700: #1f3961;
+    --gold-500: #c9a44c;
+    --gold-400: #e0be68;
+    --gold-300: #efd797;
+    --gold-700: #8c6d27;
+    --ivory: #f6f2e8;
+    --ivory-dim: #cfd5df;
+    --muted: #8c98ab;
+    --turf-dark: #18443a;
+    --turf-mid: #1f5347;
+    --turf-light: #256153;
+    --crimson: #c23b4b;
+    --crimson-soft: rgba(194, 59, 75, 0.16);
+    --amber: #d98d2b;
+    --emerald: #2ea37a;
+    --emerald-soft: rgba(46, 163, 122, 0.16);
+    --border: rgba(201, 164, 76, 0.24);
+    --border-strong: rgba(201, 164, 76, 0.48);
+    --shadow-lg: 0 24px 60px rgba(2, 6, 15, 0.65);
+    --display: "CIF Anton", "Bebas Neue", Impact, sans-serif;
+    --serif: "CIF Playfair", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background:
+      radial-gradient(ellipse 100% 70% at 50% 0%, #152b4c 0%, var(--navy-900) 48%, var(--navy-950) 100%);
+    color: var(--ivory);
+    font-family: var(--sans);
+    overflow-x: hidden;
+  }
+
+  body.embed-mode {
+    background: var(--navy-900);
+  }
+
+  body.modal-open {
+    overflow: hidden;
+  }
+
+  /* App Shell */
+  .app {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 10px 12px 16px;
+    gap: 10px;
+  }
+
+  body.embed-mode .app {
+    padding: 6px 8px 10px;
+    gap: 8px;
+  }
+
+  /* Top Bar */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 12px;
+    background: linear-gradient(180deg, rgba(22, 43, 75, 0.92), rgba(11, 24, 44, 0.95));
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    flex-wrap: nowrap;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+    color: inherit;
+    text-align: left;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    background: linear-gradient(145deg, #1b3459, #0d1d35);
+    border: 1px solid var(--border-strong);
+    box-shadow: inset 0 1px 0 rgba(239, 215, 151, 0.28);
+  }
+
+  .brand-text {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+
+  .brand-eyebrow {
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold-400);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .brand-title {
+    font-family: var(--serif);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ivory);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hud-stats {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .stat-chip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 46px;
+    padding: 4px 8px;
+    border-radius: 9px;
+    background: rgba(6, 15, 28, 0.55);
+    border: 1px solid rgba(201, 164, 76, 0.18);
+  }
+
+  .stat-label {
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .stat-val {
+    font-family: var(--mono);
+    font-size: 15px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--ivory);
+    line-height: 1.15;
+  }
+
+  .stat-val.gold { color: var(--gold-400); }
+  .stat-val.penalty { color: #f07d88; }
+
+  .topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: rgba(11, 24, 44, 0.8);
+    color: var(--ivory-dim);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s, color 0.15s, transform 0.1s;
+    padding: 0;
+  }
+
+  .icon-btn:hover {
+    border-color: var(--gold-400);
+    color: var(--gold-300);
+    background: rgba(201, 164, 76, 0.12);
+  }
+
+  .icon-btn:active { transform: scale(0.95); }
+  .icon-btn.active {
+    border-color: var(--gold-400);
+    background: rgba(201, 164, 76, 0.18);
+    color: var(--gold-300);
+  }
+
+  /* Compact Hole Banner (shown on mobile & tight embeds) */
+  .hole-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 7px 12px;
+    background: rgba(16, 33, 59, 0.78);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+  }
+
+  .hole-strip-left {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+  }
+
+  .hole-badge {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--navy-950);
+    background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
+    padding: 3px 8px;
+    border-radius: 6px;
+    flex-shrink: 0;
+    letter-spacing: 0.04em;
+  }
+
+  .hole-strip-name {
+    font-family: var(--serif);
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ivory);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hole-strip-meta {
+    font-size: 11px;
+    color: var(--gold-300);
+    font-family: var(--mono);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* Main Stage Grid */
+  .stage {
+    flex: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+    justify-items: center;
+  }
+
+  @media (min-width: 880px) {
+    .hole-strip { display: none; }
+    .stage {
+      grid-template-columns: minmax(340px, 460px) minmax(0, 1fr);
+      justify-items: stretch;
+      align-items: stretch;
+    }
+  }
+
+  /* Canvas Frame */
+  .course-shell {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .canvas-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 420 / 640;
+    max-height: calc(100dvh - 165px);
+    max-width: calc((100dvh - 165px) * (420 / 640));
+    border-radius: 20px;
+    background: #0d1a2e;
+    border: 2px solid var(--gold-700);
+    box-shadow:
+      0 0 0 1px rgba(239, 215, 151, 0.2),
+      var(--shadow-lg);
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  @media (min-width: 880px) {
+    .canvas-frame {
+      max-height: calc(100dvh - 118px);
+      max-width: 460px;
+    }
+  }
+
+  canvas#golfCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: crosshair;
+  }
+
+  .canvas-flash {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    border-radius: 18px;
+  }
+
+  .canvas-flash.error {
+    background: radial-gradient(circle at center, rgba(194, 59, 75, 0.08), rgba(194, 59, 75, 0.42));
+    box-shadow: inset 0 0 0 4px var(--crimson);
+  }
+
+  .canvas-flash.success {
+    background: radial-gradient(circle at center, rgba(224, 190, 104, 0.14), rgba(46, 163, 122, 0.28));
+    box-shadow: inset 0 0 0 4px var(--gold-400);
+  }
+
+  .aim-hint {
+    width: 100%;
+    max-width: 460px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--ivory-dim);
+    min-height: 18px;
+    letter-spacing: 0.01em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .aim-hint .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 99px;
+    background: var(--gold-400);
+    display: inline-block;
+  }
+
+  .floating-banner {
+    position: absolute;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-8px);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s, transform 0.25s;
+    z-index: 6;
+    white-space: nowrap;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  }
+
+  .floating-banner.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  .floating-banner.penalty {
+    background: var(--crimson);
+    color: #fff;
+    border: 1px solid #f7a6af;
+  }
+
+  .floating-banner.unlock {
+    background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
+    color: var(--navy-950);
+  }
+
+  .floating-banner.sunk {
+    background: linear-gradient(135deg, #2ea37a, #1d7557);
+    color: #fff;
+    border: 1px solid #8be3c2;
+  }
+
+  /* Companion Side Rail (Desktop) */
+  .side-rail {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  @media (min-width: 880px) {
+    .side-rail { display: flex; }
+  }
+
+  .panel {
+    background: linear-gradient(180deg, rgba(22, 43, 75, 0.82), rgba(11, 24, 44, 0.9));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: 0 12px 32px rgba(2, 6, 15, 0.35);
+  }
+
+  .panel-eyebrow {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold-400);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .hole-title-lg {
+    font-family: var(--serif);
+    font-size: 28px;
+    line-height: 1.12;
+    margin: 0 0 8px;
+    color: var(--ivory);
+    letter-spacing: -0.01em;
+  }
+
+  .hole-subtitle {
+    margin: 0 0 14px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ivory-dim);
+  }
+
+  .hole-stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(201, 164, 76, 0.18);
+  }
+
+  .mini-stat {
+    background: rgba(6, 15, 28, 0.5);
+    border: 1px solid rgba(201, 164, 76, 0.16);
+    border-radius: 10px;
+    padding: 8px 10px;
+  }
+
+  .mini-stat .k {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .mini-stat .v {
+    font-family: var(--mono);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ivory);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .mini-stat .v.gold { color: var(--gold-400); }
+  .mini-stat .v.crimson { color: #f07d88; }
+
+  /* Obstacle Legend */
+  .legend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--ivory-dim);
+    padding: 7px 9px;
+    border-radius: 9px;
+    background: rgba(6, 15, 28, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .legend-item.active-obs {
+    border-color: rgba(201, 164, 76, 0.42);
+    background: rgba(201, 164, 76, 0.09);
+    color: var(--ivory);
+  }
+
+  .swatch {
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+
+  .swatch.gate { background: repeating-linear-gradient(-45deg, #c23b4b, #c23b4b 3px, #f2c4ca 3px, #f2c4ca 6px); border: 1px solid #f2c4ca; }
+  .swatch.pa { background: linear-gradient(180deg, #e5a340, #9d5f11); border: 1px solid #f6cf8a; }
+  .swatch.sand { background: radial-gradient(circle at 35% 35%, #e2c57e, #a57d34); border: 1px solid #f0d797; border-radius: 99px; }
+  .swatch.keeper { background: radial-gradient(circle at 35% 35%, #d64e5f, #4c111a); border: 1.5px solid var(--gold-400); border-radius: 99px; }
+  .swatch.boost { background: linear-gradient(90deg, #1e7356, #d9b65c); border: 1px solid #a9e5cd; }
+  .swatch.switch { background: radial-gradient(circle, var(--gold-300), var(--gold-700)); border: 1.5px solid #fff3cf; border-radius: 99px; }
+
+  /* 18-hole quick selector map */
+  .hole-dots-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .nine-label {
+    font-size: 10px;
+    font-family: var(--mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .hole-dots {
+    display: grid;
+    grid-template-columns: repeat(9, minmax(0, 1fr));
+    gap: 5px;
+  }
+
+  .hole-dot {
+    height: 30px;
+    border-radius: 7px;
+    border: 1px solid rgba(201, 164, 76, 0.22);
+    background: rgba(6, 15, 28, 0.6);
+    color: var(--ivory-dim);
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: all 0.15s;
+    padding: 0;
+  }
+
+  .hole-dot:hover {
+    border-color: var(--gold-400);
+    color: var(--gold-300);
+  }
+
+  .hole-dot.current {
+    border-color: var(--gold-300);
+    background: linear-gradient(135deg, var(--gold-400), var(--gold-700));
+    color: var(--navy-950);
+    box-shadow: 0 0 0 2px rgba(224, 190, 104, 0.25);
+  }
+
+  .hole-dot.done {
+    background: rgba(46, 163, 122, 0.25);
+    border-color: rgba(46, 163, 122, 0.65);
+    color: #b7f2da;
+  }
+
+  .hole-dot.done.current {
+    background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
+    color: var(--navy-950);
+  }
+
+  .rail-footer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 10px;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 16px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.1s, filter 0.15s, border-color 0.15s, background 0.15s;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+
+  .btn:active { transform: scale(0.97); }
+
+  .btn-gold {
+    background: linear-gradient(180deg, var(--gold-300) 0%, var(--gold-500) 100%);
+    color: var(--navy-950);
+    border-color: #f4e2ad;
+    box-shadow: 0 8px 20px rgba(201, 164, 76, 0.28);
+  }
+
+  .btn-gold:hover { filter: brightness(1.06); }
+
+  .btn-ghost {
+    background: rgba(11, 24, 44, 0.72);
+    color: var(--ivory);
+    border-color: var(--border-strong);
+  }
+
+  .btn-ghost:hover {
+    background: rgba(201, 164, 76, 0.14);
+    border-color: var(--gold-400);
+  }
+
+  .btn-crimson {
+    background: linear-gradient(180deg, #d84b5c, #a82e3d);
+    color: #fff;
+    border-color: #f49ca6;
+  }
+
+  .btn-sm {
+    padding: 7px 12px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .btn-lg {
+    padding: 13px 22px;
+    font-size: 15px;
+    border-radius: 12px;
+  }
+
+  /* Overlays / Modals */
+  .overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 75;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    background: rgba(4, 10, 20, 0.8);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease;
+  }
+
+  .overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .modal {
+    width: 100%;
+    max-width: 560px;
+    max-height: calc(100dvh - 28px);
+    overflow-y: auto;
+    background: linear-gradient(180deg, #132541 0%, #0a1628 100%);
+    border: 1px solid var(--border-strong);
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg), 0 0 0 1px rgba(239, 215, 151, 0.08);
+    padding: 22px 22px 20px;
+    transform: translateY(14px) scale(0.98);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .overlay.open .modal {
+    transform: translateY(0) scale(1);
+  }
+
+  .modal-wide { max-width: 720px; }
+
+  .modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  .modal-kicker {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold-400);
+    margin-bottom: 5px;
+    font-weight: 700;
+  }
+
+  .modal-title {
+    font-family: var(--serif);
+    font-size: 24px;
+    line-height: 1.18;
+    margin: 0;
+    color: var(--ivory);
+  }
+
+  .modal-close {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: rgba(6, 15, 28, 0.5);
+    color: var(--ivory-dim);
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+
+  .modal-close:hover {
+    border-color: var(--gold-400);
+    color: var(--ivory);
+  }
+
+  /* Title Screen */
+  .title-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background:
+      radial-gradient(circle at 50% 18%, rgba(201, 164, 76, 0.14), transparent 46%),
+      linear-gradient(180deg, rgba(8, 17, 32, 0.88) 0%, rgba(6, 13, 25, 0.96) 100%);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    overflow-y: auto;
+  }
+
+  .title-screen.hidden { display: none; }
+
+  .title-card {
+    width: 100%;
+    max-width: 560px;
+    padding: 32px 26px 26px;
+    border-radius: 24px;
+    background: linear-gradient(180deg, rgba(22, 43, 75, 0.94), rgba(10, 22, 40, 0.98));
+    border: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-lg), inset 0 1px 0 rgba(239, 215, 151, 0.25);
+    text-align: center;
+  }
+
+  .crest {
+    width: 66px;
+    height: 66px;
+    margin: 0 auto 14px;
+    border-radius: 18px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #1b3459, #091526);
+    border: 1.5px solid var(--gold-400);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(239, 215, 151, 0.35);
+  }
+
+  .title-eyebrow {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-400);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .title-h1 {
+    font-family: var(--serif);
+    font-size: clamp(32px, 6.2vw, 46px);
+    line-height: 1.06;
+    margin: 0 0 12px;
+    color: var(--ivory);
+    letter-spacing: -0.015em;
+  }
+
+  .title-lead {
+    margin: 0 auto 20px;
+    max-width: 440px;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--ivory-dim);
+  }
+
+  .title-rules {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 22px;
+    text-align: left;
+  }
+
+  @media (max-width: 480px) {
+    .title-rules { grid-template-columns: 1fr; }
+    .title-card { padding: 24px 18px 20px; }
+  }
+
+  .rule-tile {
+    padding: 10px 11px;
+    border-radius: 12px;
+    background: rgba(6, 15, 28, 0.56);
+    border: 1px solid rgba(201, 164, 76, 0.2);
+  }
+
+  .rule-tile strong {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold-300);
+    font-family: var(--mono);
+    margin-bottom: 4px;
+  }
+
+  .rule-tile span {
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--ivory-dim);
+  }
+
+  .title-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .title-actions .btn-lg { width: 100%; max-width: 310px; }
+
+  .title-sub-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 2px;
+  }
+
+  .title-domain {
+    margin-top: 16px;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+  }
+
+  /* Quiz Modal */
+  .quiz-prompt {
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.38;
+    color: var(--ivory);
+    margin: 6px 0 16px;
+  }
+
+  .quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .quiz-option {
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(6, 15, 28, 0.65);
+    border: 1px solid rgba(201, 164, 76, 0.28);
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: border-color 0.14s, background 0.14s, transform 0.08s;
+  }
+
+  .quiz-option:hover:not(:disabled) {
+    border-color: var(--gold-400);
+    background: rgba(201, 164, 76, 0.12);
+  }
+
+  .quiz-option:active:not(:disabled) { transform: scale(0.99); }
+  .quiz-option:disabled { cursor: default; }
+
+  .quiz-option .key-num {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(201, 164, 76, 0.16);
+    border: 1px solid rgba(201, 164, 76, 0.4);
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gold-300);
+  }
+
+  .quiz-option.selected-correct {
+    background: var(--emerald-soft);
+    border-color: var(--emerald);
+  }
+
+  .quiz-option.selected-correct .key-num {
+    background: var(--emerald);
+    color: #fff;
+    border-color: #8ee8c7;
+  }
+
+  .quiz-option.selected-wrong {
+    background: var(--crimson-soft);
+    border-color: var(--crimson);
+  }
+
+  .quiz-option.selected-wrong .key-num {
+    background: var(--crimson);
+    color: #fff;
+    border-color: #f6a4ae;
+  }
+
+  .quiz-feedback {
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-radius: 13px;
+    font-size: 13.5px;
+    line-height: 1.52;
+  }
+
+  .quiz-feedback.correct {
+    background: rgba(46, 163, 122, 0.12);
+    border: 1px solid rgba(46, 163, 122, 0.45);
+  }
+
+  .quiz-feedback.wrong {
+    background: rgba(194, 59, 75, 0.13);
+    border: 1px solid rgba(194, 59, 75, 0.5);
+  }
+
+  .feedback-status {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .quiz-feedback.correct .feedback-status { color: #7be2ba; }
+  .quiz-feedback.wrong .feedback-status { color: #f69aa4; }
+
+  .source-box {
+    margin-top: 10px;
+    padding: 9px 11px;
+    border-radius: 9px;
+    background: rgba(6, 15, 28, 0.55);
+    border: 1px dashed rgba(201, 164, 76, 0.35);
+    font-family: var(--mono);
+    font-size: 11px;
+    line-height: 1.45;
+    color: var(--gold-300);
+  }
+
+  .source-box .src-tag {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: rgba(201, 164, 76, 0.18);
+    color: var(--gold-300);
+    font-size: 10px;
+    margin-right: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .quiz-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+
+  /* Scorecard Table */
+  .scorecard-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  @media (max-width: 480px) {
+    .scorecard-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  .summary-tile {
+    background: rgba(6, 15, 28, 0.58);
+    border: 1px solid rgba(201, 164, 76, 0.22);
+    border-radius: 11px;
+    padding: 10px 12px;
+    text-align: center;
+  }
+
+  .summary-tile .k {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    display: block;
+  }
+
+  .summary-tile .v {
+    font-family: var(--mono);
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--ivory);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .summary-tile .v.gold { color: var(--gold-400); }
+  .summary-tile .v.crimson { color: #f07d88; }
+
+  .score-table-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: rgba(6, 15, 28, 0.45);
+  }
+
+  table.score-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+    min-width: 430px;
+  }
+
+  .score-table th, .score-table td {
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .score-table th {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold-400);
+    background: rgba(16, 33, 59, 0.72);
+    position: sticky;
+    top: 0;
+  }
+
+  .score-table tr.nine-sep td {
+    background: rgba(201, 164, 76, 0.1);
+    color: var(--gold-300);
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+
+  .score-table tr.hole-row {
+    cursor: pointer;
+    transition: background 0.12s;
+  }
+
+  .score-table tr.hole-row:hover {
+    background: rgba(201, 164, 76, 0.08);
+  }
+
+  .score-table td.num, .score-table th.num {
+    text-align: right;
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .status-pill {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 99px;
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+  }
+
+  .status-pill.done { background: rgba(46, 163, 122, 0.22); color: #84e8c0; }
+  .status-pill.open { background: rgba(255, 255, 255, 0.07); color: var(--muted); }
+  .status-pill.active { background: rgba(201, 164, 76, 0.25); color: var(--gold-300); }
+
+  /* Final Webinar Screen */
+  .ledger-hero {
+    text-align: center;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(201, 164, 76, 0.24);
+    margin-bottom: 16px;
+  }
+
+  .rank-badge {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: rgba(201, 164, 76, 0.18);
+    border: 1px solid var(--border-strong);
+    color: var(--gold-300);
+    margin-bottom: 8px;
+  }
+
+  .share-grid-preview {
+    font-family: var(--mono);
+    font-size: 12px;
+    line-height: 1.5;
+    background: rgba(6, 15, 28, 0.65);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 12px 14px;
+    color: var(--ivory-dim);
+    white-space: pre-wrap;
+    margin: 12px 0;
+  }
+
+  .webinar-cta {
+    margin-top: 16px;
+    padding: 18px 18px 16px;
+    border-radius: 16px;
+    background:
+      radial-gradient(circle at 90% 10%, rgba(224, 190, 104, 0.22), transparent 55%),
+      linear-gradient(135deg, #1b365d, #0f213d);
+    border: 1.5px solid var(--gold-400);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+    text-align: left;
+  }
+
+  .webinar-cta h3 {
+    font-family: var(--serif);
+    font-size: 21px;
+    margin: 4px 0 6px;
+    color: var(--ivory);
+  }
+
+  .webinar-cta p {
+    margin: 0 0 12px;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--ivory-dim);
+  }
+
+  .webinar-date {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--gold-300);
+    margin-bottom: 12px;
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: rgba(6, 15, 28, 0.45);
+    border: 1px dashed rgba(224, 190, 104, 0.45);
+  }
+
+  .code-box {
+    width: 100%;
+    min-height: 158px;
+    padding: 11px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #050c18;
+    color: #e6d19a;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    line-height: 1.45;
+    resize: vertical;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: #0d1d35;
+    border: 1px solid var(--gold-400);
+    color: var(--ivory);
+    font-size: 12.5px;
+    font-weight: 600;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 90;
+    white-space: nowrap;
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* Responsive tightening on phones */
+  @media (max-width: 520px) {
+    .brand-eyebrow { font-size: 8.5px; letter-spacing: 0.12em; }
+    .brand-title { font-size: 13.5px; }
+    .stat-chip { min-width: 38px; padding: 3px 5px; }
+    .stat-label { font-size: 8px; letter-spacing: 0.06em; }
+    .stat-val { font-size: 12.5px; }
+    .icon-btn { width: 30px; height: 30px; }
+    .hud-stats { gap: 4px; }
+    .topbar { padding: 7px 8px; gap: 6px; }
+    .topbar-actions { gap: 4px; }
+    .brand-mark { width: 30px; height: 30px; }
+    .canvas-frame {
+      max-height: calc(100dvh - 152px);
+      max-width: calc((100dvh - 152px) * (420 / 640));
+    }
+    .modal { padding: 18px 16px 16px; }
+    .quiz-prompt { font-size: 18px; }
+  }
+
+  @media (max-width: 440px) {
+    .brand { flex-shrink: 0; }
+    .brand-text { display: none; }
+    .stat-chip { min-width: 34px; padding: 3px 4px; }
+    .stat-val { font-size: 11.5px; }
+    .icon-btn { width: 28px; height: 28px; }
+    .icon-btn svg { width: 14px; height: 14px; }
+    .topbar { padding: 6px 7px; gap: 5px; }
+    .hud-stats { gap: 3px; }
+    .topbar-actions { gap: 3px; }
+    .brand-mark { width: 28px; height: 28px; }
+  }
+
+  /* ---------- CIF site edition ---------- */
+  .brand { text-decoration: none; }
+  .brand-mark img { width: 100%; height: 100%; border-radius: 8px; display: block; }
+  .btn:focus-visible, .icon-btn:focus-visible, .hole-dot:focus-visible, .quiz-option:focus-visible, .modal-close:focus-visible, canvas:focus-visible, .yb-card:focus-visible, .brand:focus-visible { outline: 3px solid #8fdcff; outline-offset: 2px; }
+  .btn:disabled { opacity: 0.4; cursor: default; }
+  .source-box { font-size: 12px; } .source-box a { color: #ffe3a0; }
+  .stat-label { color: #aab5c6; } .mini-stat .k, .summary-tile .k, .nine-label { color: #aab5c6; }
+  .hole-title-lg, .modal-title, .webinar-cta h3 { font-weight: 900; }
+
+  .title-screen { padding: 0; background: #040a18; backdrop-filter: none; -webkit-backdrop-filter: none; display: block; }
+  .title-screen > canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
+  .ts-shade { position: fixed; inset: 0; background: linear-gradient(90deg, rgba(3,8,18,.93) 0%, rgba(3,8,18,.78) 38%, rgba(3,8,18,.12) 66%, rgba(3,8,18,0) 100%), linear-gradient(0deg, rgba(3,8,18,.6), transparent 30%); }
+  .ts-in { position: relative; min-height: 100%; display: flex; flex-direction: column; justify-content: center; max-width: 1280px; margin: 0 auto; padding: 80px clamp(20px, 5vw, 64px) 26px; }
+  .ts-home { position: absolute; top: 18px; left: clamp(20px, 5vw, 64px); display: inline-flex; align-items: center; gap: 12px; min-height: 48px; color: #eaf3fb; text-decoration: none; font-size: 15px; font-weight: 600; }
+  .ts-home img { width: 46px; height: 46px; border-radius: 10px; }
+  .ts-home:hover { color: #ffe3a0; }
+  .ts-k { font-size: 16px; font-weight: 700; color: var(--gold-400); margin: 0 0 10px; }
+  .title-h1 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(48px, min(6.5vw, 12.6vh), 124px); line-height: .98; letter-spacing: .005em; margin: 0 0 18px; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
+  .title-h1 b { display: block; font-weight: 400; color: var(--gold-400); font-size: 1.32em; line-height: .95; }
+  .title-lead { max-width: 33em; margin: 0 0 24px; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.5; color: #eaf0f7; }
+  .title-actions { align-items: center; flex-direction: row; flex-wrap: wrap; justify-content: flex-start; gap: 12px; }
+  .title-actions .btn-lg { width: auto; max-width: none; min-height: 62px; padding: 0 34px; border-radius: 999px; font-family: var(--display); font-weight: 400; font-size: 25px; letter-spacing: .03em; }
+  .title-actions .btn-ghost { min-height: 50px; padding: 0 22px; border-radius: 999px; font-size: 15px; }
+  .title-actions .btn-ghost.btn-lg { min-height: 62px; }
+  .ts-rules { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 210px)); gap: 26px; }
+  .ts-rules li { border-top: 3px solid var(--gold-500); padding-top: 11px; font-size: 15px; line-height: 1.42; color: #dbe4ef; }
+  .ts-rules strong { display: block; color: #fff; font-size: 17px; margin-bottom: 3px; }
+  .ts-fine { margin: 24px 0 0; font-size: 13.5px; color: #c3cfdd; }
+  @media (max-width: 760px) {
+    .title-screen > canvas { height: 56vh; }
+    .title-screen { background: #050c18; }
+    .ts-shade { height: 56vh; bottom: auto; background: linear-gradient(0deg, #050c18 0%, rgba(5,12,24,.72) 26%, rgba(5,12,24,0) 60%, rgba(5,12,24,.4) 100%); }
+    .ts-in { justify-content: flex-start; padding-top: 37vh; padding-bottom: 26px; }
+    .ts-rules { grid-template-columns: 1fr; gap: 12px; margin-top: 22px; } .ts-rules li { border-top: 0; border-left: 3px solid var(--gold-500); padding: 1px 0 1px 13px; }
+    .title-actions .btn-lg { width: 100%; } .title-actions .btn-ghost:not(.btn-lg) { flex: 1 1 40%; padding: 0 10px; }
+    .title-lead { font-size: 16.5px; margin-bottom: 18px; }
+    .title-h1 { font-size: clamp(40px, 13.2vw, 84px); }
+  }
+  body.title-open { overflow: hidden; }
+
+  .yb { max-width: 1120px; margin: 26px auto 0; padding: 0 12px 60px; }
+  .yb-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 18px; }
+  .yb h2 { font-family: var(--display); font-weight: 400; font-size: clamp(34px, 5vw, 58px); line-height: 1.05; margin: 0 0 6px; text-transform: uppercase; }
+  .yb-head p { margin: 0; max-width: 38em; font-size: 16.5px; line-height: 1.5; color: var(--ivory-dim); }
+  .yb-count { font-family: var(--display); font-size: 40px; color: var(--gold-400); line-height: 1; white-space: nowrap; }
+  .yb-count small { font: 600 14px var(--sans); color: var(--ivory-dim); display: block; margin-top: 4px; }
+  .yb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+  .yb-card { text-align: left; font: inherit; color: inherit; border-radius: 16px; padding: 16px 18px 18px; border: 1px solid rgba(143,220,255,.2); background: rgba(10,24,44,.75); display: flex; flex-direction: column; gap: 8px; }
+  .yb-card .n { display: flex; align-items: center; gap: 10px; }
+  .yb-card .n i { font: 400 24px/1 var(--display); color: #9fb4cb; min-width: 28px; }
+  .yb-card h3 { font-family: var(--serif); font-weight: 900; font-size: 20px; line-height: 1.2; margin: 0; }
+  .yb-card p { margin: 0; font-size: 15px; line-height: 1.5; color: #c6d1de; }
+  .yb-card .btn { align-self: flex-start; margin-top: auto; }
+  .yb-card.won { background: linear-gradient(170deg, #20496b, #0e2743 70%); border-color: var(--gold-500); }
+  .yb-card.won .n i { color: var(--gold-400); } .yb-card.won p { color: #f0f4f8; }
+  .yb-src { font-size: 13.5px !important; } .yb-src a { color: #ffe3a0; }
+  .yb-foot { margin-top: 22px; font-size: 14px; line-height: 1.55; color: #b4c0cf; } .yb-foot a { color: #ffe3a0; }
+  body.embed-mode .yb, body.embed-mode .ts-home { display: none; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<div class="app" id="appRoot">
+  <!-- Top Bar -->
+  <header class="topbar">
+    <a class="brand" id="siteHome" href="../index.html" title="Back to the Cold Ischemia Foundation website">
+      <div class="brand-mark"><img src="../cold-ischemia-logo-mark.png" alt="Cold Ischemia Foundation home" /></div>
+      <div class="brand-text">
+        <span class="brand-eyebrow">Cold Ischemia Foundation</span>
+        <span class="brand-title">18 Holes Through the System</span>
+      </div>
+    </a>
+
+    <div class="hud-stats" aria-live="polite">
+      <div class="stat-chip">
+        <span class="stat-label">Hole</span>
+        <span class="stat-val gold" id="hudHole">1/18</span>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-label">Par</span>
+        <span class="stat-val" id="hudPar">2</span>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-label">Shot</span>
+        <span class="stat-val" id="hudStrokes">0</span>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-label">Pen</span>
+        <span class="stat-val penalty" id="hudPenalties">0</span>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <button class="icon-btn" id="btnHome" type="button" title="Game menu" aria-label="Game menu">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <button class="icon-btn" id="btnResetBall" type="button" title="Reset Ball to Tee (R)" aria-label="Reset ball to tee">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>
+        </svg>
+      </button>
+      <button class="icon-btn" id="btnScorecard" type="button" title="Scorecard (S)" aria-label="Open scorecard">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/>
+        </svg>
+      </button>
+      <button class="icon-btn" id="btnMute" type="button" title="Toggle Sound (M)" aria-label="Toggle sound">
+        <svg id="iconSoundOn" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+        </svg>
+        <svg id="iconSoundOff" style="display:none" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>
+        </svg>
+      </button>
+      <button class="icon-btn" id="btnLegend" type="button" title="Obstacle Guide" aria-label="Obstacle guide">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Hole Name Strip -->
+  <div class="hole-strip">
+    <div class="hole-strip-left">
+      <span class="hole-badge" id="stripBadge">H01</span>
+      <span class="hole-strip-name" id="stripName">The Waiting List</span>
+    </div>
+    <span class="hole-strip-meta" id="stripMeta">Front 9 · Par 2</span>
+  </div>
+
+  <!-- Main Stage -->
+  <main class="stage">
+    <!-- Canvas Play Area -->
+    <section class="course-shell" aria-label="Mini-golf course">
+      <div class="canvas-frame" id="canvasFrame">
+        <canvas id="golfCanvas" width="420" height="640" tabindex="0" role="application" aria-label="Mini-golf green. Drag back and let go to putt. Keyboard: left and right arrows aim, up and down arrows set power, Space putts."></canvas>
+        <div class="canvas-flash" id="canvasFlash"></div>
+        <div class="floating-banner" id="floatingBanner"></div>
+      </div>
+      <div class="aim-hint" id="aimHint">
+        <span class="dot"></span>
+        <span id="aimHintText">Drag back anywhere on the green to aim &amp; shoot</span>
+      </div>
+    </section>
+
+    <!-- Desktop Companion Column -->
+    <aside class="side-rail">
+      <div class="panel">
+        <div class="panel-eyebrow">
+          <span id="railAct">Front Nine · Care &amp; Scarcity</span>
+          <span id="railHoleNum">Hole 1 of 18</span>
+        </div>
+        <h2 class="hole-title-lg" id="railTitle">The Waiting List</h2>
+        <p class="hole-subtitle" id="railDesc"></p>
+        <div class="hole-stats-row">
+          <div class="mini-stat">
+            <span class="k">Hole Strokes</span>
+            <span class="v" id="railHoleStrokes">0</span>
+          </div>
+          <div class="mini-stat">
+            <span class="k">Total Score</span>
+            <span class="v gold" id="railTotalScore">0</span>
+          </div>
+          <div class="mini-stat">
+            <span class="k">Penalties</span>
+            <span class="v crimson" id="railTotalPen">0</span>
+          </div>
+        </div>
+        <div class="rail-footer-actions">
+          <button class="btn btn-ghost btn-sm" id="railPrev" type="button">← Prev</button>
+          <button class="btn btn-ghost btn-sm" id="railNext" type="button">Next →</button>
+          <button class="btn btn-ghost btn-sm" id="railReset" type="button">Reset Tee</button>
+          <button class="btn btn-gold btn-sm" id="railScorecard" type="button">Scorecard</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-eyebrow">
+          <span>System Obstacles</span>
+          <span style="color:var(--muted);font-size:10px">Highlighted = On This Hole</span>
+        </div>
+        <div class="legend-grid" id="legendGrid">
+          <div class="legend-item" data-obs="gate"><span class="swatch gate"></span>Red-Tape Gate</div>
+          <div class="legend-item" data-obs="pa"><span class="swatch pa"></span>Prior-Auth Barrier</div>
+          <div class="legend-item" data-obs="switch"><span class="swatch switch"></span>Appeal Plate</div>
+          <div class="legend-item" data-obs="sand"><span class="swatch sand"></span>Sponsor Sand Trap</div>
+          <div class="legend-item" data-obs="keeper"><span class="swatch keeper"></span>Moving Gatekeeper</div>
+          <div class="legend-item" data-obs="boost"><span class="swatch boost"></span>Exchange / Express Lane</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-eyebrow">
+          <span>Course Map</span>
+          <span id="railCompletedCount">0 / 18 Cleared</span>
+        </div>
+        <div class="hole-dots-section">
+          <div class="nine-label"><span>Front 9 · The Care Gauntlet</span><span>Par 28</span></div>
+          <div class="hole-dots" id="dotsFront"></div>
+          <div class="nine-label" style="margin-top:4px"><span>Back 9 · Money &amp; The Ledger</span><span>Par 33</span></div>
+          <div class="hole-dots" id="dotsBack"></div>
+        </div>
+        <div class="rail-footer-actions">
+          <button class="btn btn-ghost btn-sm" id="btnOpenEmbed" type="button">Add to your site</button>
+          <button class="btn btn-ghost btn-sm" id="btnShareQuick" type="button">Share Score</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+</div>
+
+<section class="yb" id="yardageBook" aria-labelledby="ybHead">
+  <div class="yb-head">
+    <div><h2 id="ybHead">Your yardage book</h2><p>Clear a hole and its fact lands here, with the source, so you can read it again or use it in your next appointment.</p></div>
+    <div class="yb-count"><span id="ybCount">0</span> / 18<small>facts collected</small></div>
+  </div>
+  <div class="yb-grid" id="ybGrid"></div>
+  <p class="yb-foot">Facts were checked against their sources on December 31, 2026. Spot something out of date? <a href="../contact.html">Tell us</a>. This game is education, not medical or legal advice. Talk with your care team about your own care.</p>
+</section>
+
+<!-- Title Screen -->
+<div class="title-screen" id="titleScreen" role="dialog" aria-modal="true" aria-labelledby="titleHeading">
+  <canvas id="titleScene" aria-hidden="true"></canvas><div class="ts-shade"></div>
+  <div class="ts-in">
+    <a class="ts-home" href="../index.html"><img src="../cold-ischemia-logo-mark.png" alt="" /><span>← Cold Ischemia Foundation</span></a>
+    <p class="ts-k">The most honest round of mini-golf you will ever play</p>
+    <h1 class="title-h1" id="titleHeading"><b>18 Holes</b>Through the system</h1>
+    <p class="title-lead">Every obstacle on this course is real. Patients and care partners hit them every day. Take your shot, learn how the system works, and see who keeps score.</p>
+    <div class="title-actions">
+      <button class="btn btn-gold btn-lg" id="btnResumeGame" type="button" style="display:none">Resume Round</button>
+      <button class="btn btn-gold btn-lg" id="btnStartGame" type="button">Tee off</button>
+      <button class="btn btn-ghost" id="btnTitleScorecard" type="button">Pick a hole</button>
+      <button class="btn btn-ghost" id="btnTitleLegend" type="button">Know the obstacles</button>
+    </div>
+    <ul class="ts-rules">
+      <li><strong>Sink it</strong>Drag back, let go, and thread the red tape, the gatekeepers and the sponsor sand.</li>
+      <li><strong>Answer it</strong>The ball only stays down if you get the question right.</li>
+      <li><strong>Miss it</strong>One penalty stroke, and the ball flies all the way back to the tee.</li>
+    </ul>
+    <p class="ts-fine">Free. No sign-up. Your round is saved on this device. Education only, not medical advice.</p>
+  </div>
+</div>
+
+<!-- Quiz Modal (Triggered when Ball Sinks) -->
+<div class="overlay" id="quizOverlay" role="dialog" aria-modal="true" aria-labelledby="quizHeading">
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <div class="modal-kicker" id="quizKicker">Hole 1 · Ball in the Cup — Answer to Lock It In</div>
+        <h2 class="modal-title" id="quizHeading">The Waiting List</h2>
+      </div>
+    </div>
+    <p class="quiz-prompt" id="quizPrompt"></p>
+    <div class="quiz-options" id="quizOptions"></div>
+    <div id="quizFeedbackWrap"></div>
+    <div class="quiz-actions" id="quizActions"></div>
+  </div>
+</div>
+
+<!-- Scorecard Modal -->
+<div class="overlay" id="scorecardOverlay" role="dialog" aria-modal="true" aria-labelledby="scorecardHeading">
+  <div class="modal modal-wide">
+    <div class="modal-header">
+      <div>
+        <div class="modal-kicker">Your round</div>
+        <h2 class="modal-title" id="scorecardHeading">Scorecard · 18 Holes</h2>
+      </div>
+      <button class="modal-close" data-close="scorecardOverlay" aria-label="Close scorecard">×</button>
+    </div>
+    <div class="scorecard-summary" id="scSummary"></div>
+    <div class="score-table-wrap">
+      <table class="score-table">
+        <thead>
+          <tr>
+            <th>Hole</th>
+            <th>Obstacle / System</th>
+            <th class="num">Par</th>
+            <th class="num">Shots</th>
+            <th class="num">Pen</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="scBody"></tbody>
+      </table>
+    </div>
+    <div class="quiz-actions" style="justify-content:space-between;margin-top:14px">
+      <button class="btn btn-ghost btn-sm" id="btnResetAll" type="button">Reset Full Round</button>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-ghost btn-sm" id="btnShareFromCard" type="button">Share My Score</button>
+        <button class="btn btn-gold btn-sm" data-close="scorecardOverlay" type="button">Back to Course</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Obstacle Guide Modal -->
+<div class="overlay" id="legendOverlay" role="dialog" aria-modal="true" aria-labelledby="legendHeading">
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <div class="modal-kicker">Course Field Guide</div>
+        <h2 class="modal-title" id="legendHeading">What the Obstacles Mean</h2>
+      </div>
+      <button class="modal-close" data-close="legendOverlay" aria-label="Close guide">×</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:13.5px;line-height:1.5;color:var(--ivory-dim)">
+      <div class="legend-item active-obs"><span class="swatch gate"></span><div><strong style="color:var(--ivory)">Red-Tape Gate:</strong> Oscillating striped barrier. Time your putt through the gap when paperwork slides open.</div></div>
+      <div class="legend-item active-obs"><span class="swatch pa"></span><div><strong style="color:var(--ivory)">Prior-Auth Barrier (PA):</strong> Locked amber vault bar. Roll over the matching brass <em>APPEAL</em> plate to unlock it.</div></div>
+      <div class="legend-item active-obs"><span class="swatch sand"></span><div><strong style="color:var(--ivory)">Sponsor Sand Trap:</strong> Stippled golden bunker that drags momentum sharply—representing sponsored distractions and friction.</div></div>
+      <div class="legend-item active-obs"><span class="swatch keeper"></span><div><strong style="color:var(--ivory)">Moving Gatekeeper:</strong> Patrolling sentinel that bounces your ball backward when you approach unguarded.</div></div>
+      <div class="legend-item active-obs"><span class="swatch boost"></span><div><strong style="color:var(--ivory)">Exchange / Express Lane:</strong> Emerald-gold rail that accelerates your ball cleanly past bottlenecks.</div></div>
+    </div>
+    <div class="quiz-actions">
+      <button class="btn btn-gold btn-sm" data-close="legendOverlay" type="button">Got It</button>
+    </div>
+  </div>
+</div>
+
+<!-- Final Completion Screen ("Open the Ledger") -->
+<div class="overlay" id="finalOverlay" role="dialog" aria-modal="true" aria-labelledby="finalHeading">
+  <div class="modal modal-wide">
+    <div class="modal-header" style="margin-bottom:6px">
+      <div>
+        <div class="modal-kicker">Hole 18 Complete · Cold Ischemia Foundation</div>
+        <h2 class="modal-title" id="finalHeading">You Opened the Ledger.</h2>
+      </div>
+      <button class="modal-close" data-close="finalOverlay" aria-label="Close summary">×</button>
+    </div>
+    <div class="ledger-hero">
+      <span class="rank-badge" id="finalRank">System Auditor</span>
+      <p style="margin:6px auto 0;max-width:500px;font-size:14px;line-height:1.5;color:var(--ivory-dim)" id="finalBlurb">
+        You played all 18 holes across U.S. kidney care—from waiting-list bottlenecks to public accountability.
+      </p>
+    </div>
+    <div class="scorecard-summary" id="finalStats"></div>
+
+    <div class="share-grid-preview" id="sharePreview"></div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center">
+      <button class="btn btn-gold" id="btnShareFinal" type="button">Share My Score</button>
+      <button class="btn btn-ghost" id="btnViewFullCard" type="button">Full 18-Hole Scorecard</button>
+      <button class="btn btn-ghost" id="btnPlayAgain" type="button">Play Again</button>
+      <button class="btn btn-ghost" id="btnFinalEmbed" type="button">Add to your site</button>
+    </div>
+
+    <div class="webinar-cta">
+      <div class="modal-kicker" style="margin-bottom:2px">Your next step · Free</div>
+      <h3 id="webinarTitle">Open the Ledger: Follow the Money in Kidney Care</h3>
+      <p id="webinarDesc">
+        Join the Cold Ischemia Foundation for a live walkthrough of the public filings, Medicare spending data, nonuse numbers, and transparency reforms behind every hole on this course.
+      </p>
+      <div class="webinar-date" id="webinarDate">Every Tuesday and Thursday, 8 PM Eastern</div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+        <a class="btn btn-gold" id="webinarLink" href="https://coldischemia.foundation/webinar" target="_blank" rel="noopener noreferrer">Reserve Your Webinar Seat →</a>
+        <span style="font-family:var(--mono);font-size:11px;color:var(--muted)" id="webinarUrlLabel">coldischemia.foundation/webinar.html</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Embed Modal -->
+<div class="overlay" id="embedOverlay" role="dialog" aria-modal="true" aria-labelledby="embedHeading">
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <div class="modal-kicker">Share the course</div>
+        <h2 class="modal-title" id="embedHeading">Put this game on your website</h2>
+      </div>
+      <button class="modal-close" data-close="embedOverlay" aria-label="Close embed modal">×</button>
+    </div>
+    <p style="margin:0 0 10px;font-size:13.5px;line-height:1.5;color:var(--ivory-dim)">
+      Support group, clinic or classroom page? Paste this snippet where you want the course to appear. It is free.
+    </p>
+    <textarea class="code-box" id="embedSnippet" readonly></textarea>
+    <div class="quiz-actions" style="justify-content:space-between">
+      <span style="font-size:11.5px;color:var(--muted);align-self:center">Free to use with credit to the Foundation.</span>
+      <div style="display:flex;gap:8px">
+        <button class="btn btn-ghost btn-sm" id="btnCopyEmbed" type="button">Copy Snippet</button>
+        <button class="btn btn-gold btn-sm" data-close="embedOverlay" type="button">Done</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="scene.js"></script>
+<script>
+(() => {
+  'use strict';
+
+  /* =========================================================================
+   * FOUNDATION CONFIGURATION (EDIT HERE FOR coldischemia.foundation DEPLOY)
+   * ========================================================================= */
+  window.COLD_ISCHEMIA_CONFIG = {
+    foundationName: 'Cold Ischemia Foundation',
+    domain: 'coldischemia.foundation',
+    gameUrl: 'https://www.coldischemia.foundation/18-holes/',
+    webinarTitle: 'The Cold Window: our free live webinar',
+    webinarDesc: 'You played the course. Now get the inside view. An hour on what really happens behind the scenes, with your questions answered and an action plan to take with you.',
+    webinarDate: 'Every Tuesday and Thursday, 8 PM Eastern',
+    webinarUrl: 'https://www.coldischemia.foundation/webinar.html'
+  };
+  const CFG = window.COLD_ISCHEMIA_CONFIG;
+
+  const isEmbed = new URLSearchParams(window.location.search).get('embed') === '1';
+  if (isEmbed) document.body.classList.add('embed-mode');
+
+  /* =========================================================================
+   * LOGICAL COURSE GEOMETRY CONSTANTS (PORTRAIT — MOBILE FIRST)
+   * ========================================================================= */
+  const W = 420;
+  const H = 640;
+  const PAD = 22;
+  const BALL_R = 9;
+  const CUP_R = 16;
+  const MAX_DRAG = 135;
+  const MAX_SPEED = 720;
+  const STORAGE_KEY = 'cif_18holes_state_v1';
+
+  /* =========================================================================
+   * ALL 18 HOLES. Each fact links to its sources: sources: [[label, url], ...]
+   * ========================================================================= */
+  const HOLES = [
+    /* ---------- FRONT 9: CARE & SCARCITY ---------- */
+    {
+      num: 1, par: 2, act: 'Front Nine · Care & Scarcity',
+      name: 'The Waiting List',
+      subtitle: 'More than 90,000 Americans wait for a kidney, and a year of transplants covers less than a third of them.',
+      tee: { x: 210, y: 558 }, cup: { x: 210, y: 84 },
+      walls: [
+        { x: 22, y: 270, w: 120, h: 18 },
+        { x: 278, y: 270, w: 120, h: 18 }
+      ],
+      gates: [
+        { x: 142, y: 272, w: 72, h: 14, slideX: 64, slideY: 0, speed: 1.15, phase: 0, label: 'QUEUE' }
+      ],
+      question: 'About how many people in the United States are currently on the national kidney transplant waiting list?',
+      options: [
+        'Roughly 12,000 people',
+        'More than 90,000 people',
+        'About 35,000 people',
+        'Roughly 250,000 people'
+      ],
+      correct: 1,
+      wrongHint: 'Kidneys make up by far the largest share of the national waiting list: more than 4 in 5 people on it need one.',
+      fact: 'More than 90,000 Americans are waiting for a kidney. In 2025 the U.S. performed 27,573 kidney transplants, 102 fewer than the year before. In 2024, 3,743 people came off the kidney list because they died waiting. That is about ten people every day.',
+      sources: [["UNOS, 2025 transplant totals", "https://unos.org/media-resources/releases/u-s-surpasses-49000-organ-transplants-while-deceased-organ-donations-dip/"], ["OPTN/SRTR 2024 Annual Data Report, Kidney", "https://srtr.hrsa.gov/adr/2024/Kidney/"]]
+    },
+    {
+      num: 2, par: 3, act: 'Front Nine · Care & Scarcity',
+      name: 'The Dialysis Chair',
+      subtitle: 'Bank past the heavy 3×/week chair bunker. Standard in-center schedules anchor every week around the clinic.',
+      tee: { x: 86, y: 558 }, cup: { x: 326, y: 92 },
+      walls: [
+        { x: 22, y: 310, w: 170, h: 18 },
+        { x: 230, y: 196, w: 168, h: 18 }
+      ],
+      angWalls: [
+        { x1: 398, y1: 500, x2: 332, y2: 618, thick: 12 },
+        { x1: 22, y1: 112, x2: 118, y2: 22, thick: 12 }
+      ],
+      sands: [
+        { x: 164, y: 394, w: 146, h: 108, rx: 32, label: 'CHAIR' },
+        { x: 54, y: 122, w: 112, h: 86, rx: 28, label: '3x / WK' }
+      ],
+      question: 'What is the typical U.S. schedule for in-center hemodialysis?',
+      options: [
+        'Once per week for 1 hour',
+        '3 times per week, roughly 3.5 to 4 hours per session',
+        'Twice per month as an outpatient infusion',
+        'One overnight session per week'
+      ],
+      correct: 1,
+      wrongHint: 'Think about how much time it takes to filter blood externally across a full week—before counting travel and post-treatment recovery.',
+      fact: 'In-center hemodialysis usually means three fixed sessions a week, about 4 hours each. That is around 12 hours in the chair every week, before you count the drive, the wait, the needles and the hours it takes to feel like yourself again.',
+      sources: [["NIDDK, Vascular access and treatment schedule", "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis/vascular-access"]]
+    },
+    {
+      num: 3, par: 3, act: 'Front Nine · Care & Scarcity',
+      name: 'Cold Ischemia',
+      subtitle: 'The clock starts the moment the kidney is cooled. Thread the alternating gates or ride the ice-express lane.',
+      tee: { x: 210, y: 564 }, cup: { x: 210, y: 80 },
+      walls: [
+        { x: 22, y: 400, w: 98, h: 16 },
+        { x: 300, y: 400, w: 98, h: 16 },
+        { x: 22, y: 216, w: 98, h: 16 },
+        { x: 300, y: 216, w: 98, h: 16 }
+      ],
+      gates: [
+        { x: 120, y: 401, w: 108, h: 14, slideX: 72, slideY: 0, speed: 1.55, phase: 0, label: 'CIT 6h' },
+        { x: 192, y: 217, w: 108, h: 14, slideX: -72, slideY: 0, speed: 1.75, phase: 1.5, label: 'CIT 12h' }
+      ],
+      boosts: [
+        { x: 178, y: 266, w: 64, h: 104, fx: 0, fy: -310, label: 'ICE' }
+      ],
+      sands: [
+        { cx: 88, cy: 318, rx: 46, ry: 48, shape: 'ellipse', label: 'DELAY' },
+        { cx: 332, cy: 318, rx: 46, ry: 48, shape: 'ellipse', label: 'DELAY' }
+      ],
+      question: 'What does "cold ischemia time" measure in kidney transplantation?',
+      options: [
+        'How long a patient sits in a chilled dialysis waiting room',
+        'Time between cooling/removing a donor kidney and restoring blood flow in the recipient',
+        'Minimum storage time required by FDA before shipping an organ',
+        'How long immunosuppressant pills remain effective in storage'
+      ],
+      correct: 1,
+      wrongHint: 'Ischemia refers to lack of blood supply. The cold clock tracks preservation time outside the body.',
+      fact: 'Cold ischemia time runs from the moment a donor kidney is cooled until blood flows through it again in the recipient. Every added hour matters: a study of 3,839 transplants found each one raised the risk of losing the kidney. In a 2026 study of older donors, going past 12 hours was tied to more delayed function and more deaths.',
+      sources: [["Debout et al., Kidney International, 2015", "https://doi.org/10.1038/ki.2014.304"], ["Matuschik et al., Transplant International, 2026", "https://doi.org/10.3389/ti.2026.15840"]]
+    },
+    {
+      num: 4, par: 4, act: 'Front Nine · Care & Scarcity',
+      name: 'The Evaluation Gauntlet',
+      subtitle: 'Step through three sequential administrative checkpoints. Hit the brass APPEAL plate to clear the final prior-auth vault.',
+      tee: { x: 76, y: 562 }, cup: { x: 342, y: 82 },
+      walls: [
+        { x: 22, y: 446, w: 238, h: 16 },
+        { x: 160, y: 316, w: 238, h: 16 },
+        { x: 22, y: 184, w: 204, h: 16 }
+      ],
+      paGates: [
+        { id: 'h4_pa1', x: 226, y: 184, w: 172, h: 16, label: 'PA CLEARANCE' }
+      ],
+      switches: [
+        { cx: 88, cy: 254, r: 19, opensId: 'h4_pa1', label: 'APPEAL' }
+      ],
+      sands: [
+        { x: 288, y: 492, w: 86, h: 72, rx: 22, label: 'FORMS' },
+        { x: 42, y: 350, w: 82, h: 66, rx: 22, label: 'LABS' }
+      ],
+      question: 'Starting dialysis does NOT automatically place a patient on the kidney transplant waiting list. What must happen first?',
+      options: [
+        'Medicare automatically lists every patient after 90 days',
+        'A formal referral, medical workup, clearances, and transplant center committee approval',
+        'Patients only need a single blood type test from their clinic',
+        'The dialysis chain submits the final surgical approval directly to UNOS'
+      ],
+      correct: 1,
+      wrongHint: 'Patients routinely discover that being on dialysis and being listed as "active" for transplant are completely separate steps.',
+      fact: 'Starting dialysis does not put you on the list. You must be referred, tested and approved by a transplant center committee. A 2026 study followed 720,348 people referred from 2014 to 2025. Fewer than half (48%) ever started the evaluation. Only 19% reached the waiting list.',
+      sources: [["NYU Langone, study in the Journal of the American Society of Nephrology, 2026", "https://nyulangone.org/news/most-people-seeking-kidney-transplant-never-reach-waitlist"]]
+    },
+    {
+      num: 5, par: 3, act: 'Front Nine · Care & Scarcity',
+      name: 'The 1972 Promise',
+      subtitle: 'Navigate around the central entitlement pillar and watch the patrolling gatekeeper guarding the upper approach.',
+      tee: { x: 210, y: 562 }, cup: { x: 210, y: 80 },
+      walls: [
+        { x: 166, y: 274, w: 88, h: 120, label: '1972' }
+      ],
+      gatekeepers: [
+        { cx: 210, cy: 176, r: 16, dx: 112, dy: 0, speed: 1.5, phase: 0, label: 'ACT' }
+      ],
+      sands: [
+        { x: 38, y: 300, w: 74, h: 90, rx: 24, label: 'WAIT' },
+        { x: 308, y: 300, w: 74, h: 90, rx: 24, label: 'WAIT' }
+      ],
+      question: 'Which federal law made end-stage renal disease (ESRD) a unique diagnosis-based Medicare entitlement regardless of age?',
+      options: [
+        'The Affordable Care Act of 2010',
+        'The Social Security Amendments of 1972 (Public Law 92-603)',
+        'The National Organ Transplant Act of 1984',
+        'The 21st Century Cures Act of 2016'
+      ],
+      correct: 1,
+      wrongHint: 'This historic congressional expansion took effect in 1973 and shaped the entire U.S. kidney-care economy.',
+      fact: 'Section 299I of the Social Security Amendments of 1972 (Public Law 92-603) extended Medicare to nearly everyone with permanent kidney failure, whatever their age. For decades it was the only diagnosis that opened the door to Medicare on its own.',
+      sources: [["Social Security Administration, 1972 Amendments", "https://www.ssa.gov/history/1972amend.html"]]
+    },
+    {
+      num: 6, par: 3, act: 'Front Nine · Care & Scarcity',
+      name: 'The Market of Two',
+      subtitle: 'Two towering sponsor bunkers squeeze the fairway into a tight duopoly corridor.',
+      tee: { x: 210, y: 562 }, cup: { x: 210, y: 80 },
+      walls: [
+        { x: 22, y: 356, w: 132, h: 16 },
+        { x: 266, y: 356, w: 132, h: 16 }
+      ],
+      sands: [
+        { x: 22, y: 158, w: 146, h: 168, rx: 32, label: 'CHAIN A' },
+        { x: 252, y: 158, w: 146, h: 168, rx: 32, label: 'CHAIN B' }
+      ],
+      gatekeepers: [
+        { cx: 210, cy: 242, r: 15, dx: 46, dy: 0, speed: 1.9, phase: 0.7, label: '2' }
+      ],
+      question: 'Roughly what share of U.S. outpatient dialysis facilities are operated by the two largest chains (DaVita and Fresenius)?',
+      options: [
+        'About 20% to 25%',
+        'Roughly 40% to 45%',
+        'Approximately 73% to 77%',
+        'More than 98%'
+      ],
+      correct: 2,
+      wrongHint: 'Health economists describe dialysis as one of the most heavily concentrated markets in American healthcare.',
+      fact: 'DaVita and Fresenius grew from 59.1% of U.S. dialysis facilities in 2005 to 77.1% in 2019. That year, about one in three Americans (32.5%) lived in a hospital service area with no dialysis facility outside those two chains.',
+      sources: [["Xia et al., 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177639/"]]
+    },
+    {
+      num: 7, par: 3, act: 'Front Nine · Care & Scarcity',
+      name: 'Home Turf',
+      subtitle: 'The straight route drags through in-center bunkers. Bank off the right wall onto the home-dialysis express lane.',
+      tee: { x: 112, y: 560 }, cup: { x: 108, y: 82 },
+      walls: [
+        { x: 22, y: 274, w: 184, h: 18 }
+      ],
+      angWalls: [
+        { x1: 398, y1: 112, x2: 300, y2: 22, thick: 12 },
+        { x1: 398, y1: 492, x2: 302, y2: 618, thick: 12 }
+      ],
+      sands: [
+        { x: 52, y: 344, w: 144, h: 120, rx: 28, label: 'DEFAULT' }
+      ],
+      boosts: [
+        { x: 272, y: 174, w: 58, h: 266, fx: 0, fy: -290, label: 'HOME' }
+      ],
+      question: 'Of the patients in the U.S. who start dialysis, roughly what share begin with peritoneal dialysis at home?',
+      options: [
+        'Around 14%',
+        'About 52%',
+        'Over 70%',
+        'Less than 1%'
+      ],
+      correct: 0,
+      wrongHint: 'Home options have grown in recent years, yet in-center hemodialysis remains the overwhelming U.S. default.',
+      fact: 'About 1 in 7. In 2023, 14.5% of people starting dialysis began with peritoneal dialysis at home, up from 9.1% in 2013. Most still start in a clinic chair three times a week. If home interests you, ask about it before the first treatment is scheduled.',
+      sources: [["Home Dialysis Central, 2025 USRDS data", "https://homedialysis.org/news-and-research/newsletter/153"], ["USRDS 2025 Annual Data Report", "https://usrds-adr.niddk.nih.gov/2025"]]
+    },
+    {
+      num: 8, par: 3, act: 'Front Nine · Care & Scarcity',
+      name: 'The Living Gift',
+      subtitle: 'Thread the red-tape wage gate or bank cleanly into the Paired Exchange boost rail.',
+      tee: { x: 210, y: 562 }, cup: { x: 210, y: 78 },
+      walls: [
+        { x: 102, y: 320, w: 216, h: 16 }
+      ],
+      gates: [
+        { x: 22, y: 321, w: 46, h: 14, slideX: 0, slideY: 42, speed: 1.35, phase: 0, label: 'FEE' },
+        { x: 352, y: 321, w: 46, h: 14, slideX: 0, slideY: -42, speed: 1.35, phase: 1.5, label: 'LOST' }
+      ],
+      boosts: [
+        { x: 32, y: 120, w: 54, h: 160, fx: 80, fy: -240, label: 'CHAIN' },
+        { x: 334, y: 120, w: 54, h: 160, fx: -80, fy: -240, label: 'CHAIN' }
+      ],
+      question: 'Under federal rules implementing the National Organ Transplant Act (NOTA), which statement about living kidney donors is true?',
+      options: [
+        'Buying or selling organs is legal if disclosed to CMS',
+        'Paying for organs is illegal, though certain direct costs—and since 2020 qualifying lost wages & care—can be reimbursed',
+        'Every employer must grant 12 weeks of paid donor leave under federal law',
+        'Medicare permanently pays living donors an annual tax-free stipend'
+      ],
+      correct: 1,
+      wrongHint: 'Federal law prohibits "valuable consideration" for organs while distinguishing reimbursement of donor expenses.',
+      fact: 'The National Organ Transplant Act of 1984 bans buying or selling organs. Paying donors back for what donating costs them is different, and legal. Since 2020, federal rules let the living donor assistance program cover lost wages, child care and elder care for donors who qualify, on top of travel and lodging.',
+      sources: [["HRSA final rule, 85 FR 59438 (Sept. 22, 2020)", "https://www.federalregister.gov/d/2020-20804"]]
+    },
+    {
+      num: 9, par: 4, act: 'Front Nine · Care & Scarcity',
+      name: 'The Discard Pile',
+      subtitle: 'Front-nine finale. Unlock the appeal plate or thread past the nonuse sentinel. Every wasted bounce costs precious hours.',
+      tee: { x: 84, y: 562 }, cup: { x: 334, y: 80 },
+      walls: [
+        { x: 22, y: 422, w: 184, h: 16 },
+        { x: 188, y: 204, w: 210, h: 16 }
+      ],
+      paGates: [
+        { id: 'h9_pa1', x: 22, y: 204, w: 166, h: 16, label: 'OFFER EXP' }
+      ],
+      switches: [
+        { cx: 334, cy: 500, r: 19, opensId: 'h9_pa1', label: 'ACCEPT' }
+      ],
+      sands: [
+        { x: 248, y: 276, w: 130, h: 130, rx: 32, label: 'DISCARD' }
+      ],
+      gatekeepers: [
+        { cx: 146, cy: 318, r: 16, dx: 64, dy: 0, speed: 1.7, phase: 0, label: 'KDPI' }
+      ],
+      question: 'In 2023, roughly what percentage of deceased-donor kidneys recovered for transplant in the U.S. were never transplanted?',
+      options: [
+        'Less than 3%',
+        'About 9%',
+        'Nearly 28%',
+        'Over 65% of all kidneys recovered'
+      ],
+      correct: 2,
+      wrongHint: 'Kidney nonuse has climbed to historic highs in recent years, making it the highest nonuse rate among solid organs.',
+      fact: '27.9% in 2023, and it got worse: 29.3% in 2024. More than one in four kidneys recovered for transplant never reached a patient. For kidneys scored 85 or higher on the donor risk index (KDPI), nonuse was 72.5% in 2023.',
+      sources: [["OPTN/SRTR 2023 Annual Data Report, Kidney", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414513/"], ["OPTN/SRTR 2024 Annual Data Report, Kidney", "https://srtr.hrsa.gov/adr/2024/Kidney/"]]
+    },
+
+    /* ---------- BACK 9: POLICY, INCENTIVES & THE LEDGER ---------- */
+    {
+      num: 10, par: 3, act: 'Back Nine · Money & The Ledger',
+      name: 'The Geography Lottery',
+      subtitle: 'Two zip codes, two completely different wait times. Choose the open lane over the stalled red-tape corridor.',
+      tee: { x: 210, y: 562 }, cup: { x: 106, y: 82 },
+      walls: [
+        { x: 202, y: 158, w: 18, h: 324 }
+      ],
+      gates: [
+        { x: 22, y: 310, w: 112, h: 14, slideX: 68, slideY: 0, speed: 1.25, phase: 0, label: 'REGION A' }
+      ],
+      sands: [
+        { x: 238, y: 200, w: 140, h: 216, rx: 32, label: 'LONG WAIT' }
+      ],
+      angWalls: [
+        { x1: 398, y1: 112, x2: 300, y2: 22, thick: 12 }
+      ],
+      question: 'The average wait for a deceased-donor kidney is about 3 to 5 years at most centers. How much can where you live change that?',
+      options: [
+        'Not at all. Federal law caps every wait at 18 months',
+        'A lot. Some parts of the country wait longer because more people need each kidney',
+        'Not at all. It is exactly 4 years in every zip code',
+        'A little. No adult waits longer than 2 years'
+      ],
+      correct: 1,
+      wrongHint: 'Where a patient lives—and whether they can afford to list at multiple centers—dramatically changes their wait.',
+      fact: 'The average wait is 3 to 5 years at most centers, and longer in some parts of the country. In 2024, 10.7% of adult candidates had already waited five years or more. You are allowed to list at more than one transplant center. Many patients are never told that.',
+      sources: [["National Kidney Foundation, The Kidney Transplant Waitlist", "https://www.kidney.org/kidney-topics/kidney-transplant-waitlist"], ["OPTN/SRTR 2024 Annual Data Report, Kidney", "https://srtr.hrsa.gov/adr/2024/Kidney/"]]
+    },
+    {
+      num: 11, par: 4, act: 'Back Nine · Money & The Ledger',
+      name: 'Prior Authorization',
+      subtitle: 'The cup sits inside the prior-auth box. Trigger the APPEAL plate on the upper left to slide open the barrier.',
+      tee: { x: 210, y: 562 }, cup: { x: 210, y: 92 },
+      walls: [
+        { x: 22, y: 170, w: 96, h: 16 },
+        { x: 302, y: 170, w: 96, h: 16 },
+        { x: 108, y: 368, w: 204, h: 16 }
+      ],
+      paGates: [
+        { id: 'h11_pa1', x: 118, y: 170, w: 184, h: 16, label: 'PA PENDING' }
+      ],
+      switches: [
+        { cx: 88, cy: 262, r: 20, opensId: 'h11_pa1', label: 'APPEAL' }
+      ],
+      gatekeepers: [
+        { cx: 210, cy: 462, r: 15, dx: 118, dy: 0, speed: 1.5, phase: 0.4, label: 'DENY' }
+      ],
+      sands: [
+        { x: 264, y: 234, w: 106, h: 86, rx: 24, label: 'FAX LOOP' }
+      ],
+      question: 'Why do patient advocates flag prior authorization as a major risk in kidney and transplant care?',
+      options: [
+        'It only applies to optional cosmetic surgery',
+        'Administrative delays and denials can interrupt time-sensitive labs, imaging, or anti-rejection prescriptions',
+        'It waives all patient copays automatically',
+        'It eliminates the need for nephrologists'
+      ],
+      correct: 1,
+      wrongHint: 'For someone holding a transplanted organ or awaiting listing, a delayed approval can mean missed doses or expired clearances.',
+      fact: 'Prior authorization makes clinicians prove medical necessity before an insurer pays. Kidney patients live with transplant tests that expire and anti-rejection drugs that must be taken every day, so a paperwork delay can become a medical risk. A 2024 federal rule put new limits and reporting duties on many plans.',
+      sources: [["CMS, Interoperability and Prior Authorization Final Rule", "https://www.cms.gov/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f"]]
+    },
+    {
+      num: 12, par: 4, act: 'Back Nine · Money & The Ledger',
+      name: 'The 36-Month Cliff',
+      subtitle: 'Clear the deep coverage cliff bunker before the green. Watch the red-tape gate and the gap sentinel.',
+      tee: { x: 210, y: 564 }, cup: { x: 210, y: 78 },
+      walls: [
+        { x: 22, y: 400, w: 98, h: 16 },
+        { x: 300, y: 400, w: 98, h: 16 }
+      ],
+      gates: [
+        { x: 120, y: 401, w: 104, h: 14, slideX: 76, slideY: 0, speed: 1.45, phase: 0.6, label: 'MONTH 36' }
+      ],
+      sands: [
+        { x: 48, y: 196, w: 324, h: 104, rx: 28, label: 'THE 36-MONTH CLIFF' }
+      ],
+      gatekeepers: [
+        { cx: 210, cy: 146, r: 15, dx: 112, dy: 0, speed: 1.6, phase: 0, label: 'GAP' }
+      ],
+      question: 'When a transplant recipient under 65 without disability hits 36 months post-transplant, what does Medicare’s Part B-ID benefit (launched 2023) actually cover?',
+      options: [
+        'Full Medicare Part A, Part B, and dental for life',
+        'Only immunosuppressive drugs—not labs, doctor visits, or other Part B medical care',
+        '100% of all prescription drugs with zero premiums or copays',
+        'Nothing—Congress abolished all post-transplant coverage in 2023'
+      ],
+      correct: 1,
+      wrongHint: 'Part B-ID stands for "Immunosuppressive Drugs." Look closely at what is—and is NOT—included.',
+      fact: 'Medicare that you have only because of kidney failure ends 36 months after a successful transplant, unless you qualify by age or disability. Since January 1, 2023, Part B-ID can continue coverage for anti-rejection drugs only, for people without other coverage for them. You still pay a premium, a deductible and 20%. Labs and doctor visits are not covered.',
+      sources: [["CMS, Part B-ID benefit", "https://www.cms.gov/partbid-provider"]]
+    },
+    {
+      num: 13, par: 3, act: 'Back Nine · Money & The Ledger',
+      name: 'The $55 Billion Bill',
+      subtitle: 'Carve between the budget bunkers around the central spending pillar to reach the federal ledger cup.',
+      tee: { x: 82, y: 558 }, cup: { x: 336, y: 84 },
+      walls: [
+        { x: 168, y: 266, w: 84, h: 110, label: '$55.3B' }
+      ],
+      sands: [
+        { cx: 92, cy: 322, rx: 52, ry: 88, shape: 'ellipse', label: 'FFS' },
+        { cx: 328, cy: 322, rx: 52, ry: 88, shape: 'ellipse', label: 'MA' }
+      ],
+      angWalls: [
+        { x1: 22, y1: 112, x2: 116, y2: 22, thick: 12 },
+        { x1: 398, y1: 500, x2: 304, y2: 618, thick: 12 }
+      ],
+      question: 'According to the 2025 USRDS Annual Data Report, total Medicare spending for people with ESRD reached roughly what figure in 2023?',
+      options: [
+        '$4.2 billion',
+        '$16.8 billion',
+        '$55.3 billion',
+        '$210 billion'
+      ],
+      correct: 2,
+      wrongHint: 'Kidney failure accounts for a disproportionately massive share of federal Medicare dollars relative to patient population.',
+      fact: 'Medicare spending for people with kidney failure reached $55.3 billion in 2023, an all-time high. That makes it one of the largest commitments federal health care makes to a single condition.',
+      sources: [["USRDS 2025 Annual Data Report, Chapter 9", "https://usrds-adr.niddk.nih.gov/2025/end-stage-renal-disease/9-healthcare-expenditures-for-persons-with-esrd"]]
+    },
+    {
+      num: 14, par: 3, act: 'Back Nine · Money & The Ledger',
+      name: 'The Modernization Mandate',
+      subtitle: 'Counter-moving gatekeepers guard the old single-vendor bottleneck. Time your lane straight up the middle.',
+      tee: { x: 210, y: 562 }, cup: { x: 210, y: 78 },
+      walls: [
+        { x: 22, y: 318, w: 66, h: 18 },
+        { x: 332, y: 318, w: 66, h: 18 }
+      ],
+      gatekeepers: [
+        { cx: 210, cy: 400, r: 16, dx: 118, dy: 0, speed: 1.55, phase: 0, label: 'OPTN' },
+        { cx: 210, cy: 222, r: 16, dx: -118, dy: 0, speed: 1.75, phase: 1.1, label: 'IT' }
+      ],
+      boosts: [
+        { x: 182, y: 266, w: 56, h: 92, fx: 0, fy: -290, label: 'HR2544' }
+      ],
+      question: 'What did the bipartisan Securing the U.S. Organ Procurement and Transplantation Network Act (H.R. 2544, signed Sept 2023) authorize?',
+      options: [
+        'It privatized the kidney waiting list to the highest bidder',
+        'It allowed HRSA to break up the single-vendor monopoly and award multiple competitive contracts to operate the OPTN',
+        'It eliminated all federal oversight of organ procurement organizations',
+        'It capped annual kidney transplants at 25,000'
+      ],
+      correct: 1,
+      wrongHint: 'For decades, a single contractor operated the entire U.S. organ matching network under one roof.',
+      fact: 'Signed on September 22, 2023, the Securing the U.S. OPTN Act (H.R. 2544) let the government split the national transplant network among several contractors, instead of relying on the single one that had run it for decades.',
+      sources: [["Public Law 118-14", "https://www.govinfo.gov/content/pkg/PLAW-118publ14/html/PLAW-118publ14.htm"], ["HRSA, first multi-vendor awards, Sept. 2024", "https://www.hrsa.gov/optn-modernization/september-2024"]]
+    },
+    {
+      num: 15, par: 4, act: 'Back Nine · Money & The Ledger',
+      name: 'The Paid Voice',
+      subtitle: 'Golden sponsored traps line the easy-looking center. Question the default path and play the clean outer rail.',
+      tee: { x: 210, y: 562 }, cup: { x: 210, y: 80 },
+      walls: [
+        { x: 120, y: 318, w: 180, h: 16 }
+      ],
+      sands: [
+        { x: 122, y: 378, w: 176, h: 98, rx: 28, label: 'SPONSORED' },
+        { x: 122, y: 176, w: 176, h: 98, rx: 28, label: 'UNRESTRICTED' }
+      ],
+      gates: [
+        { x: 22, y: 319, w: 48, h: 14, slideX: 0, slideY: 42, speed: 1.45, phase: 0, label: 'GRANT' },
+        { x: 350, y: 319, w: 48, h: 14, slideX: 0, slideY: -42, speed: 1.45, phase: 1.6, label: 'FEE' }
+      ],
+      gatekeepers: [
+        { cx: 210, cy: 132, r: 14, dx: 96, dy: 0, speed: 1.85, phase: 0.4, label: 'PR' }
+      ],
+      question: 'When corporate sponsors fund patient-advocacy groups or coalitions in kidney care, what is the core transparency problem?',
+      options: [
+        'Federal law requires sponsors to remain strictly anonymous forever',
+        'Funding relationships are rarely disclosed right next to the policy positions and patient advice they underwrite',
+        'Patient groups are banned from filing IRS Form 990 reports',
+        'Corporate sponsorships can only fund local bowling leagues'
+      ],
+      correct: 1,
+      wrongHint: 'Follow where money enters an organization, then look at what patients actually see on the brochure.',
+      fact: 'A 2017 study of the 104 largest U.S. patient advocacy groups found that 83% took money from drug, device or biotech companies. Only one said plainly that it did not. Sponsor names may sit on a separate page or in a tax filing, far from the advice they help pay for.',
+      sources: [["McCoy et al., New England Journal of Medicine, 2017", "https://www.nejm.org/doi/full/10.1056/NEJMsr1610625"], ["Our independence page", "../independence.html"]]
+    },
+    {
+      num: 16, par: 3, act: 'Back Nine · Money & The Ledger',
+      name: 'Monetized Belonging',
+      subtitle: 'Two sentinels orbit the center sanctuary ringed by sponsored sand. Slip inside cleanly between rotations.',
+      tee: { x: 210, y: 562 }, cup: { x: 210, y: 298 },
+      sands: [
+        { cx: 210, cy: 298, rx: 148, ry: 152, shape: 'ellipse', label: '' }
+      ],
+      boosts: [
+        { x: 184, y: 374, w: 52, h: 72, fx: 0, fy: -220, label: 'TRUST' }
+      ],
+      gatekeepers: [
+        { orbitCx: 210, orbitCy: 298, orbitR: 88, r: 15, speed: 1.4, phase: 0, label: 'AD' },
+        { orbitCx: 210, orbitCy: 298, orbitR: 88, r: 15, speed: 1.4, phase: 3.14, label: 'DATA' }
+      ],
+      question: 'What does "monetized belonging" refer to when examining patient communities and peer-support programs?',
+      options: [
+        'Patients charging each other admission for hospital waiting rooms',
+        'Turning patient loneliness, identity, and peer trust into sponsored funnels, data assets, or marketing reach',
+        'Medicare reimbursing patients for attending family reunions',
+        'A federal grant program for neighborhood block parties'
+      ],
+      correct: 1,
+      wrongHint: 'Think about what happens when the safest place to find people like you is underwritten by companies selling to your diagnosis.',
+      fact: 'When support groups, online communities and story-sharing platforms run on company money, belonging itself becomes a business asset. It can quietly shape which treatments, centers and reforms feel normal to people looking for company. Before you join, ask who pays for the room.',
+      sources: [["This is the Foundation’s own view. Check any group yourself", "../advocacy-assessment.html"]]
+    },
+    {
+      num: 17, par: 4, act: 'Back Nine · Money & The Ledger',
+      name: 'The Unpaid Infrastructure',
+      subtitle: 'Red tape, prior auth, sponsor sand and a patrolling gatekeeper: the invisible work patients and care partners carry every day.',
+      tee: { x: 76, y: 562 }, cup: { x: 336, y: 80 },
+      walls: [
+        { x: 22, y: 454, w: 184, h: 16 },
+        { x: 166, y: 188, w: 232, h: 16 }
+      ],
+      gates: [
+        { x: 206, y: 455, w: 112, h: 14, slideX: 78, slideY: 0, speed: 1.65, phase: 0, label: 'BILLING' }
+      ],
+      paGates: [
+        { id: 'h17_pa1', x: 22, y: 188, w: 144, h: 16, label: 'RE-FILE' }
+      ],
+      switches: [
+        { cx: 336, cy: 294, r: 19, opensId: 'h17_pa1', label: 'AUDIT' }
+      ],
+      sands: [
+        { x: 52, y: 274, w: 132, h: 114, rx: 28, label: 'APPEALS' }
+      ],
+      gatekeepers: [
+        { cx: 210, cy: 118, r: 15, dx: 96, dy: 0, speed: 1.9, phase: 0.9, label: 'HOLD' }
+      ],
+      question: 'Which hidden group spends countless unpaid hours coordinating appointments, chasing records, disputing bills and providing recovery care?',
+      options: [
+        'Insurance prior-authorization call center executives',
+        'Patients themselves, living donors, and unpaid family caregivers',
+        'Federal CMS accountants working evenings',
+        'Hospital real-estate investment trusts'
+      ],
+      correct: 1,
+      wrongHint: 'Look at who absorbs every dropped referral, fax error, transportation gap, and billing mistake without sending an invoice.',
+      fact: 'Patients, living donors and family care partners do. An estimated 63 million Americans are family caregivers, giving about 27 hours of care a week on average, and most are not paid for it. They absorb every dropped referral, missing lab and wrong bill.',
+      sources: [["AARP and National Alliance for Caregiving, Caregiving in the US 2025", "https://www.aarp.org/press/releases/2025-07-24-new-report-reveals-crisis-point-for-americas-63-million-family-caregivers"]]
+    },
+    {
+      num: 18, par: 5, act: 'Back Nine · Money & The Ledger',
+      name: 'Open the Ledger',
+      subtitle: 'Championship finale. Every obstacle on the course meets here. Unlock the SEALED LEDGER and ride the TRUTH lane to the final cup.',
+      tee: { x: 210, y: 568 }, cup: { x: 210, y: 74 },
+      walls: [
+        { x: 22, y: 468, w: 108, h: 16 },
+        { x: 290, y: 468, w: 108, h: 16 },
+        { x: 108, y: 290, w: 204, h: 16 },
+        { x: 22, y: 156, w: 114, h: 16 },
+        { x: 284, y: 156, w: 114, h: 16 }
+      ],
+      gates: [
+        { x: 130, y: 469, w: 88, h: 14, slideX: 70, slideY: 0, speed: 1.55, phase: 0, label: 'RED TAPE' }
+      ],
+      paGates: [
+        { id: 'h18_pa1', x: 136, y: 156, w: 148, h: 16, label: 'SEALED LEDGER' }
+      ],
+      switches: [
+        { cx: 70, cy: 222, r: 20, opensId: 'h18_pa1', label: 'OPEN' }
+      ],
+      sands: [
+        { x: 40, y: 344, w: 94, h: 88, rx: 24, label: 'SPONSOR' },
+        { x: 286, y: 344, w: 94, h: 88, rx: 24, label: 'LOBBY' }
+      ],
+      gatekeepers: [
+        { cx: 210, cy: 228, r: 15, dx: 92, dy: 0, speed: 1.8, phase: 0.3, label: 'GATE' }
+      ],
+      boosts: [
+        { x: 38, y: 256, w: 54, h: 78, fx: 0, fy: -230, label: 'AUDIT' },
+        { x: 328, y: 256, w: 54, h: 78, fx: 0, fy: -230, label: 'FILING' },
+        { x: 182, y: 102, w: 56, h: 44, fx: 0, fy: -210, label: 'TRUTH' }
+      ],
+      question: 'Which set of existing U.S. public records lets patients, journalists, and taxpayers independently "open the ledger" on kidney-care money?',
+      options: [
+        'Private NDA slides only shared behind closed boardroom doors',
+        'IRS Form 990 filings, CMS Open Payments, USRDS Medicare data, and federal contract records',
+        'Only anonymous social media posts',
+        'Nothing—U.S. nonprofit and Medicare spending records are permanently sealed'
+      ],
+      correct: 1,
+      wrongHint: 'Much of the money flowing through U.S. nonprofits, physicians, and Medicare already sits in legally required public filings.',
+      fact: 'You do not have to guess. Public records let anyone check the money: IRS Form 990 filings, CMS Open Payments, federal kidney spending reports, and federal contract records. Look up any group that asks for your trust, including ours.',
+      sources: [["Form 990s: ProPublica Nonprofit Explorer", "https://projects.propublica.org/nonprofits/"], ["CMS Open Payments", "https://openpaymentsdata.cms.gov/"], ["USRDS", "https://usrds-adr.niddk.nih.gov/2025"], ["USAspending.gov", "https://www.usaspending.gov/"]]
+    }
+  ];
+
+  const TOTAL_PAR = HOLES.reduce((s, h) => s + h.par, 0);
+  const FRONT_PAR = HOLES.slice(0, 9).reduce((s, h) => s + h.par, 0);
+  const BACK_PAR = HOLES.slice(9).reduce((s, h) => s + h.par, 0);
+
+  /* =========================================================================
+   * AUDIO SYNTHESIZER (ZERO EXTERNAL ASSETS — WEB AUDIO API)
+   * ========================================================================= */
+  let audioCtx = null;
+  let muted = false;
+
+  function ensureAudio() {
+    if (muted) return null;
+    if (!audioCtx) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) audioCtx = new AC();
+    }
+    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+    return audioCtx;
+  }
+
+  function playTone(freq, dur, type = 'sine', gainVal = 0.08, slideTo = null, delay = 0) {
+    const ctx = ensureAudio();
+    if (!ctx) return;
+    const t = ctx.currentTime + delay;
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, t);
+    if (slideTo !== null) osc.frequency.exponentialRampToValueAtTime(Math.max(40, slideTo), t + dur);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.linearRampToValueAtTime(gainVal, t + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(g);
+    g.connect(ctx.destination);
+    osc.start(t);
+    osc.stop(t + dur + 0.02);
+  }
+
+  const sfx = {
+    putt: (power) => playTone(160 + power * 110, 0.09, 'triangle', 0.14, 70),
+    bounce: (intensity = 0.5) => playTone(260 + intensity * 140, 0.055, 'sine', Math.min(0.08, 0.025 + intensity * 0.06), 120),
+    keeper: () => playTone(180, 0.12, 'sawtooth', 0.06, 95),
+    switch: () => { playTone(523.25, 0.12, 'triangle', 0.09); playTone(783.99, 0.22, 'triangle', 0.09, null, 0.07); },
+    sink: () => { playTone(440, 0.08, 'sine', 0.12, 220); playTone(660, 0.18, 'triangle', 0.09, null, 0.06); },
+    correct: () => {
+      playTone(523.25, 0.22, 'triangle', 0.09, null, 0);
+      playTone(659.25, 0.22, 'triangle', 0.09, null, 0.09);
+      playTone(783.99, 0.34, 'triangle', 0.1, null, 0.18);
+      playTone(1046.5, 0.45, 'sine', 0.07, null, 0.28);
+    },
+    wrong: () => {
+      playTone(270, 0.18, 'sawtooth', 0.08, 125, 0);
+      playTone(180, 0.32, 'triangle', 0.12, 82, 0.08);
+    },
+    popOut: () => playTone(220, 0.28, 'sine', 0.11, 560),
+    fanfare: () => {
+      [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) => playTone(f, 0.38, 'triangle', 0.08, null, i * 0.09));
+    }
+  };
+
+  /* =========================================================================
+   * STATE & PERSISTENCE
+   * ========================================================================= */
+  function freshHoleStats() {
+    return HOLES.map(() => ({
+      strokes: 0,
+      penalties: 0,
+      attempts: 0, // quiz attempts on this hole
+      firstTryRight: null,
+      completed: false
+    }));
+  }
+
+  let state = {
+    holeIdx: 0,
+    stats: freshHoleStats(),
+    started: false,
+    finished: false
+  };
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (parsed && Array.isArray(parsed.stats) && parsed.stats.length === HOLES.length) {
+        state = {
+          holeIdx: Math.max(0, Math.min(HOLES.length - 1, parsed.holeIdx || 0)),
+          stats: parsed.stats,
+          started: !!parsed.started,
+          finished: !!parsed.finished
+        };
+      }
+    } catch (_) {}
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (_) {}
+    postEmbedHeight();
+  }
+
+  loadState();
+
+  /* =========================================================================
+   * CANVAS & RUNTIME PHYSICS STATE
+   * ========================================================================= */
+  const canvas = document.getElementById('golfCanvas');
+  const ctx = canvas.getContext('2d');
+
+  // HiDPI scaling with crisp logical coordinates (420x640)
+  function resizeCanvas() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+    canvas.width = W * dpr;
+    canvas.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resizeCanvas();
+  window.addEventListener('resize', () => { resizeCanvas(); postEmbedHeight(); });
+
+  const CALM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let time = 0;
+  let lastTs = 0;
+  let shake = 0;
+  let particles = [];
+  let unlockedIds = new Set();
+
+  let ball = {
+    x: 210, y: 558, vx: 0, vy: 0,
+    z: 0, // height during pop-out arc
+    mode: 'idle', // 'idle' | 'rolling' | 'sunk_anim' | 'waiting_quiz' | 'pop_out' | 'locked_in'
+    sunkT: 0,
+    popT: 0,
+    popStartX: 0, popStartY: 0,
+    trail: []
+  };
+
+  let drag = { active: false, startX: 0, startY: 0, curX: 0, curY: 0, dx: 0, dy: 0, power: 0 };
+  let bannerTimer = null;
+  let quizOrder = [];
+  let quizAnswered = false;
+
+  // Offscreen subtle stipple pattern for sponsor sand bunkers
+  const sandPatternCanvas = document.createElement('canvas');
+  sandPatternCanvas.width = 40;
+  sandPatternCanvas.height = 40;
+  const spc = sandPatternCanvas.getContext('2d');
+  spc.fillStyle = '#c8a457';
+  spc.fillRect(0, 0, 40, 40);
+  for (let i = 0; i < 65; i++) {
+    spc.fillStyle = i % 2 === 0 ? 'rgba(110, 76, 18, 0.28)' : 'rgba(255, 240, 195, 0.35)';
+    spc.fillRect((i * 19) % 40, (i * 29) % 40, 2, 2);
+  }
+  const sandPattern = ctx.createPattern(sandPatternCanvas, 'repeat');
+
+  /* =========================================================================
+   * UI ELEMENT REFERENCES
+   * ========================================================================= */
+  const el = {
+    titleScreen: document.getElementById('titleScreen'),
+    btnStartGame: document.getElementById('btnStartGame'),
+    btnResumeGame: document.getElementById('btnResumeGame'),
+    btnTitleScorecard: document.getElementById('btnTitleScorecard'),
+    btnTitleLegend: document.getElementById('btnTitleLegend'),
+    btnHome: document.getElementById('btnHome'),
+    btnResetBall: document.getElementById('btnResetBall'),
+    btnScorecard: document.getElementById('btnScorecard'),
+    btnMute: document.getElementById('btnMute'),
+    btnLegend: document.getElementById('btnLegend'),
+    iconSoundOn: document.getElementById('iconSoundOn'),
+    iconSoundOff: document.getElementById('iconSoundOff'),
+    hudHole: document.getElementById('hudHole'),
+    hudPar: document.getElementById('hudPar'),
+    hudStrokes: document.getElementById('hudStrokes'),
+    hudPenalties: document.getElementById('hudPenalties'),
+    stripBadge: document.getElementById('stripBadge'),
+    stripName: document.getElementById('stripName'),
+    stripMeta: document.getElementById('stripMeta'),
+    railAct: document.getElementById('railAct'),
+    railHoleNum: document.getElementById('railHoleNum'),
+    railTitle: document.getElementById('railTitle'),
+    railDesc: document.getElementById('railDesc'),
+    railHoleStrokes: document.getElementById('railHoleStrokes'),
+    railTotalScore: document.getElementById('railTotalScore'),
+    railTotalPen: document.getElementById('railTotalPen'),
+    railPrev: document.getElementById('railPrev'),
+    railNext: document.getElementById('railNext'),
+    railReset: document.getElementById('railReset'),
+    railScorecard: document.getElementById('railScorecard'),
+    railCompletedCount: document.getElementById('railCompletedCount'),
+    dotsFront: document.getElementById('dotsFront'),
+    dotsBack: document.getElementById('dotsBack'),
+    legendGrid: document.getElementById('legendGrid'),
+    aimHintText: document.getElementById('aimHintText'),
+    canvasFlash: document.getElementById('canvasFlash'),
+    floatingBanner: document.getElementById('floatingBanner'),
+    quizOverlay: document.getElementById('quizOverlay'),
+    quizKicker: document.getElementById('quizKicker'),
+    quizHeading: document.getElementById('quizHeading'),
+    quizPrompt: document.getElementById('quizPrompt'),
+    quizOptions: document.getElementById('quizOptions'),
+    quizFeedbackWrap: document.getElementById('quizFeedbackWrap'),
+    quizActions: document.getElementById('quizActions'),
+    scorecardOverlay: document.getElementById('scorecardOverlay'),
+    scSummary: document.getElementById('scSummary'),
+    scBody: document.getElementById('scBody'),
+    btnResetAll: document.getElementById('btnResetAll'),
+    btnShareFromCard: document.getElementById('btnShareFromCard'),
+    legendOverlay: document.getElementById('legendOverlay'),
+    finalOverlay: document.getElementById('finalOverlay'),
+    finalRank: document.getElementById('finalRank'),
+    finalBlurb: document.getElementById('finalBlurb'),
+    finalStats: document.getElementById('finalStats'),
+    sharePreview: document.getElementById('sharePreview'),
+    btnShareFinal: document.getElementById('btnShareFinal'),
+    btnViewFullCard: document.getElementById('btnViewFullCard'),
+    btnPlayAgain: document.getElementById('btnPlayAgain'),
+    btnFinalEmbed: document.getElementById('btnFinalEmbed'),
+    webinarTitle: document.getElementById('webinarTitle'),
+    webinarDesc: document.getElementById('webinarDesc'),
+    webinarDate: document.getElementById('webinarDate'),
+    webinarLink: document.getElementById('webinarLink'),
+    webinarUrlLabel: document.getElementById('webinarUrlLabel'),
+    embedOverlay: document.getElementById('embedOverlay'),
+    embedSnippet: document.getElementById('embedSnippet'),
+    btnCopyEmbed: document.getElementById('btnCopyEmbed'),
+    btnOpenEmbed: document.getElementById('btnOpenEmbed'),
+    btnShareQuick: document.getElementById('btnShareQuick'),
+    toast: document.getElementById('toast')
+  };
+
+  // Apply Foundation config to DOM
+  el.webinarTitle.textContent = CFG.webinarTitle;
+  el.webinarDesc.textContent = CFG.webinarDesc;
+  el.webinarDate.textContent = CFG.webinarDate;
+  el.webinarLink.href = CFG.webinarUrl;
+  el.webinarUrlLabel.textContent = CFG.webinarUrl.replace(/^https?:\/\//, '');
+  el.embedSnippet.value =
+`<iframe
+  src="${CFG.gameUrl}?embed=1"
+  title="18 Holes Through the System — Cold Ischemia Foundation"
+  style="width:100%;max-width:1120px;height:780px;border:0;border-radius:16px;overflow:hidden;display:block;margin:0 auto;"
+  loading="lazy"
+  allow="clipboard-write"
+></iframe>`;
+
+  /* =========================================================================
+   * HELPERS
+   * ========================================================================= */
+  function srcLinks(h) { return h.sources.map(x => `<a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join(' · '); }
+  let ybKey = '';
+  function renderYardageBook() {
+    const key = state.stats.map(x => x.completed ? 1 : 0).join('');
+    if (key === ybKey) return; ybKey = key;
+    document.getElementById('ybCount').textContent = totals().completed;
+    const grid = document.getElementById('ybGrid'); grid.innerHTML = '';
+    HOLES.forEach((h, i) => {
+      const won = state.stats[i].completed, d = document.createElement('article');
+      d.className = 'yb-card' + (won ? ' won' : '');
+      d.innerHTML = `<div class="n"><i>${h.num}</i><h3>${h.name}</h3></div>` + (won ? `<p>${h.fact}</p><p class="yb-src">${srcLinks(h)}</p>` : '<p>Clear this hole to collect the fact.</p>');
+      if (!won) {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'btn btn-ghost btn-sm'; b.textContent = 'Play hole ' + h.num;
+        b.addEventListener('click', () => { hideTitle(); state.started = true; loadHole(i); window.scrollTo({ top: 0, behavior: 'smooth' }); canvas.focus({ preventScroll: true }); });
+        d.appendChild(b);
+      }
+      grid.appendChild(d);
+    });
+  }
+  /* title screen + its animated night course */
+  let scene = null;
+  function showTitle() { updateHUD(); el.titleScreen.classList.remove('hidden'); document.body.classList.add('title-open'); if (!scene && window.CIFCourse) scene = CIFCourse(document.getElementById('titleScene'), { horizon: .42, shift: (w, h) => w > 760 ? .2 : 0 }); if (scene) scene.start(); }
+  function hideTitle() { el.titleScreen.classList.add('hidden'); document.body.classList.remove('title-open'); if (scene) scene.stop(); }
+
+  function curHole() { return HOLES[state.holeIdx]; }
+  function curStat() { return state.stats[state.holeIdx]; }
+
+  function totals() {
+    let strokes = 0, penalties = 0, completed = 0, firstTry = 0;
+    let parPlayed = 0;
+    state.stats.forEach((s, i) => {
+      strokes += s.strokes;
+      penalties += s.penalties;
+      if (s.completed) {
+        completed++;
+        parPlayed += HOLES[i].par;
+      }
+      if (s.firstTryRight === true) firstTry++;
+    });
+    return { strokes, penalties, completed, firstTry, parPlayed };
+  }
+
+  function showToast(msg) {
+    el.toast.textContent = msg;
+    el.toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => el.toast.classList.remove('show'), 2400);
+  }
+
+  function showBanner(msg, kind = 'unlock', duration = 1700) {
+    el.floatingBanner.textContent = msg;
+    el.floatingBanner.className = `floating-banner show ${kind}`;
+    clearTimeout(bannerTimer);
+    bannerTimer = setTimeout(() => { el.floatingBanner.classList.remove('show'); }, duration);
+  }
+
+  function flashCanvas(kind) {
+    el.canvasFlash.className = `canvas-flash ${kind}`;
+    el.canvasFlash.style.opacity = '1';
+    setTimeout(() => { el.canvasFlash.style.opacity = '0'; }, 380);
+  }
+
+  function spawnParticles(x, y, color, count = 14, speed = 130) {
+    for (let i = 0; i < count; i++) {
+      const a = Math.random() * Math.PI * 2;
+      const sp = (0.35 + Math.random() * 0.75) * speed;
+      particles.push({
+        x, y,
+        vx: Math.cos(a) * sp,
+        vy: Math.sin(a) * sp,
+        life: 0.45 + Math.random() * 0.35,
+        maxLife: 0.8,
+        r: 2 + Math.random() * 2.8,
+        color
+      });
+    }
+  }
+
+  function openModal(id) {
+    const ov = document.getElementById(id);
+    if (!document.querySelector('.overlay.open')) openModal.back = document.activeElement;
+    ov.classList.add('open');
+    setTimeout(() => { const f = ov.querySelector('.quiz-option, .modal-close, .btn'); if (f) f.focus({ preventScroll: true }); }, 60);
+    document.body.classList.add('modal-open');
+  }
+
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('open');
+    if (!document.querySelector('.overlay.open')) {
+      document.body.classList.remove('modal-open');
+      const b = openModal.back;
+      if (id === 'quizOverlay' || !b || !b.isConnected) canvas.focus({ preventScroll: true }); else b.focus({ preventScroll: true });
+    }
+  }
+
+  function closeAllModals() {
+    document.querySelectorAll('.overlay.open').forEach(o => o.classList.remove('open'));
+    document.body.classList.remove('modal-open');
+  }
+
+  function postEmbedHeight() {
+    if (!isEmbed || window.parent === window) return;
+    try {
+      window.parent.postMessage({
+        type: 'cif-golf-height',
+        height: document.documentElement.scrollHeight
+      }, '*');
+    } catch (_) {}
+  }
+
+  /* =========================================================================
+   * HOLE LOADING & HUD SYNC
+   * ========================================================================= */
+  function loadHole(idx, resetSwitches = true) {
+    state.holeIdx = Math.max(0, Math.min(HOLES.length - 1, idx));
+    const h = curHole();
+    if (resetSwitches) unlockedIds.clear();
+    ball.x = h.tee.x;
+    ball.y = h.tee.y;
+    ball.vx = 0;
+    ball.vy = 0;
+    ball.z = 0;
+    ball.mode = 'idle';
+    ball.trail = [];
+    drag.active = false;
+    particles = [];
+    updateHUD();
+    saveState();
+  }
+
+  function updateHUD() {
+    const h = curHole();
+    const st = curStat();
+    const t = totals();
+
+    el.hudHole.textContent = `${h.num}/18`;
+    el.hudPar.textContent = h.par;
+    el.hudStrokes.textContent = st.strokes;
+    el.hudPenalties.textContent = t.penalties;
+
+    el.stripBadge.textContent = `H${String(h.num).padStart(2, '0')}`;
+    el.stripName.textContent = h.name;
+    el.stripMeta.textContent = `${h.num <= 9 ? 'Front 9' : 'Back 9'} · Par ${h.par}`;
+
+    el.railAct.textContent = h.act;
+    el.railHoleNum.textContent = `Hole ${h.num} of 18`;
+    el.railTitle.textContent = h.name;
+    el.railDesc.textContent = h.subtitle;
+    el.railHoleStrokes.textContent = st.strokes;
+    el.railTotalScore.textContent = t.strokes;
+    el.railTotalPen.textContent = t.penalties;
+    el.railCompletedCount.textContent = `${t.completed} / 18 Cleared`;
+
+    el.railPrev.disabled = state.holeIdx === 0;
+    el.railNext.disabled = state.holeIdx === HOLES.length - 1;
+
+    // Contextual hint
+    const hasLockedPa = (h.paGates || []).some(g => !unlockedIds.has(g.id));
+    if (hasLockedPa && (h.switches || []).length) {
+      el.aimHintText.textContent = `Roll over the brass ${h.switches[0].label} plate to unlock the barrier`;
+    } else if ((h.gates || []).length) {
+      el.aimHintText.textContent = 'Time the moving red-tape gate, then sink the putt';
+    } else if ((h.sands || []).length && (h.boosts || []).length) {
+      el.aimHintText.textContent = 'Avoid sponsor bunkers — try the emerald-gold express lane';
+    } else {
+      el.aimHintText.textContent = 'Drag back anywhere on the green to aim & shoot';
+    }
+
+    // Highlight active obstacle legend items for this hole
+    const active = {
+      gate: !!(h.gates && h.gates.length),
+      pa: !!(h.paGates && h.paGates.length),
+      switch: !!(h.switches && h.switches.length),
+      sand: !!(h.sands && h.sands.length),
+      keeper: !!(h.gatekeepers && h.gatekeepers.length),
+      boost: !!(h.boosts && h.boosts.length)
+    };
+    el.legendGrid.querySelectorAll('.legend-item').forEach(node => {
+      const k = node.dataset.obs;
+      node.classList.toggle('active-obs', !!active[k]);
+    });
+
+    // Update 18-hole quick dots
+    const renderDots = (container, start, end) => {
+      container.innerHTML = '';
+      for (let i = start; i < end; i++) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'hole-dot';
+        if (i === state.holeIdx) b.classList.add('current');
+        if (state.stats[i].completed) b.classList.add('done');
+        b.textContent = String(i + 1);
+        b.title = `Hole ${i + 1}: ${HOLES[i].name} (Par ${HOLES[i].par})`;
+        b.addEventListener('click', () => {
+          closeAllModals();
+          loadHole(i);
+          showBanner(`Hole ${i + 1} · ${HOLES[i].name}`, 'unlock', 1200);
+        });
+        container.appendChild(b);
+      }
+    };
+    renderDots(el.dotsFront, 0, 9);
+    renderDots(el.dotsBack, 9, 18);
+
+    renderYardageBook();
+
+    // Resume button on title screen
+    el.btnStartGame.textContent = t.completed ? 'New round' : 'Tee off';
+    el.btnStartGame.className = 'btn btn-lg ' + (t.completed ? 'btn-ghost' : 'btn-gold');
+    if (t.completed > 0 && t.completed < 18) {
+      el.btnResumeGame.style.display = '';
+      el.btnResumeGame.textContent = `Resume at hole ${state.holeIdx + 1}`;
+    } else if (t.completed === 18) {
+      el.btnResumeGame.style.display = '';
+      el.btnResumeGame.textContent = 'See my final score';
+    } else {
+      el.btnResumeGame.style.display = 'none';
+    }
+  }
+
+  /* =========================================================================
+   * DYNAMIC OBSTACLE POSITIONS
+   * ========================================================================= */
+  function getGateRect(g, t) {
+    const s = 0.5 + 0.5 * Math.sin(t * g.speed + g.phase);
+    return {
+      x: g.x + g.slideX * s,
+      y: g.y + g.slideY * s,
+      w: g.w,
+      h: g.h,
+      label: g.label
+    };
+  }
+
+  function getKeeperPos(k, t) {
+    if (k.orbitR) {
+      const a = t * k.speed + k.phase;
+      return { x: k.orbitCx + Math.cos(a) * k.orbitR, y: k.orbitCy + Math.sin(a) * k.orbitR, r: k.r, label: k.label };
+    }
+    const s = Math.sin(t * k.speed + k.phase);
+    return { x: k.cx + k.dx * s, y: k.cy + k.dy * s, r: k.r, label: k.label };
+  }
+
+  /* =========================================================================
+   * COLLISION PRIMITIVES
+   * ========================================================================= */
+  function collideCircleRect(rect, rest = 0.78) {
+    const cx = Math.max(rect.x, Math.min(ball.x, rect.x + rect.w));
+    const cy = Math.max(rect.y, Math.min(ball.y, rect.y + rect.h));
+    const dx = ball.x - cx;
+    const dy = ball.y - cy;
+    const d2 = dx * dx + dy * dy;
+    if (d2 >= BALL_R * BALL_R) return false;
+
+    const d = Math.sqrt(d2);
+    let nx, ny, pen;
+    if (d > 0.0001) {
+      nx = dx / d;
+      ny = dy / d;
+      pen = BALL_R - d;
+    } else {
+      // Fallback push out toward nearest edge
+      const left = Math.abs(ball.x - rect.x);
+      const right = Math.abs(rect.x + rect.w - ball.x);
+      const top = Math.abs(ball.y - rect.y);
+      const bot = Math.abs(rect.y + rect.h - ball.y);
+      const m = Math.min(left, right, top, bot);
+      if (m === left) { nx = -1; ny = 0; pen = left + BALL_R; }
+      else if (m === right) { nx = 1; ny = 0; pen = right + BALL_R; }
+      else if (m === top) { nx = 0; ny = -1; pen = top + BALL_R; }
+      else { nx = 0; ny = 1; pen = bot + BALL_R; }
+    }
+
+    ball.x += nx * (pen + 0.15);
+    ball.y += ny * (pen + 0.15);
+    const vn = ball.vx * nx + ball.vy * ny;
+    if (vn < 0) {
+      ball.vx -= (1 + rest) * vn * nx;
+      ball.vy -= (1 + rest) * vn * ny;
+      const hitPower = Math.min(1, Math.abs(vn) / 400);
+      if (hitPower > 0.15) {
+        sfx.bounce(hitPower);
+        spawnParticles(cx, cy, 'rgba(239,215,151,0.75)', 4, 55);
+      }
+    }
+    return true;
+  }
+
+  function collideCircleSegment(seg, rest = 0.82) {
+    const abx = seg.x2 - seg.x1;
+    const aby = seg.y2 - seg.y1;
+    const abLen2 = abx * abx + aby * aby;
+    const t = Math.max(0, Math.min(1, ((ball.x - seg.x1) * abx + (ball.y - seg.y1) * aby) / abLen2));
+    const cx = seg.x1 + abx * t;
+    const cy = seg.y1 + aby * t;
+    const dx = ball.x - cx;
+    const dy = ball.y - cy;
+    const minDist = BALL_R + (seg.thick || 10) * 0.5;
+    const d2 = dx * dx + dy * dy;
+    if (d2 >= minDist * minDist) return false;
+    const d = Math.sqrt(d2) || 0.001;
+    const nx = dx / d;
+    const ny = dy / d;
+    ball.x = cx + nx * (minDist + 0.15);
+    ball.y = cy + ny * (minDist + 0.15);
+    const vn = ball.vx * nx + ball.vy * ny;
+    if (vn < 0) {
+      ball.vx -= (1 + rest) * vn * nx;
+      ball.vy -= (1 + rest) * vn * ny;
+      if (Math.abs(vn) > 60) sfx.bounce(Math.min(1, Math.abs(vn) / 380));
+    }
+    return true;
+  }
+
+  function pointInSand(s, px, py) {
+    if (s.shape === 'ellipse') {
+      const dx = (px - s.cx) / s.rx;
+      const dy = (py - s.cy) / s.ry;
+      return dx * dx + dy * dy <= 1;
+    }
+    return px >= s.x && px <= s.x + s.w && py >= s.y && py <= s.y + s.h;
+  }
+
+  function pointInRect(r, px, py) {
+    return px >= r.x && px <= r.x + r.w && py >= r.y && py <= r.y + r.h;
+  }
+
+  /* =========================================================================
+   * PREDICT FIRST BOUNCE AIM LINE (PURELY FOR SATISFYING PUTTING FEEL)
+   * ========================================================================= */
+  function traceAimRay(dirX, dirY, len) {
+    const pts = [{ x: ball.x, y: ball.y }];
+    let x = ball.x, y = ball.y;
+    let vx = dirX, vy = dirY;
+    let remain = len;
+    let bounced = false;
+    const step = 4;
+    const h = curHole();
+
+    for (let i = 0; i < Math.ceil(len / step) && remain > 0; i++) {
+      const nx = x + vx * step;
+      const ny = y + vy * step;
+      let hit = false;
+
+      if (!bounced) {
+        if (nx < PAD + BALL_R || nx > W - PAD - BALL_R) { vx = -vx; hit = true; }
+        if (ny < PAD + BALL_R || ny > H - PAD - BALL_R) { vy = -vy; hit = true; }
+        if (!hit && h.walls) {
+          for (const w of h.walls) {
+            if (nx > w.x - BALL_R && nx < w.x + w.w + BALL_R && ny > w.y - BALL_R && ny < w.y + w.h + BALL_R) {
+              const cx = Math.max(w.x, Math.min(x, w.x + w.w));
+              const cy = Math.max(w.y, Math.min(y, w.y + w.h));
+              if (Math.abs(x - cx) > Math.abs(y - cy)) vx = -vx;
+              else vy = -vy;
+              hit = true;
+              break;
+            }
+          }
+        }
+        if (hit) {
+          pts.push({ x, y });
+          bounced = true;
+        }
+      }
+      x += vx * step;
+      y += vy * step;
+      x = Math.max(PAD + 4, Math.min(W - PAD - 4, x));
+      y = Math.max(PAD + 4, Math.min(H - PAD - 4, y));
+      remain -= step;
+    }
+    pts.push({ x, y });
+    return pts;
+  }
+
+  /* =========================================================================
+   * PHYSICS STEP
+   * ========================================================================= */
+  function stepPhysics(dt) {
+    const h = curHole();
+    time += dt;
+    if (shake > 0) shake = Math.max(0, shake - dt * 28);
+
+    // Update particles
+    for (let i = particles.length - 1; i >= 0; i--) {
+      const p = particles[i];
+      p.life -= dt;
+      if (p.life <= 0) { particles.splice(i, 1); continue; }
+      p.x += p.vx * dt;
+      p.y += p.vy * dt;
+      p.vx *= 0.94;
+      p.vy *= 0.94;
+    }
+
+    if (ball.mode === 'sunk_anim') {
+      ball.sunkT += dt;
+      const t = Math.min(1, ball.sunkT / 0.45);
+      ball.x += (h.cup.x - ball.x) * Math.min(1, dt * 16);
+      ball.y += (h.cup.y - ball.y) * Math.min(1, dt * 16);
+      if (ball.sunkT >= 0.46) {
+        ball.mode = 'waiting_quiz';
+        openQuizForHole();
+      }
+      return;
+    }
+
+    // Wrong answer: dramatic arc out of cup straight back to the tee!
+    if (ball.mode === 'pop_out') {
+      ball.popT += dt / 0.92;
+      const t = Math.min(1, ball.popT);
+      const ease = 1 - Math.pow(1 - t, 2.15);
+      ball.x = ball.popStartX + (h.tee.x - ball.popStartX) * ease;
+      ball.y = ball.popStartY + (h.tee.y - ball.popStartY) * ease;
+      // High bouncy parabolic loft arc with a small second hop at the tee
+      if (t < 0.78) {
+        const u = t / 0.78;
+        ball.z = Math.sin(u * Math.PI) * 96;
+      } else {
+        const u = (t - 0.78) / 0.22;
+        ball.z = Math.sin(u * Math.PI) * 20;
+      }
+      if (ball.popT >= 1) {
+        ball.x = h.tee.x;
+        ball.y = h.tee.y;
+        ball.vx = 0;
+        ball.vy = 0;
+        ball.z = 0;
+        ball.mode = 'idle';
+        ball.trail = [];
+        shake = 7;
+        sfx.bounce(0.95);
+        spawnParticles(h.tee.x, h.tee.y, '#e86875', 16, 110);
+        showBanner('+1 Penalty · Play Again', 'penalty', 1800);
+        updateHUD();
+      }
+      return;
+    }
+
+    if (ball.mode !== 'rolling') return;
+
+    const SUB = 4;
+    const sdt = dt / SUB;
+    for (let s = 0; s < SUB; s++) {
+      // Move
+      ball.x += ball.vx * sdt;
+      ball.y += ball.vy * sdt;
+
+      // Outer rails
+      if (ball.x - BALL_R < PAD) { ball.x = PAD + BALL_R; ball.vx = Math.abs(ball.vx) * 0.8; sfx.bounce(Math.min(1, Math.abs(ball.vx) / 380)); }
+      if (ball.x + BALL_R > W - PAD) { ball.x = W - PAD - BALL_R; ball.vx = -Math.abs(ball.vx) * 0.8; sfx.bounce(Math.min(1, Math.abs(ball.vx) / 380)); }
+      if (ball.y - BALL_R < PAD) { ball.y = PAD + BALL_R; ball.vy = Math.abs(ball.vy) * 0.8; sfx.bounce(Math.min(1, Math.abs(ball.vy) / 380)); }
+      if (ball.y + BALL_R > H - PAD) { ball.y = H - PAD - BALL_R; ball.vy = -Math.abs(ball.vy) * 0.8; sfx.bounce(Math.min(1, Math.abs(ball.vy) / 380)); }
+
+      // Fixed walls
+      if (h.walls) for (const w of h.walls) collideCircleRect(w, 0.78);
+      if (h.angWalls) for (const seg of h.angWalls) collideCircleSegment(seg, 0.84);
+
+      // Timed Red-Tape Gates
+      if (h.gates) {
+        for (const g of h.gates) {
+          const rect = getGateRect(g, time);
+          collideCircleRect(rect, 0.76);
+        }
+      }
+
+      // Prior-Auth Barriers (locked until switch pressed)
+      if (h.paGates) {
+        for (const pa of h.paGates) {
+          if (!unlockedIds.has(pa.id)) collideCircleRect(pa, 0.78);
+        }
+      }
+
+      // Appeal switches
+      if (h.switches) {
+        for (const sw of h.switches) {
+          if (unlockedIds.has(sw.opensId)) continue;
+          const dx = ball.x - sw.cx;
+          const dy = ball.y - sw.cy;
+          if (dx * dx + dy * dy <= (sw.r + BALL_R * 0.5) * (sw.r + BALL_R * 0.5)) {
+            unlockedIds.add(sw.opensId);
+            sfx.switch();
+            spawnParticles(sw.cx, sw.cy, '#efd797', 22, 160);
+            showBanner(`${sw.label} Granted · Barrier Unlocked`, 'unlock', 1900);
+            updateHUD();
+          }
+        }
+      }
+
+      // Moving Gatekeepers
+      if (h.gatekeepers) {
+        for (const gk of h.gatekeepers) {
+          const pos = getKeeperPos(gk, time);
+          const dx = ball.x - pos.x;
+          const dy = ball.y - pos.y;
+          const minD = pos.r + BALL_R;
+          const d2 = dx * dx + dy * dy;
+          if (d2 < minD * minD) {
+            const d = Math.sqrt(d2) || 0.001;
+            const nx = dx / d;
+            const ny = dy / d;
+            ball.x = pos.x + nx * (minD + 0.5);
+            ball.y = pos.y + ny * (minD + 0.5);
+            const sp = Math.max(210, Math.hypot(ball.vx, ball.vy) * 0.92);
+            ball.vx = nx * sp;
+            ball.vy = ny * sp;
+            shake = 5;
+            sfx.keeper();
+            spawnParticles(pos.x + nx * pos.r, pos.y + ny * pos.r, '#e86875', 10, 120);
+          }
+        }
+      }
+
+      // Boost lanes
+      if (h.boosts) {
+        for (const b of h.boosts) {
+          if (pointInRect(b, ball.x, ball.y)) {
+            ball.vx += b.fx * sdt * 2.2;
+            ball.vy += b.fy * sdt * 2.2;
+            const sp = Math.hypot(ball.vx, ball.vy);
+            if (sp > MAX_SPEED * 0.92) {
+              ball.vx = (ball.vx / sp) * MAX_SPEED * 0.92;
+              ball.vy = (ball.vy / sp) * MAX_SPEED * 0.92;
+            }
+          }
+        }
+      }
+
+      // Friction (turf vs sponsor sand bunker)
+      let inSand = false;
+      if (h.sands) {
+        for (const sd of h.sands) {
+          if (pointInSand(sd, ball.x, ball.y)) { inSand = true; break; }
+        }
+      }
+      const damp = inSand ? Math.pow(0.915, sdt * 60) : Math.pow(0.985, sdt * 60);
+      ball.vx *= damp;
+      ball.vy *= damp;
+
+      // Cup lip gravity + capture
+      const cdx = h.cup.x - ball.x;
+      const cdy = h.cup.y - ball.y;
+      const cd = Math.hypot(cdx, cdy);
+      const speed = Math.hypot(ball.vx, ball.vy);
+      if (cd < CUP_R + 10 && speed < 260) {
+        const pull = (1 - cd / (CUP_R + 10)) * 420;
+        ball.vx += (cdx / (cd || 1)) * pull * sdt;
+        ball.vy += (cdy / (cd || 1)) * pull * sdt;
+      }
+      if (cd < CUP_R - 1.5 && speed < 370) {
+        ball.mode = 'sunk_anim';
+        ball.sunkT = 0;
+        ball.vx = 0;
+        ball.vy = 0;
+        sfx.sink();
+        spawnParticles(h.cup.x, h.cup.y, '#e0be68', 20, 120);
+        showBanner('Ball in Cup · Answer to Finish Hole', 'sunk', 1400);
+        return;
+      }
+    }
+
+    // Trail
+    ball.trail.push({ x: ball.x, y: ball.y });
+    if (ball.trail.length > 14) ball.trail.shift();
+
+    // Stop when slow
+    if (Math.hypot(ball.vx, ball.vy) < 11) {
+      ball.vx = 0;
+      ball.vy = 0;
+      ball.mode = 'idle';
+      ball.trail = [];
+    }
+  }
+
+  /* =========================================================================
+   * RENDERING — NAVY, GOLD, WALNUT & EMERALD TURF
+   * ========================================================================= */
+  function roundRect(c, x, y, w, h, r) {
+    const rr = Math.min(r, w / 2, h / 2);
+    c.beginPath();
+    c.moveTo(x + rr, y);
+    c.arcTo(x + w, y, x + w, y + h, rr);
+    c.arcTo(x + w, y + h, x, y + h, rr);
+    c.arcTo(x, y + h, x, y, rr);
+    c.arcTo(x, y, x + w, y, rr);
+    c.closePath();
+  }
+
+  function render() {
+    const h = curHole();
+    ctx.save();
+
+    if (shake > 0 && !CALM) {
+      const sx = (Math.random() - 0.5) * shake * 1.4;
+      const sy = (Math.random() - 0.5) * shake * 1.4;
+      ctx.translate(sx, sy);
+    }
+
+    // 1. Outer walnut/navy rail surround
+    const frameGrad = ctx.createLinearGradient(0, 0, W, H);
+    frameGrad.addColorStop(0, '#172b4a');
+    frameGrad.addColorStop(0.5, '#0f1f38');
+    frameGrad.addColorStop(1, '#1a2f52');
+    ctx.fillStyle = frameGrad;
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle brass trim border
+    ctx.strokeStyle = '#c9a44c';
+    ctx.lineWidth = 2;
+    roundRect(ctx, PAD - 3, PAD - 3, W - (PAD - 3) * 2, H - (PAD - 3) * 2, 10);
+    ctx.stroke();
+
+    // 2. Emerald felt mowing stripes clipped to green
+    ctx.save();
+    roundRect(ctx, PAD, PAD, W - PAD * 2, H - PAD * 2, 8);
+    ctx.clip();
+
+    const stripeH = 38;
+    for (let y = PAD; y < H - PAD; y += stripeH) {
+      ctx.fillStyle = (Math.floor((y - PAD) / stripeH) % 2 === 0) ? '#1f5347' : '#245e50';
+      ctx.fillRect(PAD, y, W - PAD * 2, stripeH);
+    }
+
+    // Subtle vignette for depth & texture
+    const vig = ctx.createRadialGradient(W / 2, H * 0.44, 60, W / 2, H * 0.5, 390);
+    vig.addColorStop(0, 'rgba(255,255,255,0.03)');
+    vig.addColorStop(1, 'rgba(4,12,24,0.34)');
+    ctx.fillStyle = vig;
+    ctx.fillRect(PAD, PAD, W - PAD * 2, H - PAD * 2);
+
+    // Watermark hole number in fairway
+    ctx.save();
+    ctx.fillStyle = 'rgba(239, 215, 151, 0.065)';
+    ctx.font = '700 84px "Iowan Old Style", Georgia, serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(String(h.num).padStart(2, '0'), W / 2, H / 2 + 8);
+    ctx.restore();
+
+    // 3. Sponsor Sand Traps
+    if (h.sands) {
+      for (const sd of h.sands) {
+        ctx.save();
+        if (sd.shape === 'ellipse') {
+          ctx.beginPath();
+          ctx.ellipse(sd.cx, sd.cy, sd.rx, sd.ry, 0, 0, Math.PI * 2);
+        } else {
+          roundRect(ctx, sd.x, sd.y, sd.w, sd.h, sd.rx || 22);
+        }
+        ctx.fillStyle = sandPattern || '#c8a457';
+        ctx.fill();
+        ctx.strokeStyle = '#8b6826';
+        ctx.lineWidth = 3;
+        ctx.stroke();
+        // Inner contour line
+        ctx.save();
+        ctx.clip();
+        ctx.strokeStyle = 'rgba(92, 62, 16, 0.25)';
+        ctx.lineWidth = 6;
+        ctx.stroke();
+        ctx.restore();
+
+        if (sd.label) {
+          const lx = sd.shape === 'ellipse' ? sd.cx : sd.x + sd.w / 2;
+          const ly = sd.shape === 'ellipse' ? sd.cy : sd.y + sd.h / 2;
+          ctx.fillStyle = 'rgba(65, 42, 8, 0.72)';
+          ctx.font = '700 11.5px ui-monospace, SFMono-Regular, monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(sd.label, lx, ly);
+        }
+        ctx.restore();
+      }
+    }
+
+    // 4. Boost Lanes (Exchange / Express)
+    if (h.boosts) {
+      for (const b of h.boosts) {
+        ctx.save();
+        roundRect(ctx, b.x, b.y, b.w, b.h, 10);
+        const bg = ctx.createLinearGradient(b.x, b.y + b.h, b.x, b.y);
+        bg.addColorStop(0, 'rgba(30, 125, 92, 0.34)');
+        bg.addColorStop(1, 'rgba(224, 190, 104, 0.34)');
+        ctx.fillStyle = bg;
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(224, 190, 104, 0.65)';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        // Animated chevrons along boost direction (clipped cleanly above label)
+        const angle = Math.atan2(b.fy, b.fx);
+        const cx = b.x + b.w / 2;
+        const labelPad = b.label ? 18 : 0;
+        const cy = b.y + (b.h - labelPad) / 2;
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(b.x + 2, b.y + 2, b.w - 4, Math.max(12, b.h - labelPad - 2));
+        ctx.clip();
+        const chevCount = Math.max(2, Math.floor(Math.max(b.w, b.h) / 34));
+        const offset = (time * 36) % 34;
+        ctx.strokeStyle = 'rgba(244, 224, 160, 0.72)';
+        ctx.lineWidth = 2.4;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        for (let i = -1; i <= chevCount + 1; i++) {
+          const d = (i - chevCount / 2) * 34 + offset;
+          const px = cx + Math.cos(angle) * d;
+          const py = cy + Math.sin(angle) * d;
+          ctx.save();
+          ctx.translate(px, py);
+          ctx.rotate(angle);
+          ctx.beginPath();
+          ctx.moveTo(-6, -10);
+          ctx.lineTo(6, 0);
+          ctx.lineTo(-6, 10);
+          ctx.stroke();
+          ctx.restore();
+        }
+        ctx.restore();
+
+        if (b.label) {
+          ctx.fillStyle = 'rgba(11, 24, 44, 0.45)';
+          roundRect(ctx, b.x + 5, b.y + b.h - 17, b.w - 10, 13, 4);
+          ctx.fill();
+          ctx.fillStyle = '#f8e6b4';
+          ctx.font = '700 10px ui-monospace, SFMono-Regular, monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(b.label, cx, b.y + b.h - 10.5);
+        }
+        ctx.restore();
+      }
+    }
+
+    // 5. Appeal Pressure Plates (Switches)
+    if (h.switches) {
+      for (const sw of h.switches) {
+        const active = unlockedIds.has(sw.opensId);
+        const pulse = active ? 0 : (Math.sin(time * 4.2) * 0.5 + 0.5);
+        ctx.save();
+        if (!active) {
+          ctx.beginPath();
+          ctx.arc(sw.cx, sw.cy, sw.r + 4 + pulse * 6, 0, Math.PI * 2);
+          ctx.strokeStyle = `rgba(239, 215, 151, ${0.45 - pulse * 0.25})`;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+        }
+        ctx.beginPath();
+        ctx.arc(sw.cx, sw.cy, sw.r, 0, Math.PI * 2);
+        const sg = ctx.createRadialGradient(sw.cx - 4, sw.cy - 4, 2, sw.cx, sw.cy, sw.r);
+        if (active) {
+          sg.addColorStop(0, '#72e3b8');
+          sg.addColorStop(1, '#1d7557');
+        } else {
+          sg.addColorStop(0, '#f3dca0');
+          sg.addColorStop(1, '#a67f2a');
+        }
+        ctx.fillStyle = sg;
+        ctx.fill();
+        ctx.strokeStyle = active ? '#c8ffe9' : '#fff3ce';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = active ? '#05261a' : '#0b182c';
+        ctx.font = '800 9.5px ui-monospace, SFMono-Regular, monospace';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(active ? 'OK' : sw.label, sw.cx, sw.cy + 0.5);
+        ctx.restore();
+      }
+    }
+
+    // 6. Tee Box
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(h.tee.x, h.tee.y, 16, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(246, 242, 232, 0.14)';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(239, 215, 151, 0.45)';
+    ctx.lineWidth = 1.5;
+    ctx.setLineDash([4, 4]);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.restore();
+
+    // 7. Cup + Brass Rim + Subtle Pennant Shadow
+    const cup = h.cup;
+    ctx.save();
+    // Outer brass lip
+    ctx.beginPath();
+    ctx.arc(cup.x, cup.y, CUP_R + 3, 0, Math.PI * 2);
+    const rim = ctx.createLinearGradient(cup.x - CUP_R, cup.y - CUP_R, cup.x + CUP_R, cup.y + CUP_R);
+    rim.addColorStop(0, '#f3dba0');
+    rim.addColorStop(0.5, '#b68e36');
+    rim.addColorStop(1, '#f3dba0');
+    ctx.fillStyle = rim;
+    ctx.fill();
+    // Inner dark hole
+    ctx.beginPath();
+    ctx.arc(cup.x, cup.y, CUP_R, 0, Math.PI * 2);
+    ctx.fillStyle = '#070f1b';
+    ctx.fill();
+    // Subtle gold ring inside cup when locked in
+    if (ball.mode === 'locked_in') {
+      ctx.beginPath();
+      ctx.arc(cup.x, cup.y, CUP_R + 6 + Math.sin(time * 5) * 2, 0, Math.PI * 2);
+      ctx.strokeStyle = 'rgba(239, 215, 151, 0.6)';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    // 8. Fixed Walls
+    if (h.walls) {
+      for (const w of h.walls) {
+        ctx.save();
+        ctx.fillStyle = 'rgba(3, 10, 18, 0.35)';
+        roundRect(ctx, w.x + 2, w.y + 4, w.w, w.h, 5);
+        ctx.fill();
+
+        const wg = ctx.createLinearGradient(w.x, w.y, w.x, w.y + w.h);
+        wg.addColorStop(0, '#2a4168');
+        wg.addColorStop(1, '#101f37');
+        ctx.fillStyle = wg;
+        roundRect(ctx, w.x, w.y, w.w, w.h, 5);
+        ctx.fill();
+        ctx.strokeStyle = '#c9a44c';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        if (w.label) {
+          ctx.fillStyle = '#efd797';
+          ctx.font = '700 12px ui-monospace, SFMono-Regular, monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(w.label, w.x + w.w / 2, w.y + w.h / 2);
+        }
+        ctx.restore();
+      }
+    }
+
+    // Angled bumper rails
+    if (h.angWalls) {
+      for (const seg of h.angWalls) {
+        ctx.save();
+        ctx.lineCap = 'round';
+        ctx.strokeStyle = '#0f1f38';
+        ctx.lineWidth = seg.thick || 12;
+        ctx.beginPath();
+        ctx.moveTo(seg.x1, seg.y1);
+        ctx.lineTo(seg.x2, seg.y2);
+        ctx.stroke();
+        ctx.strokeStyle = '#c9a44c';
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+        ctx.restore();
+      }
+    }
+
+    // 9. Timed Red-Tape Gates
+    if (h.gates) {
+      for (const g of h.gates) {
+        // Slide track guide
+        ctx.save();
+        ctx.strokeStyle = 'rgba(242, 196, 202, 0.25)';
+        ctx.lineWidth = 2;
+        ctx.setLineDash([4, 4]);
+        ctx.beginPath();
+        ctx.moveTo(g.x + g.w / 2, g.y + g.h / 2);
+        ctx.lineTo(g.x + g.slideX + g.w / 2, g.y + g.slideY + g.h / 2);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        const rect = getGateRect(g, time);
+        roundRect(ctx, rect.x, rect.y, rect.w, rect.h, 4);
+        ctx.fillStyle = '#b93446';
+        ctx.fill();
+        ctx.save();
+        ctx.clip();
+        ctx.fillStyle = 'rgba(255, 224, 228, 0.45)';
+        for (let sx = -20; sx < rect.w + rect.h + 20; sx += 14) {
+          ctx.beginPath();
+          ctx.moveTo(rect.x + sx, rect.y);
+          ctx.lineTo(rect.x + sx + 6, rect.y);
+          ctx.lineTo(rect.x + sx - 4, rect.y + rect.h);
+          ctx.lineTo(rect.x + sx - 10, rect.y + rect.h);
+          ctx.closePath();
+          ctx.fill();
+        }
+        ctx.restore();
+        ctx.strokeStyle = '#f8cdd3';
+        ctx.lineWidth = 1.5;
+        roundRect(ctx, rect.x, rect.y, rect.w, rect.h, 4);
+        ctx.stroke();
+
+        if (g.label) {
+          ctx.fillStyle = '#fff5f6';
+          ctx.font = '800 9.5px ui-monospace, SFMono-Regular, monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(g.label, rect.x + rect.w / 2, rect.y + rect.h / 2 + 0.5);
+        }
+        ctx.restore();
+      }
+    }
+
+    // 10. Prior-Auth Barriers
+    if (h.paGates) {
+      for (const pa of h.paGates) {
+        const open = unlockedIds.has(pa.id);
+        ctx.save();
+        if (open) {
+          ctx.strokeStyle = 'rgba(114, 227, 184, 0.4)';
+          ctx.lineWidth = 1.5;
+          ctx.setLineDash([6, 6]);
+          roundRect(ctx, pa.x, pa.y, pa.w, pa.h, 4);
+          ctx.stroke();
+          ctx.setLineDash([]);
+          ctx.fillStyle = 'rgba(148, 240, 204, 0.72)';
+          ctx.font = '700 10.5px ui-monospace, SFMono-Regular, monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('CLEARED', pa.x + pa.w / 2, pa.y + pa.h / 2 + 0.5);
+        } else {
+          const pg = ctx.createLinearGradient(pa.x, pa.y, pa.x, pa.y + pa.h);
+          pg.addColorStop(0, '#eaa748');
+          pg.addColorStop(1, '#9f5e10');
+          roundRect(ctx, pa.x, pa.y, pa.w, pa.h, 4);
+          ctx.fillStyle = pg;
+          ctx.fill();
+          ctx.strokeStyle = '#ffdfb0';
+          ctx.lineWidth = 1.6;
+          ctx.stroke();
+          ctx.fillStyle = '#1b0e02';
+          ctx.font = '800 10.5px ui-monospace, SFMono-Regular, monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(pa.label || 'PA', pa.x + pa.w / 2, pa.y + pa.h / 2 + 0.5);
+        }
+        ctx.restore();
+      }
+    }
+
+    // 11. Moving Gatekeepers
+    if (h.gatekeepers) {
+      for (const gk of h.gatekeepers) {
+        ctx.save();
+        // Rail / orbit track
+        ctx.strokeStyle = 'rgba(224, 190, 104, 0.24)';
+        ctx.lineWidth = 1.5;
+        ctx.setLineDash([4, 4]);
+        if (gk.orbitR) {
+          ctx.beginPath();
+          ctx.arc(gk.orbitCx, gk.orbitCy, gk.orbitR, 0, Math.PI * 2);
+          ctx.stroke();
+        } else {
+          ctx.beginPath();
+          ctx.moveTo(gk.cx - gk.dx, gk.cy - gk.dy);
+          ctx.lineTo(gk.cx + gk.dx, gk.cy + gk.dy);
+          ctx.stroke();
+        }
+        ctx.setLineDash([]);
+
+        const pos = getKeeperPos(gk, time);
+        // Shadow
+        ctx.beginPath();
+        ctx.arc(pos.x, pos.y + 4, pos.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(4, 10, 18, 0.42)';
+        ctx.fill();
+        // Body
+        ctx.beginPath();
+        ctx.arc(pos.x, pos.y, pos.r, 0, Math.PI * 2);
+        const kg = ctx.createRadialGradient(pos.x - 4, pos.y - 4, 2, pos.x, pos.y, pos.r);
+        kg.addColorStop(0, '#dc5466');
+        kg.addColorStop(1, '#4b111c');
+        ctx.fillStyle = kg;
+        ctx.fill();
+        ctx.strokeStyle = '#e0be68';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.fillStyle = '#fff3d6';
+        ctx.font = '800 9.5px ui-monospace, SFMono-Regular, monospace';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(gk.label || '!', pos.x, pos.y + 0.5);
+        ctx.restore();
+      }
+    }
+
+    // 12. Ball trail
+    if (ball.trail.length > 1) {
+      for (let i = 0; i < ball.trail.length; i++) {
+        const pt = ball.trail[i];
+        const a = (i + 1) / ball.trail.length;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, BALL_R * 0.65 * a, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(246, 242, 232, ${a * 0.22})`;
+        ctx.fill();
+      }
+    }
+
+    // 13. Slingshot Aim Preview (with first bounce!)
+    if (drag.active && drag.power > 0.06 && ball.mode === 'idle') {
+      const len = 36 + drag.power * 165;
+      const pts = traceAimRay(drag.dx, drag.dy, len);
+      ctx.save();
+      // Power ring around ball
+      const pColor = drag.power > 0.8 ? '#f27885' : drag.power > 0.48 ? '#e0be68' : '#f6f2e8';
+      ctx.beginPath();
+      ctx.arc(ball.x, ball.y, BALL_R + 7, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * drag.power);
+      ctx.strokeStyle = pColor;
+      ctx.lineWidth = 3;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+
+      // Dotted ray
+      ctx.beginPath();
+      ctx.moveTo(pts[0].x, pts[0].y);
+      for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
+      ctx.strokeStyle = pColor;
+      ctx.lineWidth = 2.4;
+      ctx.setLineDash([5, 7]);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Aim reticle dot
+      const last = pts[pts.length - 1];
+      ctx.beginPath();
+      ctx.arc(last.x, last.y, 4, 0, Math.PI * 2);
+      ctx.fillStyle = pColor;
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // 14. Golf Ball (handles normal, sunk shrink, and pop-out airborne arc!)
+    if (ball.mode !== 'waiting_quiz') {
+      let scale = 1;
+      let alpha = 1;
+      let shadowOff = 3;
+      let bx = ball.x;
+      let by = ball.y;
+
+      if (ball.mode === 'sunk_anim') {
+        const t = Math.min(1, ball.sunkT / 0.45);
+        scale = 1 - t * 0.48;
+        alpha = 1 - t * 0.35;
+      } else if (ball.mode === 'locked_in') {
+        bx = cup.x;
+        by = cup.y;
+        scale = 0.72;
+      } else if (ball.mode === 'pop_out') {
+        scale = 1 + ball.z / 120;
+        shadowOff = 4 + ball.z * 0.3;
+      }
+
+      // Ground shadow
+      ctx.save();
+      ctx.beginPath();
+      ctx.ellipse(ball.x, ball.y + shadowOff, BALL_R * (ball.mode === 'pop_out' ? 0.95 : scale), BALL_R * 0.72 * scale, 0, 0, Math.PI * 2);
+      ctx.fillStyle = ball.mode === 'pop_out' ? 'rgba(3, 8, 16, 0.34)' : 'rgba(3, 8, 16, 0.45)';
+      ctx.fill();
+      ctx.restore();
+
+      // Ball body (offset upward by z during pop_out!)
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      const r = BALL_R * scale;
+      const vy = by - ball.z;
+      const bg = ctx.createRadialGradient(bx - r * 0.35, vy - r * 0.38, r * 0.1, bx, vy, r);
+      bg.addColorStop(0, '#ffffff');
+      bg.addColorStop(0.7, '#f2ede0');
+      bg.addColorStop(1, '#c3bba6');
+      ctx.beginPath();
+      ctx.arc(bx, vy, r, 0, Math.PI * 2);
+      ctx.fillStyle = bg;
+      ctx.fill();
+      ctx.strokeStyle = ball.mode === 'pop_out' ? '#e86875' : 'rgba(11, 24, 44, 0.35)';
+      ctx.lineWidth = ball.mode === 'pop_out' ? 2 : 1;
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    // 15. Mini Brass Flagstick (placed slightly beside cup when idle)
+    const flagWobble = Math.sin(time * 2.8) * 1.8;
+    ctx.save();
+    ctx.strokeStyle = '#efd797';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(cup.x, cup.y - 2);
+    ctx.lineTo(cup.x, cup.y - 34);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(cup.x, cup.y - 34);
+    ctx.lineTo(cup.x + 20, cup.y - 28 + flagWobble);
+    ctx.lineTo(cup.x, cup.y - 21);
+    ctx.closePath();
+    ctx.fillStyle = '#c9a44c';
+    ctx.fill();
+    ctx.fillStyle = '#0b182c';
+    ctx.font = '800 9.5px ui-monospace, SFMono-Regular, monospace';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(String(h.num), cup.x + 7.5, cup.y - 27.5 + flagWobble * 0.35);
+    ctx.restore();
+
+    // 16. Particles
+    for (const p of particles) {
+      ctx.save();
+      ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    ctx.restore(); // end green clip
+
+    // Corner gold rivets
+    const rivets = [
+      [11, 11], [W - 11, 11], [11, H - 11], [W - 11, H - 11]
+    ];
+    for (const [rx, ry] of rivets) {
+      ctx.beginPath();
+      ctx.arc(rx, ry, 3.2, 0, Math.PI * 2);
+      ctx.fillStyle = '#c9a44c';
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(rx - 0.8, ry - 0.8, 1.1, 0, Math.PI * 2);
+      ctx.fillStyle = '#fff3cf';
+      ctx.fill();
+    }
+
+    ctx.restore();
+  }
+
+  /* =========================================================================
+   * POINTER / TOUCH INPUT (SMOOTH ON PHONE & DESKTOP)
+   * ========================================================================= */
+  function canvasCoords(ev) {
+    const rect = canvas.getBoundingClientRect();
+    return {
+      x: (ev.clientX - rect.left) * (W / rect.width),
+      y: (ev.clientY - rect.top) * (H / rect.height)
+    };
+  }
+
+  canvas.addEventListener('pointerdown', (ev) => {
+    if (ball.mode !== 'idle') return;
+    if (document.querySelector('.overlay.open') || !el.titleScreen.classList.contains('hidden')) return;
+    ensureAudio();
+    canvas.setPointerCapture(ev.pointerId);
+    const p = canvasCoords(ev);
+    drag.active = true;
+    drag.startX = p.x;
+    drag.startY = p.y;
+    drag.curX = p.x;
+    drag.curY = p.y;
+    drag.power = 0;
+  });
+
+  canvas.addEventListener('pointermove', (ev) => {
+    if (!drag.active) return;
+    const p = canvasCoords(ev);
+    drag.curX = p.x;
+    drag.curY = p.y;
+    const rx = drag.startX - p.x;
+    const ry = drag.startY - p.y;
+    const dist = Math.hypot(rx, ry);
+    if (dist < 10) {
+      drag.power = 0;
+      return;
+    }
+    drag.dx = rx / dist;
+    drag.dy = ry / dist;
+    drag.power = Math.min(1, dist / MAX_DRAG);
+  });
+
+  function releaseDrag() {
+    if (!drag.active) return;
+    if (drag.power > 0.06 && ball.mode === 'idle') {
+      const sp = 110 + drag.power * (MAX_SPEED - 110);
+      ball.vx = drag.dx * sp;
+      ball.vy = drag.dy * sp;
+      ball.mode = 'rolling';
+      curStat().strokes += 1;
+      sfx.putt(drag.power);
+      updateHUD();
+      saveState();
+    }
+    drag.active = false;
+    drag.power = 0;
+  }
+
+  canvas.addEventListener('pointerup', releaseDrag);
+  canvas.addEventListener('pointercancel', releaseDrag);
+
+  /* =========================================================================
+   * QUIZ MECHANIC — THE HEART OF THE GAME
+   * ========================================================================= */
+  function shuffleIndices(n) {
+    const arr = Array.from({ length: n }, (_, i) => i);
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  function openQuizForHole() {
+    const h = curHole();
+    quizAnswered = false;
+    quizOrder = shuffleIndices(h.options.length);
+
+    el.quizKicker.textContent = `Hole ${h.num} · Ball in the Cup — Answer to Lock It In`;
+    el.quizHeading.textContent = h.name;
+    el.quizPrompt.textContent = h.question;
+    el.quizFeedbackWrap.innerHTML = '';
+    el.quizActions.innerHTML = '';
+    el.quizOptions.innerHTML = '';
+
+    quizOrder.forEach((origIdx, btnPos) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'quiz-option';
+      btn.dataset.orig = String(origIdx);
+      btn.innerHTML = `<span class="key-num">${btnPos + 1}</span><span>${h.options[origIdx]}</span>`;
+      btn.addEventListener('click', () => handleQuizAnswer(btn, origIdx));
+      el.quizOptions.appendChild(btn);
+    });
+
+    openModal('quizOverlay');
+  }
+
+  function handleQuizAnswer(btn, origIdx) {
+    if (quizAnswered) return;
+    quizAnswered = true;
+    const h = curHole();
+    const st = curStat();
+    const isCorrect = origIdx === h.correct;
+
+    st.attempts += 1;
+    if (st.firstTryRight === null) st.firstTryRight = isCorrect;
+
+    el.quizOptions.querySelectorAll('.quiz-option').forEach(b => { b.disabled = true; });
+
+    if (isCorrect) {
+      btn.classList.add('selected-correct');
+      st.completed = true;
+      ball.mode = 'locked_in';
+      sfx.correct();
+      flashCanvas('success');
+      spawnParticles(h.cup.x, h.cup.y, '#e0be68', 28, 175);
+      spawnParticles(h.cup.x, h.cup.y, '#5ce0ae', 16, 140);
+
+      el.quizFeedbackWrap.innerHTML = `
+        <div class="quiz-feedback correct">
+          <div class="feedback-status">✓ Right. The ball stays down.</div>
+          <div>${h.fact}</div>
+          <div class="source-box"><span class="src-tag">Source</span>${srcLinks(h)}</div>
+        </div>
+      `;
+
+      const nextBtn = document.createElement('button');
+      nextBtn.type = 'button';
+      nextBtn.className = 'btn btn-gold';
+      if (state.holeIdx < HOLES.length - 1) {
+        nextBtn.textContent = `Advance to Hole ${h.num + 1}: ${HOLES[state.holeIdx + 1].name} →`;
+        nextBtn.addEventListener('click', () => {
+          closeModal('quizOverlay');
+          loadHole(state.holeIdx + 1);
+        });
+      } else {
+        const left = 18 - totals().completed;
+        state.finished = left === 0;
+        nextBtn.textContent = left ? `Finish the ${left} hole${left > 1 ? 's' : ''} you skipped →` : 'See your final score →';
+        nextBtn.addEventListener('click', () => {
+          closeModal('quizOverlay');
+          if (left) { loadHole(state.stats.findIndex(x => !x.completed)); return; }
+          sfx.fanfare();
+          openFinalScreen();
+        });
+      }
+      el.quizActions.appendChild(nextBtn);
+      setTimeout(() => { nextBtn.focus({ preventScroll: true }); nextBtn.scrollIntoView({ block: 'nearest' }); }, 80);
+    } else {
+      // WRONG: Penalty stroke + ball pops out & launches back to tee!
+      btn.classList.add('selected-wrong');
+      st.penalties += 1;
+      st.strokes += 1; // penalty stroke added directly to score!
+      sfx.wrong();
+      flashCanvas('error');
+
+      el.quizFeedbackWrap.innerHTML = `
+        <div class="quiz-feedback wrong">
+          <div class="feedback-status">✕ Not this time. One penalty stroke, back to the tee.</div>
+          <div>${h.wrongHint}</div>
+          <div style="margin-top:6px;font-size:12px;color:var(--ivory-dim)">Sink it again for another try at the question.</div>
+        </div>
+      `;
+
+      const replayBtn = document.createElement('button');
+      replayBtn.type = 'button';
+      replayBtn.className = 'btn btn-crimson';
+      replayBtn.textContent = 'Back to the tee ↺';
+      replayBtn.addEventListener('click', () => {
+        closeModal('quizOverlay');
+        unlockedIds.clear();
+        ball.popStartX = h.cup.x;
+        ball.popStartY = h.cup.y;
+        ball.x = h.cup.x;
+        ball.y = h.cup.y;
+        ball.z = 0;
+        ball.popT = 0;
+        ball.mode = 'pop_out';
+        ball.trail = [];
+        sfx.popOut();
+        spawnParticles(h.cup.x, h.cup.y, '#e86875', 18, 150);
+        updateHUD();
+        saveState();
+      });
+      el.quizActions.appendChild(replayBtn);
+      setTimeout(() => { replayBtn.focus({ preventScroll: true }); replayBtn.scrollIntoView({ block: 'nearest' }); }, 80);
+    }
+
+    updateHUD();
+    saveState();
+  }
+
+  /* =========================================================================
+   * SCORECARD, SHARE SCORE, AND FINAL WEBINAR SCREEN
+   * ========================================================================= */
+  function formatVsPar(diff) {
+    if (diff === 0) return 'E';
+    return diff > 0 ? `+${diff}` : String(diff);
+  }
+
+  function renderScorecard() {
+    const t = totals();
+    const diff = t.completed > 0 ? t.strokes - t.parPlayed : 0;
+    const acc = t.completed > 0 ? Math.round((t.firstTry / HOLES.filter((_, i) => state.stats[i].firstTryRight !== null).length || 0) * 100) : 0;
+
+    el.scSummary.innerHTML = `
+      <div class="summary-tile"><span class="k">Total Shots</span><span class="v gold">${t.strokes}</span></div>
+      <div class="summary-tile"><span class="k">Course Par</span><span class="v">${TOTAL_PAR}</span></div>
+      <div class="summary-tile"><span class="k">Penalties</span><span class="v crimson">${t.penalties}</span></div>
+      <div class="summary-tile"><span class="k">Cleared</span><span class="v">${t.completed}/18</span></div>
+    `;
+
+    el.scBody.innerHTML = '';
+    const addRow = (i) => {
+      const h = HOLES[i];
+      const s = state.stats[i];
+      const tr = document.createElement('tr');
+      tr.className = 'hole-row';
+      const statusCls = s.completed ? 'done' : (i === state.holeIdx ? 'active' : 'open');
+      const statusTxt = s.completed ? '✓ Cleared' : (i === state.holeIdx ? 'Playing' : 'Jump');
+      tr.innerHTML = `
+        <td><strong style="color:var(--ivory)">${h.num}. ${h.name}</strong></td>
+        <td style="color:var(--muted)">${holeObstacleTag(h)}</td>
+        <td class="num">${h.par}</td>
+        <td class="num">${s.strokes || '—'}</td>
+        <td class="num" style="color:${s.penalties ? '#f07d88' : 'var(--muted)'}">${s.penalties || '—'}</td>
+        <td><span class="status-pill ${statusCls}">${statusTxt}</span></td>
+      `;
+      tr.addEventListener('click', () => {
+        closeModal('scorecardOverlay');
+        hideTitle();
+        state.started = true;
+        loadHole(i);
+      });
+      el.scBody.appendChild(tr);
+    };
+
+    const sepF = document.createElement('tr');
+    sepF.className = 'nine-sep';
+    sepF.innerHTML = `<td colspan="2">FRONT 9 · THE CARE GAUNTLET</td><td class="num">${FRONT_PAR}</td><td class="num">${state.stats.slice(0,9).reduce((a,b)=>a+b.strokes,0)}</td><td class="num">${state.stats.slice(0,9).reduce((a,b)=>a+b.penalties,0)}</td><td></td>`;
+    el.scBody.appendChild(sepF);
+    for (let i = 0; i < 9; i++) addRow(i);
+
+    const sepB = document.createElement('tr');
+    sepB.className = 'nine-sep';
+    sepB.innerHTML = `<td colspan="2">BACK 9 · MONEY & THE LEDGER</td><td class="num">${BACK_PAR}</td><td class="num">${state.stats.slice(9).reduce((a,b)=>a+b.strokes,0)}</td><td class="num">${state.stats.slice(9).reduce((a,b)=>a+b.penalties,0)}</td><td></td>`;
+    el.scBody.appendChild(sepB);
+    for (let i = 9; i < 18; i++) addRow(i);
+
+    if (t.completed > 0) {
+      el.scSummary.title = `Vs par on cleared holes: ${formatVsPar(diff)} | First-try accuracy: ${acc}%`;
+    }
+  }
+
+  function holeObstacleTag(h) {
+    const tags = [];
+    if (h.gates && h.gates.length) tags.push('Red Tape');
+    if (h.paGates && h.paGates.length) tags.push('Prior Auth');
+    if (h.sands && h.sands.length) tags.push('Sponsor Sand');
+    if (h.gatekeepers && h.gatekeepers.length) tags.push('Gatekeeper');
+    if (h.boosts && h.boosts.length) tags.push('Express');
+    return tags.slice(0, 2).join(' · ') || 'Fairway';
+  }
+
+  function buildShareText() {
+    const t = totals();
+    const diff = t.completed > 0 ? t.strokes - t.parPlayed : 0;
+    const grid = HOLES.map((h, i) => {
+      const s = state.stats[i];
+      if (!s.completed) return '⬜';
+      if (s.penalties === 0 && s.strokes <= h.par) return '🟨'; // Gold: clean par/birdie
+      if (s.penalties === 0) return '🟩'; // Green: first-try answer
+      return '🟥'; // Red: penalty stroke
+    });
+    const row1 = grid.slice(0, 9).join('');
+    const row2 = grid.slice(9, 18).join('');
+    return [
+      `18 Holes Through the System · Cold Ischemia Foundation`,
+      `Score: ${t.strokes} (${formatVsPar(diff)} vs Par ${TOTAL_PAR}) · Penalties: ${t.penalties}`,
+      `First-try facts: ${t.firstTry}/18 · Cleared: ${t.completed}/18`,
+      row1,
+      row2,
+      `Play the course: ${CFG.gameUrl}`
+    ].join('\n');
+  }
+
+  async function shareScore() {
+    const text = buildShareText();
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: '18 Holes Through the System', text });
+        showToast('Shared scorecard!');
+        return;
+      } catch (_) {}
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast('Scorecard copied to clipboard!');
+    } catch (_) {
+      showToast('Press Ctrl+C to copy your score.');
+    }
+  }
+
+  function openFinalScreen() {
+    const t = totals();
+    const diff = t.strokes - TOTAL_PAR;
+    let rank = 'System Auditor';
+    let blurb = 'You navigated every bottleneck, bunker, and barrier in U.S. kidney care and reached the public ledger.';
+    if (t.penalties <= 2 && diff <= 4) {
+      rank = 'Open-Ledger Champion';
+      blurb = 'Extraordinary round. You read the system cleanly, avoided unnecessary penalties, and locked in almost every fact on the first putt.';
+    } else if (t.penalties <= 5) {
+      rank = 'Cold-Chain Navigator';
+      blurb = 'Strong finish through all 18 holes. You stayed focused past red tape, prior auth, and the 36-month cliff.';
+    } else {
+      rank = 'Relentless Advocate';
+      blurb = 'A tough course—just like the real system. Every wrong turn sent you back to the tee, and you still finished all 18 holes.';
+    }
+
+    el.finalRank.textContent = rank;
+    el.finalBlurb.textContent = blurb;
+    el.finalStats.innerHTML = `
+      <div class="summary-tile"><span class="k">Final Score</span><span class="v gold">${t.strokes}</span></div>
+      <div class="summary-tile"><span class="k">Vs Par (${TOTAL_PAR})</span><span class="v">${formatVsPar(diff)}</span></div>
+      <div class="summary-tile"><span class="k">Penalties</span><span class="v crimson">${t.penalties}</span></div>
+      <div class="summary-tile"><span class="k">1st-Try Quiz</span><span class="v">${t.firstTry}/18</span></div>
+    `;
+    el.sharePreview.textContent = buildShareText();
+    openModal('finalOverlay');
+
+    if (isEmbed && window.parent !== window) {
+      try {
+        window.parent.postMessage({
+          type: 'cif-golf-complete',
+          score: t.strokes,
+          par: TOTAL_PAR,
+          penalties: t.penalties,
+          firstTry: t.firstTry
+        }, '*');
+      } catch (_) {}
+    }
+  }
+
+  /* =========================================================================
+   * EVENT WIRING
+   * ========================================================================= */
+  el.btnStartGame.addEventListener('click', () => {
+    ensureAudio();
+    state.started = true;
+    state.finished = false;
+    state.stats = freshHoleStats();
+    hideTitle();
+    loadHole(0);
+    canvas.focus({ preventScroll: true });
+    showBanner('Hole 1 · The Waiting List', 'unlock', 1500);
+  });
+
+  el.btnResumeGame.addEventListener('click', () => {
+    ensureAudio();
+    hideTitle();
+    if (totals().completed === 18) openFinalScreen();
+    else loadHole(state.holeIdx);
+  });
+
+  el.btnTitleScorecard.addEventListener('click', () => {
+    renderScorecard();
+    openModal('scorecardOverlay');
+  });
+
+  el.btnTitleLegend.addEventListener('click', () => openModal('legendOverlay'));
+  el.btnOpenEmbed.addEventListener('click', () => openModal('embedOverlay'));
+  el.btnFinalEmbed.addEventListener('click', () => openModal('embedOverlay'));
+
+  el.btnHome.addEventListener('click', () => {
+    showTitle();
+  });
+
+  el.btnResetBall.addEventListener('click', () => {
+    if (ball.mode === 'waiting_quiz') return;
+    loadHole(state.holeIdx, true);
+    showToast('Ball reset to tee.');
+  });
+
+  el.railReset.addEventListener('click', () => {
+    if (ball.mode === 'waiting_quiz') return;
+    loadHole(state.holeIdx, true);
+    showToast('Ball reset to tee.');
+  });
+
+  el.railPrev.addEventListener('click', () => { if (state.holeIdx > 0) loadHole(state.holeIdx - 1); });
+  el.railNext.addEventListener('click', () => { if (state.holeIdx < HOLES.length - 1) loadHole(state.holeIdx + 1); });
+
+  el.btnScorecard.addEventListener('click', () => { renderScorecard(); openModal('scorecardOverlay'); });
+  el.railScorecard.addEventListener('click', () => { renderScorecard(); openModal('scorecardOverlay'); });
+  el.btnViewFullCard.addEventListener('click', () => {
+    closeModal('finalOverlay');
+    renderScorecard();
+    openModal('scorecardOverlay');
+  });
+
+  el.btnLegend.addEventListener('click', () => openModal('legendOverlay'));
+
+  el.btnMute.addEventListener('click', () => {
+    muted = !muted;
+    el.iconSoundOn.style.display = muted ? 'none' : '';
+    el.iconSoundOff.style.display = muted ? '' : 'none';
+    showToast(muted ? 'Sound muted' : 'Sound on');
+  });
+
+  el.btnResetAll.addEventListener('click', () => {
+    state.stats = freshHoleStats();
+    state.finished = false;
+    state.holeIdx = 0;
+    loadHole(0);
+    renderScorecard();
+    showToast('Round reset — ready on Hole 1.');
+  });
+
+  el.btnPlayAgain.addEventListener('click', () => {
+    closeModal('finalOverlay');
+    state.stats = freshHoleStats();
+    state.finished = false;
+    loadHole(0);
+    showBanner('New Round · Hole 1', 'unlock', 1500);
+  });
+
+  el.btnShareFromCard.addEventListener('click', shareScore);
+  el.btnShareFinal.addEventListener('click', shareScore);
+  el.btnShareQuick.addEventListener('click', shareScore);
+
+  el.btnCopyEmbed.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(el.embedSnippet.value);
+      showToast('Embed snippet copied!');
+    } catch (_) {
+      el.embedSnippet.select();
+      document.execCommand('copy');
+      showToast('Embed snippet copied!');
+    }
+  });
+
+  document.querySelectorAll('[data-close]').forEach(btn => {
+    btn.addEventListener('click', () => closeModal(btn.dataset.close));
+  });
+
+  document.querySelectorAll('.overlay').forEach(ov => {
+    ov.addEventListener('click', (ev) => {
+      if (ev.target === ov && ov.id !== 'quizOverlay') closeModal(ov.id);
+    });
+  });
+
+  // Keyboard play: left/right aim, up/down power, Space or Enter putts (while the green has focus)
+  let aimA = -Math.PI / 2, aimP = 0.5;
+  canvas.addEventListener('keydown', (ev) => {
+    const k = ev.key;
+    if (!['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', ' ', 'Enter'].includes(k)) return;
+    ev.preventDefault();
+    if (ball.mode !== 'idle') return;
+    if (k === ' ' || k === 'Enter') { if (drag.active) { ensureAudio(); releaseDrag(); } return; }
+    const st = ev.shiftKey ? 0.01 : 0.04;
+    if (k === 'ArrowLeft') aimA -= st; if (k === 'ArrowRight') aimA += st;
+    if (k === 'ArrowUp') aimP = Math.min(1, aimP + 0.03); if (k === 'ArrowDown') aimP = Math.max(0.1, aimP - 0.03);
+    drag.active = true; drag.dx = Math.cos(aimA); drag.dy = Math.sin(aimA); drag.power = aimP;
+  });
+  window.addEventListener('keydown', (ev) => {
+    if (ev.key !== 'Tab') return;
+    const box = document.querySelector('.overlay.open') || (el.titleScreen.classList.contains('hidden') ? null : el.titleScreen);
+    if (!box) return;
+    const f = [...box.querySelectorAll('button, a[href], textarea')].filter(n => !n.disabled && n.offsetParent !== null);
+    if (!f.length) return;
+    if (!box.contains(document.activeElement)) { ev.preventDefault(); f[0].focus(); }
+    else if (ev.shiftKey && document.activeElement === f[0]) { ev.preventDefault(); f[f.length - 1].focus(); }
+    else if (!ev.shiftKey && document.activeElement === f[f.length - 1]) { ev.preventDefault(); f[0].focus(); }
+  });
+
+  // Keyboard shortcuts
+  window.addEventListener('keydown', (ev) => {
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (el.quizOverlay.classList.contains('open') && !quizAnswered) {
+      const idx = parseInt(ev.key, 10) - 1;
+      if (idx >= 0 && idx < 4) {
+        const btns = el.quizOptions.querySelectorAll('.quiz-option');
+        if (btns[idx]) btns[idx].click();
+      }
+      return;
+    }
+    if (ev.key === 'r' || ev.key === 'R') {
+      if (el.titleScreen.classList.contains('hidden') && !document.querySelector('.overlay.open')) {
+        loadHole(state.holeIdx, true);
+      }
+    } else if (ev.key === 'm' || ev.key === 'M') {
+      el.btnMute.click();
+    } else if (ev.key === 's' || ev.key === 'S') {
+      if (el.titleScreen.classList.contains('hidden')) {
+        renderScorecard();
+        openModal('scorecardOverlay');
+      }
+    } else if (ev.key === 'Escape') {
+      const openOv = document.querySelector('.overlay.open');
+      if (openOv && openOv.id !== 'quizOverlay') closeModal(openOv.id);
+    }
+  });
+
+  /* =========================================================================
+   * MAIN ANIMATION LOOP
+   * ========================================================================= */
+  function loop(ts) {
+    if (!lastTs) lastTs = ts;
+    const dt = Math.min(0.025, (ts - lastTs) / 1000);
+    lastTs = ts;
+    stepPhysics(dt);
+    render();
+    requestAnimationFrame(loop);
+  }
+
+  // Boot!
+  loadHole(state.holeIdx);
+  updateHUD();
+  showTitle();
+  postEmbedHeight();
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

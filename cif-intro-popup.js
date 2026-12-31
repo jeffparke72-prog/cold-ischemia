@@ -185,9 +185,12 @@
     if (hasAudio) tryAutoSound();
     remember();
   }
+  /* tells cif-golf.js that the introduction is out of the way */
+  function announce() { window.cifIntroClosed = true; document.dispatchEvent(new Event('cif-intro-closed')); }
   function close() {
     if (state !== 'open') return;
     state = 'pill';
+    setTimeout(announce, 400);
     soundStop();
     dlg.classList.remove('on');
     document.documentElement.style.overflow = '';
@@ -198,6 +201,7 @@
   }
   function showPillOnly() {
     state = 'pill';
+    if (window.cifOpening) window.cifOpening.onDone(announce); else announce();
     pill.hidden = false;
     requestAnimationFrame(function () { pill.classList.add('on'); });
   }

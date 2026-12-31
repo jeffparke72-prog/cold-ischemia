@@ -27,6 +27,7 @@ GROUPS = [
         ("watch-list.html", "The Watch List"),
     ]),
     ("Learn", [
+        ("18-holes/", "18 Holes · Play the Game"),
         ("academy.html", "The Advocate's Academy"),
         ("webinar.html", "The Cold Window · Free Webinar"),
         ("app/", "CIF Navigator · Free App"),
@@ -85,7 +86,7 @@ def render(page, tail, nav_id=False):
         '<button type="button" class="cn-burger" aria-label="Open menu" aria-expanded="false" aria-controls="cn-menu">'
         '<span></span><span></span><span></span></button>'
         '<div class="cn-menu" id="cn-menu"><div class="cn-m">%s</div>'
-        '<div class="cn-r"><a href="%s" class="cn-t cn-wk"%s>%s</a><a href="%s" class="cn-t cn-s"%s>%s</a><a href="%s" class="cn-t"%s>%s</a></div></div>'
+        '<div class="cn-r"><a href="18-holes/" class="cn-t cn-play">Play 18</a><a href="%s" class="cn-t cn-wk"%s>%s</a><a href="%s" class="cn-t cn-s"%s>%s</a><a href="%s" class="cn-t"%s>%s</a></div></div>'
         '</nav><script src="cif-nav.js" defer></script><script src="cif-week.js" defer></script><script src="cif-help.js" defer></script><!--/CIFNAV-->'
     ) % (FEED, tail, ' id="nav"' if nav_id else '', ''.join(groups),
          WEEK[0], ' aria-current="page"' if page == WEEK[0] else '', WEEK[1],

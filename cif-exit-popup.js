@@ -451,6 +451,8 @@
     if (window.cifOpening && !window.cifOpening.done) return;   /* never over the opening statement */
     var intro = document.querySelector('.cifp');
     if (intro && !intro.hidden) return;              /* never over the introduction pop-up */
+    var golf = document.querySelector('.cifg');
+    if (golf && !golf.hidden) return;                /* never over the 18-hole invitation */
     shown = true; pendingHref = href || null;
     try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
     lastFocus = document.activeElement;
@@ -532,6 +534,7 @@
       if (/(^|\.)payhip\.com$/i.test(u.hostname)) return;     /* heading to the library already */
       var intro = document.querySelector('.cifp');
       if (intro && !intro.hidden) return;
+      if (/\/18-holes\//.test(u.pathname)) return;             /* heading to the game */
       e.preventDefault();
       open(a.href);
     }, true);
