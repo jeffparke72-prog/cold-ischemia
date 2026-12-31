@@ -1321,7 +1321,7 @@
     .title-lead { font-size: 16.5px; margin-bottom: 18px; }
     .title-h1 { font-size: clamp(40px, 13.2vw, 84px); }
   }
-  body.title-open { overflow: hidden; }
+  html:has(body.title-open), body.title-open { overflow: hidden; }
 
   .yb { max-width: 1120px; margin: 26px auto 0; padding: 0 12px 60px; }
   .yb-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 18px; }
