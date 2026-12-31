@@ -14,4 +14,4 @@ A book that asks for action owes its readers an account of how far its facts can
 
 **Where the evidence runs out.** I have tried to say so each time. Some figures are old, such as the emergency-only dialysis studies from 2018. Some come from small studies, such as the mentoring trials and the intensive-dialysis pregnancy cohorts. Some come from manufacturers or advocacy groups. A claim in this book is only as strong as its Source Note.
 
-**An interest to declare.** The author founded the Cold Ischemia Foundation, which publishes information on kidney preservation technologies, including some mentioned in Chapter 10. The Foundation accepts no donations, grants or sponsorships. I mention the connection so that you can weigh that chapter accordingly.
+**An interest to declare.** The author founded the Cold Ischemia Foundation, which publishes information on kidney preservation technologies, including some mentioned in Chapter 10. The Foundation accepts donations only from individual people, never from organizations, and it accepts no grants or sponsorships. I mention the connection so that you can weigh that chapter accordingly.

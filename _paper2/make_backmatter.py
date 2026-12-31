@@ -246,7 +246,7 @@ Entries marked † have bibliographic details that are partly confirmed and shou
 
 # About the Author
 
-Jeff Parke is the founder of the Cold Ischemia Foundation, an independent advocacy organization based in Ellenton, Florida, for patients, living donors, and care partners in the kidney and transplant communities. The Foundation accepts no donations, grants, or sponsorships and charges posted fees only for services that individuals request. The author has spent the better part of two decades inside the transplant system, in more than one role, and writes from the conviction that the people in these rooms deserve to be counted.
+Jeff Parke is the founder of the Cold Ischemia Foundation, an independent advocacy organization based in Ellenton, Florida, for patients, living donors, and care partners in the kidney and transplant communities. The Foundation accepts donations only from individual people, never from organizations. It accepts no grants or sponsorships, and it charges posted fees only for services that individuals request. The author has spent the better part of two decades inside the transplant system, in more than one role, and writes from the conviction that the people in these rooms deserve to be counted.
 """
     open(SPL+'/zz-appendices.md','w').write(app)
     print('renumbered',len(mapping),'source notes; backmatter written')

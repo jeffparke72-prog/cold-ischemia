@@ -32,7 +32,7 @@ Medical > Nephrology; Health, Fitness & Dieting > Health Care Delivery; Politics
 ## Statements that are Jeff's to confirm before publishing
 - Disclosure (Author's Note): "The author reports no financial interest in that company or in any other organization discussed in this book."
 - About the Author: "has spent the better part of two decades inside the transplant system, in more than one role."
-- The Foundation's description: no donations, grants or sponsorships; posted fees for requested services.
+- The Foundation's description: donations only from individual people, never from organizations; no grants or sponsorships; posted fees for requested services.
 
 ## Verification still owed (the manuscript is honest about each)
 The research tools available while writing returned search-result summaries, not the full text of journals or agency pages. Every claim is therefore tied to a graded entry (Appendix A), and sources marked † need author lists, titles, or volume details completed from the originals. Before the first edition goes live:

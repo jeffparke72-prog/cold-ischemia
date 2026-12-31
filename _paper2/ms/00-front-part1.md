@@ -51,7 +51,7 @@ A few plain words about how this book was made, because a book that asks you to 
 
 **The date.** This was written in October 2026. I have leaned on developments from the preceding six months wherever they exist, and I say so when the newest figure is older. A few landmark studies appear as background and are labeled as such.
 
-**Disclosure.** The Cold Ischemia Foundation accepts no donations, grants, or sponsorships, and charges posted fees only for services that individuals request. The Foundation publishes educational material about oxygen-carrier technology, including the work of a company called BHOC Therapeutics. The author reports no financial interest in that company or in any other organization discussed here. The Foundation's own position is that the technology is a research concept whose benefits are unproven, and this book repeats that position without softening it.
+**Disclosure.** The Cold Ischemia Foundation accepts donations only from individual people, never from organizations. It accepts no grants or sponsorships, and it charges posted fees only for services that individuals request. The Foundation publishes educational material about oxygen-carrier technology, including the work of a company called BHOC Therapeutics. The author reports no financial interest in that company or in any other organization discussed here. The Foundation's own position is that the technology is a research concept whose benefits are unproven, and this book repeats that position without softening it.
 
 **Not medical or legal advice.** This book describes systems and people. It is not clinical guidance. In a medical emergency, call 911. If you or someone you love is in emotional crisis, call or text 988.
 
