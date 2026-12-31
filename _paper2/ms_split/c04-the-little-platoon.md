@@ -20,7 +20,7 @@ In an early pilot, 15 candidates with no prospective donor went through the prog
 
 What moves me is not the statistic but the design. The program did not hire a bigger institution. It trained a friend. It recognized that the strongest asset a patient has is the web of people who already love her, and that the web needs words, permission, and a little coaching to become useful.
 
-A faith-based organization in Israel has taken the same insight a step further. Matnat Chaim, a nonprofit that arranges mostly altruistic donations between strangers, facilitated 494 living kidney donations from its founding in 2009 through the end of 2017, according to a retrospective review (Emergence of an Israel faith-based community organization facilitating live donor kidney transplantation, 2018†). A retrospective count shows scale and not cause, and nobody should read it as proof that a congregation can replace a hospital. It does suggest that a community with a shared moral language can do something a bureaucracy cannot, which is to make generosity feel ordinary.
+A faith-based organization in Israel has taken the same insight a step further. Matnat Chaim, a nonprofit that arranges mostly altruistic donations between strangers, facilitated 494 living kidney donations from its founding in 2009 through the end of 2017, according to a retrospective review (Wasser et al., 2018). A retrospective count shows scale and not cause, and nobody should read it as proof that a congregation can replace a hospital. It does suggest that a community with a shared moral language can do something a bureaucracy cannot, which is to make generosity feel ordinary.
 
 ## An institution built like a platoon
 

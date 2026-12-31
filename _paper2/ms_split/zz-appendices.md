@@ -4,17 +4,17 @@ Sources cited in the text as "Source Notes S" and a number are described here, w
 
 | Note | Grade | What it supports and where it was found | Still to confirm |
 |---|---|---|---|
-| S1 | A† | Online survey of 359 in-center hemodialysis patients (Kidney Medicine, 2020): median recovery 3 h; 40% at least 4 h; washed-out 62%, cramps 44%, low-BP symptoms 42%. | Title, authors, volume |
+| S1 | A | Online survey of 359 in-center hemodialysis patients (Kidney Medicine, 2020): median recovery 3 h; 40% at least 4 h; washed-out 62%, cramps 44%, low-BP symptoms 42%. Alvarez et al. (2020), Kidney Medicine, 2(2), 125–130, doi 10.1016/j.xkme.2019.10.010. | None |
 | S2 | B | Review statement that typical post-dialysis recovery is 2 to 4 hours and about a quarter report more than 6 hours; French cohort of 536 patients (15% over 12 hours; sodium drop and lower frequency associated with longer recovery). | Primary papers |
-| S3 | B† | Cooler dialysate studies: 2024 Pakistani quasi-experimental study (92 patients, 36 vs 37 degrees); older crossover study (50 patients, 35 vs 37 degrees, 76% more energetic); registered Iranian and Turkish trials without published results. | Primary papers |
+| S3 | B† | Cooler dialysate studies: 2024 Pakistani quasi-experimental study (92 patients, 36 vs 37 degrees); older crossover study (50 patients, 35 vs 37 degrees, 76% more energetic); registered Iranian and Turkish trials without published results. The crossover study is Azar (2009), Saudi Journal of Kidney Diseases and Transplantation, 20(4), 596–603. | Primary paper for the 2024 study; trial records |
 | S4 | B | Trade report of a prescription-change study: median recovery fell from 210 to 60 minutes at six months and 105 at twelve. | Primary paper |
-| S5 | A† | FHN Daily Trial (245 patients): left-ventricular mass reduced by 13.1 g (95% CI 5.0 to 21.3); nocturnal trial not significant but better phosphate and blood pressure control. | NEJM papers |
-| S6 | A† | Danish registry study (2005 to 2019) of employment before and after dialysis or transplantation: 11% vs 61% at dialysis start; 20% vs 67% after transplant. | Title, authors |
-| S7 | B† | Meta-analysis of employment in dialysis and transplant patients (26.3%; 36.9% before and 38.2% after transplant); US cohort of dialysis starters 1996 to 2013 (23 to 24%). | Primary papers |
-| S8 | B† | 2025 cross-sectional study of 94 transplant recipients in Poland: 66% resumed work; 41.9% within six months. | Title, authors |
+| S5 | A | FHN Daily Trial (245 patients): left-ventricular mass reduced by 13.1 g (95% CI 5.0 to 21.3); nocturnal trial not significant but better phosphate and blood pressure control. FHN Trial Group (2010), New England Journal of Medicine, 363(24), 2287–2300, doi 10.1056/NEJMoa1001593; nocturnal trial, Rocco et al. (2011), Kidney International, 80(10), 1080–1091, doi 10.1038/ki.2011.213. | None |
+| S6 | A | Danish registry study (2005 to 2019) of employment before and after dialysis or transplantation: 11% vs 61% at dialysis start; 20% vs 67% after transplant. Carlsen et al. (2025), BMC Nephrology, 26(1), Article 48, doi 10.1186/s12882-025-03969-9. | None |
+| S7 | B | Meta-analysis of employment in dialysis and transplant patients (26.3%; 36.9% before and 38.2% after transplant); US cohort of dialysis starters 1996 to 2013 (23 to 24%). Kirkeskov et al. (2021), BMC Nephrology, 22(1), Article 348, doi 10.1186/s12882-021-02552-2; Erickson et al. (2018), Clinical Journal of the American Society of Nephrology, 13(2), 265–273, doi 10.2215/CJN.06470617. | None |
+| S8 | B | 2025 cross-sectional study of 94 transplant recipients in Poland: 66% resumed work; 41.9% within six months. Piątak et al. (2025), Journal of Clinical Medicine, 14(23), Article 8549, doi 10.3390/jcm14238549. | None |
 | S9 | B† | Small cross-sectional studies of caregivers of hemodialysis patients from several countries (e.g., Indonesia 2022, Greece, India 2025): hours of care linked to depression and strain. | Pick one or two primary papers to cite |
 | S10 | B | Live Donor Champion program (Johns Hopkins): pilot of 15 vs 15 matched candidates; 163-candidate follow-up with 81 referrals and 5.5-fold odds; conference abstracts and registry entry NCT03435510; no randomized trial found. | Published paper(s) |
-| S11 | A† | CKDopps analysis (Kidney Medicine, 2023): 1,018 people with CKD, 7% planning conservative management; 18% of 407 surveyed had discussed forgoing dialysis; no provider had a dedicated clinic or protocol. | Title, authors |
+| S11 | A | CKDopps analysis (Kidney Medicine, 2023): 1,018 people with CKD, 7% planning conservative management; 18% of 407 surveyed had discussed forgoing dialysis; no provider had a dedicated clinic or protocol. Scherer et al. (2023), Kidney Medicine, 5(11), Article 100726, doi 10.1016/j.xkme.2023.100726. | None |
 | S12 | B† | Qualitative study of 20 Veterans Affairs nephrologists on conservative management. | Title, authors |
 | S13 | B† | Editorial and observational literature on conservative management in adults 75 and older (survival and quality of life, hospitalization, willingness to trade life expectancy). | Primary papers |
 | S14 | B† | Reviews reporting dialysis withdrawal as a cause of death in 20 to 30% of patients in Western countries. | Primary reviews |
@@ -28,15 +28,15 @@ Sources cited in the text as "Source Notes S" and a number are described here, w
 | S22 | A/B | Emory patient-navigation randomized trial (401 patients; 32% vs 26% waitlisted; 126 days longer to waitlisting) and RaDIANT dialysis-facility trial (more than 9,000 patients, 134 facilities, Georgia; improved referral, narrowed racial disparity). | Journal papers |
 | S23 | B | Peer mentoring: transplant-candidate program (no difference in time to listing or quality of life); 200-patient hemodialysis trial (JASN, April 2025; incidence rate ratio 0.60 vs 0.85, overall not significant); registered feasibility studies. | Journal papers |
 | S24 | A† | Registry-based study of home dialysis uptake among incident patients (6.8% in 2010 to 13.3% in 2020). | Title, authors |
-| S25 | A† | JCI Insight report of the wearable artificial kidney trial (NCT02280005), stopped after the seventh participant for device problems. | Title, authors |
+| S25 | A | JCI Insight report of the wearable artificial kidney trial (NCT02280005), stopped after the seventh participant for device problems. Gura et al. (2016), JCI Insight, 1(8), e86397, doi 10.1172/jci.insight.86397. | None |
 | S26 | C | A 2026-dated university web page describing the Kidney Project as in animal testing with human trials expected 2026 or 2027; not verified. | Project website or trial registry |
 | S27 | B | National Kidney Foundation letter (October 2023): about 170 dialysis facilities closed in a year; median one-way travel increase of 6.6 miles in small-town and rural areas, from older data. | Original letter and cited study |
 | S28 | A† | Registry-based study of dialysis facility closures in remote areas, 2001 to 2015: more hospitalizations, missed treatments, marginal mortality increase. | Title, authors |
 | S29 | B | Trade-press report of the 2025 nephrology fellowship match (about 73% fill). | Original match data |
 | S30 | B† | USRDS-based analysis of rural patients with kidney failure (about 240,000); tele-nephrology case report from a rural critical-access hospital (more than 100 patients in 12 months). | Primary papers |
-| S31 | B† | Disaster literature: 2019 systematic review (Americas); Hurricane Katrina survey (16.8% missed 3 or more sessions; 23% hospitalized); Hurricane Maria mortality study. | Primary papers |
-| S32 | A† | Cervantes et al., JAMA Internal Medicine (2018): 211 undocumented patients; emergency-only vs standard dialysis. | Confirm authors and article |
-| S33 | A† | Nguyen et al., JAMA Internal Medicine (2018): 181 adults; scheduled vs emergency-only dialysis (one-year mortality 3% vs 17%; $5,768 less per month). | Confirm authors and article |
+| S31 | B† | Disaster literature: 2019 systematic review (Americas); Hurricane Katrina survey (16.8% missed 3 or more sessions; 23% hospitalized); Hurricane Maria mortality study. The Katrina survey is Anderson et al. (2009), Kidney International, 75(11), 1202–1208, doi 10.1038/ki.2009.5. | Primary papers for the review and Hurricane Maria; Katrina hospitalization figure |
+| S32 | A | Cervantes et al., JAMA Internal Medicine (2018): 211 undocumented patients; emergency-only vs standard dialysis. Cervantes et al. (2018), JAMA Internal Medicine, 178(2), 188–195, doi 10.1001/jamainternmed.2017.7039. | None |
+| S33 | A | Nguyen et al., JAMA Internal Medicine (2019): 181 adults; scheduled vs emergency-only dialysis (one-year mortality 3% vs 17%; $5,768 less per month). Nguyen et al. (2019), JAMA Internal Medicine, 179(2), 175–183, doi 10.1001/jamainternmed.2018.5866. | None |
 | S34 | B | Published account of Colorado’s 2019 change to emergency Medicaid for kidney failure (per-patient monthly spending about $20,000 before, $5,574 after); totals not reconciled. | Primary state data |
 | S35 | B | National Kidney Registry reports of chain no. 124 (2008): 30 transplants, 17 hospitals, 11 states, four months. | Original report |
 | S36 | B/C | University of Alabama at Birmingham announcements of its long kidney chain (74 donors and 74 recipients; later 100 or more recipients); current total not confirmed. | Current UAB figure |
@@ -49,13 +49,13 @@ Sources cited in the text as "Source Notes S" and a number are described here, w
 | S43 | B†/C | Fifteen-country European inventory of donor-family aftercare; analysis of 1,613 donor-family and recipient letters (conference abstract); Southern California aftercare department abstract. | Primary papers |
 | S44 | B | Department of Health and Human Services summary (July 2025): concerns in 103 of 351 cases. | HHS announcement text |
 | S45 | B | Literature on offer decisions: median seven offers per kidney; 68-physician study with greater within-center variation; survey with kappa 0.13. | Primary papers |
-| S46 | A† | Transplant International, June 2026 (doi 10.3389/ti.2026.15840): 74 kidney pairs from older donors; cold ischemia over 12 h vs under 8 h, odds ratio 6.30 for delayed graft function. | Title, authors |
+| S46 | A | Transplant International, June 2026 (doi 10.3389/ti.2026.15840): 74 kidney pairs from older donors; cold ischemia over 12 h vs under 8 h, odds ratio 6.30 for delayed graft function. Matuschik et al. (2026), Transplant International, 39, Article 15840. | None |
 | S47 | A/B | HRSA organ-transport page; McDermott+ 2024 briefing; UNOS tracking tool (16 OPOs); HRSA monitoring report on the 2021 kidney allocation change (nonuse 21% to 26%); OPTN Kidney Committee summary (28 July 2025, continuous distribution paused). | Current status of each |
 | S48 | C | HEMO2life first study (60 grafts, six French centers; 48-month survival 98.3% vs 86%; manufacturer delayed-graft-function figures); registry entries NCT05050513 and NCT04181710. | Journal publication; reconcile registry numbers |
-| S49 | A†/B | American Journal of Transplantation (2021) registry analysis of median graft survival; American Transplant Congress abstract with projected half-lives and 5- and 10-year survival. | Titles, authors |
+| S49 | A†/B | American Journal of Transplantation (2021) registry analysis of median graft survival; American Transplant Congress abstract with projected half-lives and 5- and 10-year survival. The registry analysis is Poggio et al. (2021), American Journal of Transplantation, 21(8), 2824–2832, doi 10.1111/ajt.16463. | Title and authors of the congress abstract |
 | S50 | A/B | Medeor MDR-101 phase 3 (American Journal of Transplantation, July 2025; ATC 2023 interim): 20 treated, 10 control; about 95% off immunosuppression at one year; 75% for more than two years. | Journal article |
 | S51 | A†/B | JAMA Internal Medicine (2013) registry analysis of graft loss by age (ages 14 to 16 highest); English national registry study of young adults. | Titles, authors |
-| S52 | A†/B | TransNephro randomized trial (Germany, 2025; 102 participants; no difference in adherence); Stanford single-center transition program abstract. | Titles, authors; graft-survival results |
+| S52 | A†/B | TransNephro randomized trial (Germany, 2025; 102 participants; no difference in adherence); Stanford single-center transition program abstract. The trial is Kreuzer et al. (2025), Scientific Reports, 15(1), Article 11459, doi 10.1038/s41598-025-95845-7. | Stanford abstract; graft-survival results |
 | S53 | B | Medicare Part B-ID (since December 2022; $97.10 per month in 2023); 2019 HHS analysis; cost-effectiveness analysis; congressional testimony citing a 2012 report. | Primary documents |
 
 ## What is thin or unfinished
@@ -71,8 +71,6 @@ American Kidney Fund. (2026, May). *Sixth annual living donor protection report 
 American Society of Nephrology. (2025, September). *Kidney News*. https://www.asn-online.org/publications/kidneynews/archives/2025/KN_2025_09_sep.pdf
 
 Artificial kidney breakthrough as bioreactor survives in pig model without immune response. (n.d.). *Renal Interventions*. https://renalinterventions.net/artificial-kidney-breakthrough-as-bioreactor-survives-in-pig-model-without-immune-response/
-
-Association of social isolation and loneliness with the incidence and life expectancy of chronic kidney disease: A population-based cohort study. (2026)†. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12825595/
 
 Associated Press. (2024, October 28). People opt out of organ donation programs after reports of a man mistakenly declared dead. https://www.bangordailynews.com/2024/10/28/nation/people-opt-out-of-organ-donation-programs-after-reports-of-a-man-mistakenly-declared-dead/
 
@@ -90,6 +88,8 @@ Chesterton, G. K. (1908). *Orthodoxy*. John Lane.
 
 Chesterton, G. K. (1929). *The thing*. Sheed & Ward.
 
+Chiang, T. P., Eagleson, M. A., Motter, J. D., et al. (2026). Quantifying center-level aggressiveness in transplanting suboptimal, deceased donor kidneys in the United States. *Transplantation Direct, 12*(2), e1886. https://doi.org/10.1097/TXD.0000000000001886
+
 ClinicalTrials.gov. (n.d.). *Evaluation of HEMO2Life for kidney graft preservation (OXYOP): 4 years follow-up* (NCT05050513). https://clinicaltrials.gov/study/NCT05050513
 
 CMS releases first-year results of ESRD Treatment Choices model. (2023, August 16). *Healio*. https://www.healio.com/news/nephrology/20230816/cms-releases-firstyear-results-of-esrd-treatment-choices-model
@@ -98,33 +98,31 @@ Cold Ischemia Foundation. (n.d.-a). *BHOC: The technology nobody's explaining to
 
 Cold Ischemia Foundation. (n.d.-b). *The evidence behind BHOC*. https://coldischemia.foundation/bhoc-evidence.html
 
-Debout, A., et al. (2015)†. Each additional hour of cold ischemia time significantly increases the risk of graft failure and mortality following renal transplantation. *Kidney International, 87*(2), 343–349.
-
-Developing a set of core outcomes for trials in hemodialysis: An international Delphi survey. (2017)†. https://mdanderson.elsevierpure.com/en/publications/developing-a-set-of-core-outcomes-for-trials-in-hemodialysis-an-i
+Debout, A., Foucher, Y., Trébern-Launay, K., et al. (2015). Each additional hour of cold ischemia time significantly increases the risk of graft failure and mortality following renal transplantation. *Kidney International, 87*(2), 343–349. https://doi.org/10.1038/ki.2014.304
 
 Diabetic kidney disease therapies keep flowing. (n.d.). *The Hospitalist*. https://blogs.the-hospitalist.org/content/diabetic-kidney-disease-therapies-keep-flowing
 
-Dialysis care and death following Hurricane Sandy. (n.d.)†. https://pubmed.ncbi.nlm.nih.gov/25156306/
+Eberth, J. M., Ajmal, F., Bennett, K., & Probst, J. C. (2017, November). *ESRD facility characteristics by rurality and risk of closure*. South Carolina Rural Health Research Center. https://caravel.sc.edu/study/colleges_schools/public_health/research/research_centers/sc_rural_health_research_center/documents/161esrdfacilitycharacteristicsbyruralityandriskofclosure.pdf
 
-Effects of semaglutide with and without concomitant SGLT2 inhibitor use in participants with type 2 diabetes and chronic kidney disease in the FLOW trial. (2024)†. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11485243/
-
-eGenesis. (2026, September)†. *Patient update on EGEN-2784 expanded-access recipients* [Company press release]. https://egenesisbio.com/news-media
-
-Emergence of an Israel faith-based community organization facilitating live donor kidney transplantation. (2018)†. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5992728/
+eGenesis. (2026, September 3). *eGenesis announces clinical update in ongoing expanded access study of EGEN-2784 in patients with kidney failure* [Press release]. https://egenesisbio.com/news-media/press-releases/egenesis-announces-clinical-update-in-ongoing-expanded-access-study-of-egen-2784-in-patients-with-kidney-failure
 
 End Kidney Deaths Act, H.R. 2687, 119th Cong. (2025). https://legiscan.com/US/drafts/HB2687
 
-ESRD facility characteristics by rurality and risk of closure. (2017)†. South Carolina Rural Health Research Center. https://caravel.sc.edu/study/colleges_schools/public_health/research/research_centers/sc_rural_health_research_center/documents/161esrdfacilitycharacteristicsbyruralityandriskofclosure.pdf
+Evangelidis, N., Tong, A., Manns, B., et al. (2017). Developing a set of core outcomes for trials in hemodialysis: An international Delphi survey. *American Journal of Kidney Diseases, 70*(4), 464–475. https://doi.org/10.1053/j.ajkd.2016.11.029
 
 FDA clears Quanta home hemodialysis system. (n.d.). *MassDevice*. https://www.massdevice.com/fda-clears-quanta-home-hemodialysis-system/
 
 Fierce Healthcare. (2025). *HHS moves to decertify Miami organ transplant group amid efforts to reform organ donation system*. https://www.fiercehealthcare.com/regulatory/hhs-moves-decertify-miami-organ-transplant-group-it-seeks-reform-organ-donation-system
 
+Geiger, M. P., Duberstein, P. R., Allen, R. J., Fiscella, K. A., Epstein, R. M., & Saeed, F. (2026). Older patients and conservative kidney management. *JAMA Network Open, 9*(9), e2636332. https://doi.org/10.1001/jamanetworkopen.2026.36332
+
 Gigafact. (2026, August 25). *Fact brief on Medicaid work requirements and eligibility redeterminations*†. https://gigafact.org/?p=18047
+
+Guo, Y., Li, X., Liu, Y., Lv, Y., Luo, M., Geng, F., Chen, L., & Wang, Y. (2026). Association of social isolation and loneliness with the incidence and life expectancy of chronic kidney disease: A population-based cohort study. *International Journal of Surgery, 112*(1), 854–864. https://doi.org/10.1097/JS9.0000000000003488
 
 Health Resources and Services Administration. (n.d.). *Organ transport*. https://www.hrsa.gov/optn/professionals/resources/organ-transport
 
-Health Resources and Services Administration. (2026a, July 1)†. *Notice requesting comment on living organ donor reimbursement* (Federal Register public inspection document 2026-13250). https://public-inspection.federalregister.gov/2026-13250.pdf
+Health Resources and Services Administration. (2026a, July 1). *Modification of Living Organ Donation Reimbursement Program eligibility guidelines in response to Honor Our Living Donors Act* (Notice of proposed eligibility guideline modifications; FR Doc. 2026-13250). Federal Register. https://www.federalregister.gov/d/2026-13250
 
 Health Resources and Services Administration. (2026b, August). *Building a safer, more accountable transplant system*. https://www.hrsa.gov/optn-modernization/updates/august-2026
 
@@ -136,13 +134,25 @@ Health Resources and Services Administration, Division of Transplantation. (2025
 
 Holland & Knight LLP. (2026, March). *CMS issues additional guidance on the organ donation process*. https://www.hklaw.com/en/insights/publications/2026/03/cms-issues-additional-guidance-on-the-organ-donation-process
 
-Hosgood, S. A., et al. (2023)†. Normothermic machine perfusion versus static cold storage in donation after circulatory death kidney transplantation: A randomized controlled trial. *Nature Medicine, 29*, 1511–1519. https://doi.org/10.1038/s41591-023-02376-7
+Hosgood, S. A., Callaghan, C. J., Wilson, C. H., et al. (2023). Normothermic machine perfusion versus static cold storage in donation after circulatory death kidney transplantation: A randomized controlled trial. *Nature Medicine, 29*(6), 1511–1519. https://doi.org/10.1038/s41591-023-02376-7
+
+Hunt, K. (2026, June 24). Daryl Hall's kidney transplant is part of a growing trend in organ donations. *PhillyVoice*. https://www.phillyvoice.com/daryl-hall-kidney-transplant-living-organ-donors/
+
+Hunter, J., Hosgood, S., Moers, C., Leuvenink, H., Rabelink, T. J., & Ploeg, R. (2025). Improving outcomes in kidney transplantation through advances in donor organ perfusion. *Nature Reviews Nephrology, 21*(12), 818–832. https://doi.org/10.1038/s41581-025-00993-8
 
 Immune profiling in a living human recipient of a gene-edited pig kidney. (2025). *Nature Medicine*. https://www.nature.com/articles/s41591-025-04053-3
+
+Is transplant tolerance the next frontier in kidney care? With Joseph Leventhal, MD, PhD. (2026, April 23). *HCPLive*. https://www.hcplive.com/view/transplant-tolerance-frontier-kidney-care-joseph-leventhal
+
+Kelman, J., Finne, K., Bogdanov, A., Worrall, C., Margolis, G., Rising, K., MaCurdy, T. E., & Lurie, N. (2015). Dialysis care and death following Hurricane Sandy. *American Journal of Kidney Diseases, 65*(1), 109–115. https://doi.org/10.1053/j.ajkd.2014.07.005
 
 Kidney disease affects 1 in 7 Americans, says CDC. (n.d.). *Becker's Hospital Review*. https://www.beckershospitalreview.com/quality/kidney-disease-affects-1-in-7-americans-says-cdc/
 
 La Moncloa. (2025, January 16). *Spain, with over 6,400 transplants, exceeds forecasts for 2024*. https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2025/20250116-transplant-figures.aspx
+
+Li, Y., Liu, Y., Wu, S., He, W., Li, Y., Tian, J., Li, L., & Wu, W. (2026). Prevalence of depression in hemodialysis patients: A meta-analysis. *Seminars in Dialysis, 39*(5), 247–256. https://doi.org/10.1111/sdi.70043
+
+Mann, J. F. E., Rossing, P., Bakris, G., et al. (2024). Effects of semaglutide with and without concomitant SGLT2 inhibitor use in participants with type 2 diabetes and chronic kidney disease in the FLOW trial. *Nature Medicine, 30*(10), 2849–2856. https://doi.org/10.1038/s41591-024-03133-0
 
 Matthews. (2025). *Dialysis centers: 2025 update* [Market insight]. https://www.matthews.com/market_insights/dialysis-centers-2025-update
 
@@ -158,31 +168,23 @@ National Kidney Registry. (n.d.). *National Kidney Registry facilitates 10,000th
 
 National Organ Transplant Act, Pub. L. No. 98-507, 98 Stat. 2339 (1984).
 
-*Nature Reviews Nephrology*. (2025)†. Review of kidney preservation methods and outcomes. https://doi.org/10.1038/s41581-025-00993-8
-
-Normothermic versus hypothermic machine perfusion in kidney transplantation: A randomized controlled trial. (2026)†. *American Journal of Transplantation*. https://www.amjtransplant.org/article/S1600-6135(25)03191-0/fulltext
-
-Older patients and conservative kidney management. (2026)†. *JAMA Network Open*. https://doi.org/10.1001/jamanetworkopen.2026.36332
-
 Organ Procurement and Transplantation Network. (n.d.). *OPTN Board approves waiting time adjustment for kidney transplant candidates affected by race-based calculation*. https://optn.transplant.hrsa.gov/news/optn-board-approves-waiting-time-adjustment-for-kidney-transplant-candidates-affected-by-race-based-calculation
 
 Organ Recovery Systems. (2025, November 5). *Organ Recovery Systems announces publication of 10-year follow-up data of landmark hypothermic machine perfusion study featuring LifePort Kidney Transporter in the New England Journal of Medicine* [Press release]. Business Wire. https://www.businesswire.com/news/home/20251105409077/en
 
 Patient who received pig kidney becomes first to progress to human kidney transplant. (2026). *Harvard Medical School News*. https://hms.harvard.edu/news/patient-who-received-pig-kidney-becomes-first-progress-human-kidney-transplant
 
-PhillyVoice. (2026)†. *Article on living organ donors and 2025 registry figures*. https://www.phillyvoice.com/daryl-hall-kidney-transplant-living-organ-donors/
+Puri, S., & Goldfarb, D. S. (2015, July 9). What nephrologists learned from Hurricane Sandy. *AJKD Blog*. https://ajkdblog.org/2015/07/09/what-nephrologists-learned-from-hurricane-sandy
 
-Prevalence of depression in hemodialysis patients: A meta-analysis. (2025)†. *Seminars in Dialysis*. https://doi.org/10.1111/sdi.70043
-
-Quantifying center-level aggressiveness in transplanting suboptimal, deceased donor kidneys in the United States. (n.d.)†. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12795041/
-
-Rees, M. A., et al. (2009)†. A nonsimultaneous, extended, altruistic-donor chain. *New England Journal of Medicine, 360*(11), 1096–1101.
+Rees, M. A., Kopke, J. E., Pelletier, R. P., et al. (2009). A nonsimultaneous, extended, altruistic-donor chain. *New England Journal of Medicine, 360*(11), 1096–1101. https://doi.org/10.1056/NEJMoa0803645
 
 Scientific Registry of Transplant Recipients, & Organ Procurement and Transplantation Network. (2025). *OPTN/SRTR 2023 annual data report: Introduction*. https://srtr.hrsa.gov/adr/2023/Introduction
 
 Scientific Registry of Transplant Recipients, & Organ Procurement and Transplantation Network. (2026a). *OPTN/SRTR 2024 annual data report: Overview of US solid organ transplantation*. https://srtr.hrsa.gov/adr/2024/Overview/
 
 Scientific Registry of Transplant Recipients, & Organ Procurement and Transplantation Network. (2026b). OPTN/SRTR 2024 annual data report: Kidney. *American Journal of Transplantation*. https://www.amjtransplant.org/article/S1600-6135(26)00985-8/fulltext
+
+Slagter, J. S., Bouari, S., Rijkse, E., et al. (2026). Normothermic versus hypothermic machine perfusion in kidney transplantation: A randomized controlled trial. *American Journal of Transplantation, 26*(5), 1070–1079. https://doi.org/10.1016/j.ajt.2025.12.021
 
 Strathern, M. (1997). "Improving ratings": Audit in the British university system. *European Review, 5*(3), 305–321.
 
@@ -194,15 +196,13 @@ The Spanish model. (2025). *Healthcare in Europe*. https://healthcare-in-europe.
 
 They counted on a rural dialysis unit to keep them alive. Then it closed. (2026, April 15). *KFF Health News*. https://www.vpm.org/2026-04-15/they-counted-on-a-rural-dialysis-unit-to-keep-them-alive-then-it-closed
 
-Transplant tolerance: The frontier of kidney care. (2026, April 23)†. *HCPLive*. https://www.hcplive.com/view/transplant-tolerance-frontier-kidney-care-joseph-leventhal
-
-Tushla, L., et al. (2015)†. Living-donor kidney transplantation: Reducing financial barriers to live kidney donation. *Clinical Journal of the American Society of Nephrology, 10*(9), 1696–1702.
+Tushla, L., Rudow, D. L., Milton, J., Rodrigue, J. R., Schold, J. D., & Hays, R. (2015). Living-donor kidney transplantation: Reducing financial barriers to live kidney donation—Recommendations from a consensus conference. *Clinical Journal of the American Society of Nephrology, 10*(9), 1696–1702. https://doi.org/10.2215/CJN.01000115
 
 United States Renal Data System. (2014). *2014 annual data report, chapter 5: Mortality*. National Institute of Diabetes and Digestive and Kidney Diseases. https://www.niddk.nih.gov/-/media/Files/USRDS/2014-Previous-ADR/Volume-2/Chapters/v2_ch_05_mortality_14.pdf
 
 United Therapeutics Corporation. (2025, November 3). *United Therapeutics Corporation announces first transplant in EXPAND clinical trial of UKidney in patients with end stage renal disease* [Press release]. Business Wire. https://www.businesswire.com/news/home/20251103435431/en
 
-What nephrologists learned from Hurricane Sandy. (2015, July 9)†. *AJKD Blog*. https://ajkdblog.org/2015/07/09/what-nephrologists-learned-from-hurricane-sandy
+Wasser, W. G., Boner, G., Koslowsky, M., & Lazar, A. (2018). Emergence of an Israel faith-based community organization facilitating live donor kidney transplantation. *BMC Nephrology, 19*(1), Article 128. https://doi.org/10.1186/s12882-018-0923-4
 
 Wolfe, R. A., et al. (1999). Comparison of mortality in all patients on dialysis, patients on dialysis awaiting transplantation, and recipients of a first cadaveric transplant. *New England Journal of Medicine, 341*(23), 1725–1730.
 

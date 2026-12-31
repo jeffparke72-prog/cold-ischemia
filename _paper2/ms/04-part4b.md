@@ -40,9 +40,9 @@ The governing body of the whole network is in the middle of rebuilding itself. I
 
 ## What patients named
 
-Now set that list beside the one in Chapter 1. When patients and caregivers were asked what mattered, they rated the ability to travel, time free from dialysis, the adequacy of treatment, and feeling washed out higher than clinicians did (Developing a set of core outcomes for trials in hemodialysis, 2017†). Read side by side, the two lists barely touch. The system counts volume, acceptance, survival, and compliance. The patients named travel, time, and how they feel in the evening.
+Now set that list beside the one in Chapter 1. When patients and caregivers were asked what mattered, they rated the ability to travel, time free from dialysis, the adequacy of treatment, and feeling washed out higher than clinicians did (Evangelidis et al., 2017). Read side by side, the two lists barely touch. The system counts volume, acceptance, survival, and compliance. The patients named travel, time, and how they feel in the evening.
 
-[[FIG:counted|Figure 14.1. What the main federal measures count, and what patients and caregivers rated higher than clinicians. Sources: CMS (n.d.); Holland & Knight (2026); SONG-HD survey (2017†).]]
+[[FIG:counted|Figure 14.1. What the main federal measures count, and what patients and caregivers rated higher than clinicians. Sources: CMS (n.d.); Holland & Knight (2026); SONG-HD survey (Evangelidis et al., 2017).]]
 
 I do not say that the system's measures are wrong. Volume matters, survival matters, and holding monopolies to account matters. I say that the instruments are incomplete in a specific way, and that the incompleteness lands on the people with the most at stake.
 

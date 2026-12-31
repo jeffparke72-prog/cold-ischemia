@@ -83,21 +83,21 @@ Five matters deserve special mention because the text relies on them. First, the
 
 Entries marked † have bibliographic details that are partly confirmed and should be completed from the original before any edition is published.
 
-American Association of Tissue Banks. (2023). *Tissue continuous improvement and utilizing Lean Six Sigma: Deceased donor medical records process* [Conference abstract]†. https://aatb.org/sites/default/files/2023/2023%20Abstracts/Tissue%20Continuous%20Improvement%20%26%20Utilizing%20Lean%20Six%20Sigma%3B%20Deceased%20Donor%20Medical%20Records%20Process.pdf
-
 American Institutes for Research. (n.d.). *Organ Procurement and Transplantation Network (OPTN) Board of Directors support* [Project description]. https://www.air.org/project/organ-procurement-and-transplantation-network-optn-board-directors-support
 
 American Kidney Fund. (2026, May). *Sixth annual living donor protection report card* [News report]. https://www.bakersfield.com/ap/news/american-kidney-funds-sixth-annual-living-donor-protection-report-card-shows-progress/article_2a0c0a4e-f605-59f0-a4f2-eacb06f0bd88.html
 
 American Society of Nephrology. (2025, September). *Kidney News*. https://www.asn-online.org/publications/kidneynews/archives/2025/KN_2025_09_sep.pdf
 
-American Transplant Congress. (2016). *Lean Six Sigma for kidney waitlist administration* [Conference abstract]†. https://atcmeetingabstracts.com/?p=11273
+Araujo, C. A. S., Gussen, C., Siqueira, M. M., & Dib, L. A. da R. (2024). Applying the lean principles to improve the organ donation-transplantation process. *International Journal of Services and Operations Management, 49*(4), 522–538. https://doi.org/10.1504/IJSOM.2024.143220
+
+Arelin, V., Schaefer, J., Haller, H., Ackermann, I., & Schrem, H. (2016). Kidney waitlist management with Lean Six Sigma [Conference abstract 113]. *American Journal of Transplantation, 16*(Suppl. 3). https://atcmeetingabstracts.com/?p=11273
 
 Associated Press. (2024, October 28). People opt out of organ donation programs after reports of a man mistakenly declared dead. https://www.bangordailynews.com/2024/10/28/nation/people-opt-out-of-organ-donation-programs-after-reports-of-a-man-mistakenly-declared-dead/
 
 Baumol, W. J., Panzar, J. C., & Willig, R. D. (1982). *Contestable markets and the theory of industry structure*. Harcourt Brace Jovanovich.
 
-*BMC Health Services Research*. (2023). *Six Sigma DMAIC project to shorten living kidney donor evaluation*† [Journal article]. https://link.springer.com/10.1186/s12913-023-09183-3
+Buford, J., Wilk, A. S., Harding, J. L., Di, M., Urbanski, M., Blythe, E., Pastan, S. O., & Patzer, R. E. (2026). Non-medical barriers in access to kidney transplantation: Perspectives from dialysis and transplant center staff across four US regions. *Journal of Nephrology Social Work, 50*(1). https://pmc.ncbi.nlm.nih.gov/articles/PMC13061390/
 
 Centers for Medicare & Medicaid Services. (n.d.). *Increasing Organ Transplant Access (IOTA) model fact sheet*. https://www.cms.gov/priorities/innovation/files/iota-model-fs.pdf
 
@@ -105,7 +105,7 @@ Centers for Medicare & Medicaid Services. (2025). *ESRD Treatment Choices (ETC) 
 
 Centers for Medicare & Medicaid Services. (2026, January 30). Medicare and Medicaid programs; organ procurement organizations conditions for coverage: Revisions to the conditions for coverage (Proposed rule CMS-3409-P). *Federal Register*. https://www.federalregister.gov/documents/2026/01/30/2026-01833/medicare-and-medicaid-programs-organ-procurement-organizations-conditions-for-coverage-revisions-to
 
-Centers for Medicare and Medicaid Services performance metrics and the disproportionate impact of decertifying organ procurement organizations on minority populations. (n.d.)†. *Transplantation*. https://doi.org/10.1097/TP.0000000000005646
+Chiang, T. P., Eagleson, M. A., Motter, J. D., et al. (2026). Quantifying center-level aggressiveness in transplanting suboptimal, deceased donor kidneys in the United States. *Transplantation Direct, 12*(2), e1886. https://doi.org/10.1097/TXD.0000000000001886
 
 ClinicalTrials.gov. (n.d.). *Evaluation of HEMO2Life for kidney graft preservation (OXYOP): 4 years follow-up* (NCT05050513). https://clinicaltrials.gov/study/NCT05050513
 
@@ -113,19 +113,25 @@ Cold Ischemia Foundation. (n.d.-a). *BHOC: The technology nobody's explaining to
 
 Cold Ischemia Foundation. (n.d.-b). *The evidence behind BHOC*. https://coldischemia.foundation/bhoc-evidence.html
 
-Debout, A., et al. (2015)†. Each additional hour of cold ischemia time significantly increases the risk of graft failure and mortality following renal transplantation. *Kidney International, 87*(2), 343–349.
+Debout, A., Foucher, Y., Trébern-Launay, K., et al. (2015). Each additional hour of cold ischemia time significantly increases the risk of graft failure and mortality following renal transplantation. *Kidney International, 87*(2), 343–349. https://doi.org/10.1038/ki.2014.304
 
 End Kidney Deaths Act, H.R. 2687, 119th Cong. (2025). https://legiscan.com/US/drafts/HB2687
 
+Fallon, J., Sagar, A., Elzawahry, M., Sadik, H., Gyoten, K., Abbas, S. H., Dumbill, R., & Friend, P. (2025). The Hitchhiker's guide to isolated organ perfusion: A journey to 2040. *Frontiers in Transplantation, 4*, Article 1642724. https://doi.org/10.3389/frtra.2025.1642724
+
 Fierce Healthcare. (2025). *HHS moves to decertify Miami organ transplant group amid efforts to reform organ donation system*. https://www.fiercehealthcare.com/regulatory/hhs-moves-decertify-miami-organ-transplant-group-it-seeks-reform-organ-donation-system
 
-*Frontiers in Transplantation*. (2025)†. The Hitchhiker's guide to isolated organ perfusion: A journey to 2040. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12381836/
+Fike, A. (2023). *Tissue continuous improvement and utilizing Lean Six Sigma: Deceased donor medical records process* [Conference abstract]. American Association of Tissue Banks. https://aatb.org/sites/default/files/2023/2023%20Abstracts/Tissue%20Continuous%20Improvement%20%26%20Utilizing%20Lean%20Six%20Sigma%3B%20Deceased%20Donor%20Medical%20Records%20Process.pdf
 
 Gander, J. C., Zhang, X., Ross, K., Wilk, A. S., McPherson, L., Browne, T., Pastan, S. O., Walker, E., Wang, Z., & Patzer, R. E. (2019). Association between dialysis facility ownership and access to kidney transplantation. *JAMA, 322*(10), 957–973. https://doi.org/10.1001/jama.2019.12803
 
 George, M. L., Rowlands, D., Price, M., & Maxey, J. (2005). *The Lean Six Sigma pocket toolbook*. McGraw-Hill.
 
 Gigafact. (2026, August 25). *Fact brief on Medicaid work requirements and eligibility redeterminations*†. https://gigafact.org/?p=18047
+
+Hamdan, H., Shieu, M., Li, N. C., et al. (2026). Social risk factors and kidney transplant waitlisting among patients receiving dialysis: A national cohort study. *Kidney Medicine, 8*(4), Article 101294. https://doi.org/10.1016/j.xkme.2026.101294
+
+Harding, J. L., Hu, C., McPherson, L., et al. (2026). Pre-dialysis care and access type are associated with transplant referral, evaluation, and waitlisting. *Communications Medicine, 6*(1). https://doi.org/10.1038/s43856-026-01584-9
 
 Healio. (2018, February 26). *Study finds shortcomings in doctor-patient discussions about kidney transplantation*. https://cm.healio.com/news/nephrology/20180226/study-finds-shortcomings-in-doctorpatient-discussi
 
@@ -141,27 +147,35 @@ Health Resources and Services Administration. (2026e, August). *Building a safer
 
 Health Resources and Services Administration. (2026f, September). *Advancing a safer, more transparent organ donation, procurement, and transplantation system*. https://www.hrsa.gov/optn-modernization/updates/september-2026
 
-Health Resources and Services Administration. (2026g, July 1). *Notice requesting comment on living organ donor reimbursement*† (Federal Register public inspection document 2026-13250). https://public-inspection.federalregister.gov/2026-13250.pdf
+Health Resources and Services Administration. (2026g, July 1). *Modification of Living Organ Donation Reimbursement Program eligibility guidelines in response to Honor Our Living Donors Act* (Notice of proposed eligibility guideline modifications; FR Doc. 2026-13250). Federal Register. https://www.federalregister.gov/d/2026-13250
 
-Health Resources and Services Administration. (2026h). *Notice on living organ donor reimbursement eligibility*† (Federal Register public inspection document 2026-19911). https://public-inspection.federalregister.gov/2026-19911.pdf
+Health Resources and Services Administration. (2026h, September 29). *Notice of final Living Organ Donation Reimbursement Program guidelines* (FR Doc. 2026-19911). Federal Register. https://www.federalregister.gov/d/2026-19911
 
 Health Resources and Services Administration, Division of Transplantation. (2025, March 24). *Information memo to the Associate Administrator: Kentucky Organ Donor Affiliates*. https://d1dth6e84htgma.cloudfront.net/Attachment_1_Information_Memo_to_the_Associate_Administrator_KYDA_8939df6443.pdf
 
 Holland & Knight LLP. (2026, March). *CMS issues additional guidance on the organ donation process*. https://www.hklaw.com/en/insights/publications/2026/03/cms-issues-additional-guidance-on-the-organ-donation-process
 
-Hosgood, S. A., et al. (2023)†. Normothermic machine perfusion versus static cold storage in donation after circulatory death kidney transplantation: A randomized controlled trial. *Nature Medicine, 29*, 1511–1519. https://doi.org/10.1038/s41591-023-02376-7
+Hosgood, S. A., Callaghan, C. J., Wilson, C. H., et al. (2023). Normothermic machine perfusion versus static cold storage in donation after circulatory death kidney transplantation: A randomized controlled trial. *Nature Medicine, 29*(6), 1511–1519. https://doi.org/10.1038/s41591-023-02376-7
 
-*International Journal of Services and Operations Management*. (2024)†. Lean organ donation coordination in three Brazilian state transplant systems. *49*(4), 522–538. https://ideas.repec.org/a/ids/ijsoma/v49y2024i4p522-538.html
+Hunt, K. (2026, June 24). Daryl Hall's kidney transplant is part of a growing trend in organ donations. *PhillyVoice*. https://www.phillyvoice.com/daryl-hall-kidney-transplant-living-organ-donors/
+
+Hunter, J., Hosgood, S., Moers, C., Leuvenink, H., Rabelink, T. J., & Ploeg, R. (2025). Improving outcomes in kidney transplantation through advances in donor organ perfusion. *Nature Reviews Nephrology, 21*(12), 818–832. https://doi.org/10.1038/s41581-025-00993-8
 
 Ishikawa, K. (1976). *Guide to quality control*. Asian Productivity Organization.
 
 Juran, J. M. (Ed.). (1951). *Quality-control handbook*. McGraw-Hill.
 
-Kentucky General Assembly. (2026)†. *House Bill 510: An act relating to organ donation safety* (2026 Regular Session). https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb510/orig_bill.pdf
+Kentucky General Assembly. (2026). *An act relating to organ donation safety* (House Bill 510), 2026 Ky. Acts ch. 43. https://apps.legislature.ky.gov/law/acts/26RS/documents/0043.pdf
 
 Landis, J. R., & Koch, G. G. (1977). The measurement of observer agreement for categorical data. *Biometrics, 33*(1), 159–174.
 
+Li, Y., Menon, G., Kim, B., et al. (2025). Residential neighborhood disadvantage and access to kidney transplantation. *JAMA Network Open, 8*(12), e2549679. https://doi.org/10.1001/jamanetworkopen.2025.49679
+
 Liker, J. K. (2004). *The Toyota way: 14 management principles from the world's greatest manufacturer*. McGraw-Hill.
+
+Matuschik, L., André, L., Holzner, P. A., Ruess, D. A., Tanriver, Y., Schneider, J., & Jänigen, B. (2026). Cold ischemia time exceeding 12 hours is a risk factor for delayed graft function and increased mortality in kidney transplant recipients within the Eurotransplant Senior Program. *Transplant International, 39*, Article 15840. https://doi.org/10.3389/ti.2026.15840
+
+McKenney, C., Torabi, J., Todd, R., et al. (2024). Wasted potential: Decoding the trifecta of donor kidney shortage, underutilization, and rising discard rates. *Transplantology, 5*(2), 51–64. https://doi.org/10.3390/transplantology5020006
 
 Medicare Payment Advisory Commission. (2026, July). *July 2026 data book, Section 11*. https://www.medpac.gov/wp-content/uploads/2026/07/July2026_MedPAC_DataBook_Sec11_SEC.pdf
 
@@ -171,25 +185,13 @@ National Kidney Foundation. (2025, July). *Big Beautiful Bill is downright ugly 
 
 National Organ Transplant Act, Pub. L. No. 98-507, 98 Stat. 2339 (1984).
 
-*Nature Reviews Nephrology*. (2025)†. Review of kidney preservation methods and outcomes. https://doi.org/10.1038/s41581-025-00993-8
-
-Non-medical barriers in access to kidney transplantation: Perspectives from dialysis and transplant center staff across four US regions. (2026)†. https://pmc.ncbi.nlm.nih.gov/articles/PMC13061390/
-
-Normothermic versus hypothermic machine perfusion in kidney transplantation: A randomized controlled trial. (2026)†. *American Journal of Transplantation*. https://www.amjtransplant.org/article/S1600-6135(25)03191-0/fulltext
-
 Organ Procurement and Transplantation Network. (n.d.). *Removed from the waiting list, January 1995 to August 31, 2024, for organ = kidney, type = candidates* [Data table]. https://aopo.org/wp-content/uploads/Removal-from-Waitlist-Reasons-by-Year_Deaths_OPTN.pdf
 
 Organ Recovery Systems. (2025, November 5). *Organ Recovery Systems announces publication of 10-year follow-up data of landmark hypothermic machine perfusion study featuring LifePort Kidney Transporter in the New England Journal of Medicine* [Press release]. Business Wire. https://www.businesswire.com/news/home/20251105409077/en
 
-PhillyVoice. (2026)†. *Article on living organ donors and 2025 registry figures*. https://www.phillyvoice.com/daryl-hall-kidney-transplant-living-organ-donors/
+Paoletti, F., Giorgio, V., Jaser, A., Zanoni, N. R., Ricciardi, W., Citterio, F., & De Belvis, A. G. (2023). Process control: Simply a matter of efficiency or of survival and costs? A single-centre quality improvement project in living donor renal transplant. *BMC Health Services Research, 23*(1), Article 192. https://doi.org/10.1186/s12913-023-09183-3
 
-Pre-dialysis care and access type are associated with transplant referral, evaluation, and waitlisting. (2026)†. https://pmc.ncbi.nlm.nih.gov/articles/PMC13260918/
-
-*Progress in Transplantation*. (2013)†. Six Sigma DMAIC project to reduce liver transplant length of stay. https://doi.org/10.7182/pit2013226
-
-Quantifying center-level aggressiveness in transplanting suboptimal, deceased donor kidneys in the United States. (n.d.)†. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12795041/
-
-Residential neighborhood disadvantage and access to kidney transplantation. (n.d.)†. https://pubmed.ncbi.nlm.nih.gov/41468017/
+Rodrigue, J. R., Fitzpatrick, S., & McKown, B. (2026). Centers for Medicare and Medicaid Services performance metrics and the disproportionate impact of decertifying organ procurement organizations on minority populations. *Transplantation, 110*(7), e1358–e1360. https://doi.org/10.1097/TP.0000000000005646
 
 Scientific Registry of Transplant Recipients, & Organ Procurement and Transplantation Network. (2025). *OPTN/SRTR 2023 annual data report: Introduction*. https://srtr.hrsa.gov/adr/2023/Introduction
 
@@ -199,15 +201,13 @@ Scientific Registry of Transplant Recipients, & Organ Procurement and Transplant
 
 Shewhart, W. A. (1931). *Economic control of quality of manufactured product*. Van Nostrand.
 
-Social risk factors and kidney transplant waitlisting among patients receiving dialysis: A national cohort study. (2026)†. *Kidney Medicine*. https://pmc.ncbi.nlm.nih.gov/articles/PMC13019556/
+Slagter, J. S., Bouari, S., Rijkse, E., et al. (2026). Normothermic versus hypothermic machine perfusion in kidney transplantation: A randomized controlled trial. *American Journal of Transplantation, 26*(5), 1070–1079. https://doi.org/10.1016/j.ajt.2025.12.021
 
 Strathern, M. (1997). "Improving ratings": Audit in the British university system. *European Review, 5*(3), 305–321.
 
-Transplant International. (2026)†. *Cold ischemia time thresholds and delayed graft function in kidneys from older donors*. https://doi.org/10.3389/ti.2026.15840
+Toledo, A. H., Carroll, T., Arnold, E., Tulu, Z., Caffey, T., Kearns, L. E., & Gerber, D. A. (2013). Reducing liver transplant length of stay: A Lean Six Sigma approach. *Progress in Transplantation, 23*(4), 350–364. https://doi.org/10.7182/pit2013226
 
-*Transplantology*. (2024)†. *Analysis of kidney discard in the United States, 2010 to 2021, 5*(2), Article 6. https://www.mdpi.com/2673-3943/5/2/6
-
-Tushla, L., et al. (2015)†. Living-donor kidney transplantation: Reducing financial barriers to live kidney donation. *Clinical Journal of the American Society of Nephrology, 10*(9), 1696–1702.
+Tushla, L., Rudow, D. L., Milton, J., Rodrigue, J. R., Schold, J. D., & Hays, R. (2015). Living-donor kidney transplantation: Reducing financial barriers to live kidney donation—Recommendations from a consensus conference. *Clinical Journal of the American Society of Nephrology, 10*(9), 1696–1702. https://doi.org/10.2215/CJN.01000115
 
 United Press International. (2025, September 18). *Trump administration decertifies organ transplant program*. https://www.upi.com/Health_News/2025/09/18/administration-decertifies-organ-transplant-program/1361758243808/
 
@@ -217,7 +217,7 @@ United Therapeutics Corporation. (2025, November 3). *United Therapeutics Corpor
 
 U.S. House Committee on Energy and Commerce. (2025, July 22). *Documents for the record: Hearing on concerning practices in the organ procurement and transplant system*. https://docs.house.gov/meetings/IF/IF02/20250722/118517/HHRG-119-IF02-20250722-SD005.pdf
 
-Villani, et al. (2024)†. Disparities in informing patients about transplant at the start of dialysis. *Heliyon*. https://doaj.org/article/4f6c545417a24e5aa5d798fe5f842ca8
+Villani, V., Bertuzzi, L., Butler, G., et al. (2024). Provision of transplant education for patients starting dialysis: Disparities persist. *Heliyon, 10*(17), e36542. https://doi.org/10.1016/j.heliyon.2024.e36542
 
 Wolfe, R. A., Ashby, V. B., Milford, E. L., Ojo, A. O., Ettenger, R. E., Agodoa, L. Y. C., Held, P. J., & Port, F. K. (1999). Comparison of mortality in all patients on dialysis, patients on dialysis awaiting transplantation, and recipients of a first cadaveric transplant. *New England Journal of Medicine, 341*(23), 1725–1730.
 

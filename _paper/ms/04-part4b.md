@@ -24,7 +24,7 @@ Let me state what I do and do not know. I know that the sources agree that Medic
 
 ## The reading: poverty compounds at every gate
 
-When this chapter is laid beside Chapters 5 and 11, a pattern emerges that I think deserves to be called the compounding of poverty. At the first gate, patients in disadvantaged neighborhoods face lower odds of being listed and transplanted (Residential neighborhood disadvantage, n.d.†). At the donor gate, the financial cost of giving falls most heavily on the people with least slack (Tushla et al., 2015†). At the final gate, the cost of staying transplanted depends on insurance that is itself under strain. Each of these is a modest effect. Their product is a pathway on which the poorest patient is least likely to arrive and, if they arrive, least likely to remain.
+When this chapter is laid beside Chapters 5 and 11, a pattern emerges that I think deserves to be called the compounding of poverty. At the first gate, patients in disadvantaged neighborhoods face lower odds of being listed and transplanted (Li et al., 2025). At the donor gate, the financial cost of giving falls most heavily on the people with least slack (Tushla et al., 2015). At the final gate, the cost of staying transplanted depends on insurance that is itself under strain. Each of these is a modest effect. Their product is a pathway on which the poorest patient is least likely to arrive and, if they arrive, least likely to remain.
 
 I find this the most morally uncomfortable finding of the whole audit, and I want to describe it without partisanship. A person of the political right can state it as a failure of efficiency: a society that spends heavily to deliver a graft and then risks its loss for the sake of a premium has misallocated its money. A person of the political left can state it as a failure of justice: access to a life-saving treatment ought not to depend on a postal code. Both statements are correct, and neither requires the other's premises.
 
@@ -123,7 +123,7 @@ The scorecard below collects the measures proposed in this book. The baselines a
 | Living donors reaching the reimbursement cap | 21% | Under 5% |
 | Recipients with a gap in immunosuppressant coverage | Not measured | Measure annually |
 
-Sources for baselines: SRTR & OPTN (2026a, 2026b); Villani et al. (2024†); Associated Press (2024); Appendix A items E2 and E5 and G3. Targets are author's proposals.
+Sources for baselines: SRTR & OPTN (2026a, 2026b); Villani et al. (2024); Associated Press (2024); Appendix A items E2 and E5 and G3. Targets are author's proposals.
 
 I have deliberately included two measures for which no baseline exists. A dashboard that lists only what is already known would reinforce the assumption that the known is what matters.
 
