@@ -73,7 +73,7 @@ h3{font:400 24px/1.08 'Anton',sans-serif;letter-spacing:.035em;text-transform:up
 <div class="lad">%s</div>
 <div class="grid">%s</div>
 <div class="ft"><div class="r"><small>INDIVIDUALS</small><strong>$20/hr</strong><span>Patients, donors, care partners</span></div><div class="r"><small>ORGANIZATIONS</small><strong>$50/hr</strong><span>Nonprofits, schools, media, law firms, officials</span></div><div class="r h"><small>CAN&rsquo;T AFFORD IT?</small><strong>SAY SO.</strong><span>Hardship requests are reviewed, and often free</span></div></div>
-<div class="col"><b>PRICED FOR WHERE YOU LIVE</b><span>Price = base price &times; your area&rsquo;s cost-of-living index &divide; 100 (U.S. BEA). Insurance appeal letter: <em>Arkansas $35</em> &middot; <em>U.S. average $40</em> &middot; <em>California $45</em></span></div><div class="vow">No donations. No industry funding. No strings. <b>Fees pay for our time, never for our opinions.</b></div>
+<div class="col"><b>PRICED FOR WHERE YOU LIVE</b><span>Price = base price &times; your area&rsquo;s cost-of-living index &divide; 100 (U.S. BEA). Insurance appeal letter: <em>Arkansas $35</em> &middot; <em>U.S. average $40</em> &middot; <em>California $45</em></span></div><div class="vow">Individual donations only. No industry funding. No strings. <b>Fees pay for our time, never for our opinions.</b></div>
 <div class="url"><span>WE DO NOT WORK FOR DRUGMAKERS, DIALYSIS COMPANIES, INSURERS OR HOSPITAL SYSTEMS</span><span>COLDISCHEMIA.FOUNDATION</span></div>
 </div></div></body></html>''' % (CSS_FONTS.replace('url(fonts/', 'url(../fonts/'), lad, tiles)
 open(os.path.join(R, '_film2/services-infographic.html'), 'w', encoding='utf-8').write(INFO)

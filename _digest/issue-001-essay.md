@@ -1,7 +1,7 @@
 # What the Research Says: Donors, Caregivers, and the Gaps Nobody Measures
 *Cold Ischemia Foundation Research Digest · Issue 001 · October 2026*
 
-Every week, hundreds of papers about kidney disease and transplantation appear in journals most families will never open. Most are written for other researchers. A few contain something a patient or care partner could use tonight. This is the first of our weekly reviews: four 2026 studies, what each found, what it cannot tell us, and the question each one hands you to take to your care team. We have no donors and no industry funding, so we choose by a single test: does this matter to the person living it? Each item below also carries the line the big donor-funded organizations rarely print: who paid for the work, or a plain statement that we have not yet been able to confirm it.
+Every week, hundreds of papers about kidney disease and transplantation appear in journals most families will never open. Most are written for other researchers. A few contain something a patient or care partner could use tonight. This is the first of our weekly reviews: four 2026 studies, what each found, what it cannot tell us, and the question each one hands you to take to your care team. We have no corporate donors and no industry funding, so we choose by a single test: does this matter to the person living it? Each item below also carries the line the big donor-funded organizations rarely print: who paid for the work, or a plain statement that we have not yet been able to confirm it.
 
 ## Living donors: the long studies say kidney function holds
 

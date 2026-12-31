@@ -69,7 +69,7 @@ for f in sorted(glob.glob(os.path.join(D, 'issue-*-essay.md'))):
 <header class="mast"><div class="wrap">%s<div class="k">Research Digest &middot; Issue %s</div><h1>%s</h1><p class="deck">%s</p>
 <div class="btns"><a class="btn p" href="%s" download>Download the PDF</a><a class="btn" href="research-digest.html">All issues</a></div></div></header>
 <main class="wrap"><article>%s</article>%s</main>
-<footer>&copy; Cold Ischemia Foundation &middot; No donations &middot; No industry funding</footer></body></html>''' % (e(title), e(deck), CSS, lbl, num, e(title), e(deck), pdf, body, SUB)
+<footer>&copy; Cold Ischemia Foundation &middot; Individual donations only &middot; No industry funding</footer></body></html>''' % (e(title), e(deck), CSS, lbl, num, e(title), e(deck), pdf, body, SUB)
     open(os.path.join(R, 'research-digest-%s.html' % num), 'w', encoding='utf-8').write(page)
     issues.append((num, title, deck, words, st, pdf))
 pub = [i for i in issues if i[4] == 'published']
@@ -81,7 +81,7 @@ idx = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="
 <!--CIFNAV--><!--/CIFNAV-->
 <header class="mast"><div class="wrap"><div class="k">Research Digest</div><h1>The research your care team may not have time to read.</h1><p class="deck">A sourced, plain-language essay every few days from peer-reviewed journals and primary reports. Every item names who funded it and what it does not show. Free to read and download.</p></div></header>
 <main class="wrap">%s<article>%s</article></main>
-<footer>&copy; Cold Ischemia Foundation &middot; No donations &middot; No industry funding</footer></body></html>''' % (CSS, SUB, cards)
+<footer>&copy; Cold Ischemia Foundation &middot; Individual donations only &middot; No industry funding</footer></body></html>''' % (CSS, SUB, cards)
 open(os.path.join(R, 'research-digest.html'), 'w', encoding='utf-8').write(idx)
 SITE = 'https://coldischemia.foundation'
 feed = {'issues': [{'n': int(n), 'title': t, 'deck': d, 'url': SITE + '/research-digest-%s.html' % n, 'pdf': SITE + '/' + pdf_, 'published': st == 'published'} for n, t, d, w, st, pdf_ in issues]}

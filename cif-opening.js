@@ -24,7 +24,7 @@
     { t: 10, out: 15.8, from: 'top', glow: '150,40,50', lines: [['NOT A HOSPITAL.', WHITE, .92, 0], ['NOT A CLINIC.', ICE, .92, 1.5], ['NOT A COMPANY.', GOLD, .92, 3]] },
     { t: 16, out: 21.3, from: 'left', glow: '40,130,220', lines: [['WE ARE PATIENTS', ICE, 1.1, 0], ['who learned the system by surviving it.', WHITE, .46, 1.1, 's']] },
     { t: 21.5, out: 26.8, from: 'right', glow: '200,140,40', lines: [['WE ARE CARE PARTNERS', GOLD, 1.1, 0], ['who held the line when no one else did.', WHITE, .46, 1.1, 's']] },
-    { t: 27, out: 32.8, from: 'bottom', glow: '40,150,210', lines: [['WE ARE BACKED BY PEOPLE', WHITE, .9, 0], ['WHO KNOW THIS SYSTEM', ICE, 1.02, .5], ['from the inside.', WHITE, .5, 1.6, 's']] },
+    { t: 27, out: 32.8, from: 'bottom', glow: '40,150,210', lines: [['WE ARE THE PEOPLE', WHITE, 1, 0], ['WHO KNOW THIS SYSTEM', ICE, 1.02, .5], ['from the inside.', WHITE, .5, 1.6, 's']] },
     { t: 33, out: 39.8, from: 'spin', glow: '180,40,40', lines: [['WE DON’T PRACTICE MEDICINE.', WHITE, .78, 0], ['WE DON’T SELL IT.', ICE, .78, 2], ['WE DON’T ANSWER TO COMPANIES THAT DO.', RED, .78, 4]] },
     { t: 40, out: 45.15, from: 'deep', glow: '210,150,40', lines: [['WE WILL TELL YOU THE TRUTH.', GOLD, .82, 0], ['SHOW YOU THE SOURCE.', WHITE, .82, 1.6], ['AND STAND BESIDE YOU.', ICE, .82, 3.2]] },
     { t: FINALE, out: 99, from: 'burst', glow: '60,170,240', logo: true, lines: [['WE ARE THE', WHITE, .62, 0], ['COLD ISCHEMIA FOUNDATION', ICE, 1.12, .12], ['Fighting for patients and the people who care for them.', GOLD, .4, 1.7, 's']] }
@@ -65,7 +65,7 @@
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   var FULL = 'We are not your doctors. We are not a hospital, a clinic or a company. We are patients who learned the system by surviving it. ' +
-    'We are care partners who held the line when no one else did. We are backed by people who know this system from the inside. ' +
+    'We are care partners who held the line when no one else did. We are the people who know this system from the inside. ' +
     'We don’t practice medicine. We don’t sell it. We don’t answer to companies that do. ' +
     'We will tell you the truth, show you the source, and stand beside you. We are the Cold Ischemia Foundation.';
   var root = document.createElement('div');

@@ -75,7 +75,7 @@ Some environments block journal sites. Then work from search-result metadata and
 - Hard-hitting means precise, not loud. The strongest line is a verified number next to a plain sentence about what it means.
 - No medical or legal advice. Close every issue with: "Educational, not medical advice. Talk to your healthcare team. In an emergency, call 911."
 - Describe lawsuits and investigations as allegations with their documented outcome. Name organizations only when the record supports it, and cite it.
-- Independence line, when used, must match the pledge: no donations, no funding from drug, biologic, device or pharmaceutical companies, dialysis organizations, insurers, hospital systems, or advocacy organizations funded by them; fees only for services requested, never buying influence.
+- Independence line, when used, must match the pledge: donations only from individual people (patients, care partners, physicians giving personally), never organizations; no funding from drug, biologic, device or pharmaceutical companies, dialysis organizations, insurers, hospital systems, or advocacy organizations funded by them; fees only for services requested, never buying influence.
 - No raising money, no calls to donate.
 - Founder voice for posts: direct, plain, narrative, no bullet lists in long posts, no hype.
 
