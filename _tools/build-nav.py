@@ -80,7 +80,7 @@ def render(page, tail, nav_id=False):
         '<link rel="alternate" type="application/rss+xml" title="Cold Ischemia Foundation · This Week" href="%s">'
         '<style id="cifnav-pos">%s</style>'
         '<nav%s class="cifnav" aria-label="Main">'
-        '<a href="index.html" class="cn-l"><img src="cold-ischemia-logo.png" alt="Cold Ischemia Foundation" '
+        '<a href="index.html" class="cn-l"><img src="cold-ischemia-logo-mark.png" alt="Cold Ischemia Foundation" '
         'onerror="this.style.display=\'none\'"><span class="cn-b">Cold Ischemia</span></a>'
         '<button type="button" class="cn-burger" aria-label="Open menu" aria-expanded="false" aria-controls="cn-menu">'
         '<span></span><span></span><span></span></button>'

@@ -4314,7 +4314,7 @@ KDPI is a percentile rank against last year's recovered donors — not a probabi
 - You can change your consent status. It is yours.
 
 **Next session:** Thursday, 8:00–9:00 PM Eastern. Register free: https://www.coldischemia.foundation/webinar
-Cold Ischemia Foundation · coldischemia.foundation — Supporting Those Who Care for Others.
+Cold Ischemia Foundation · coldischemia.foundation — Fighting for Patients and the People Who Care for Them.
 
 ### SOURCES (show on slides / session page)
 

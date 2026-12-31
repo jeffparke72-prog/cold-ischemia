@@ -5,7 +5,7 @@ nav.cifnav{position:var(--cn-pos,sticky)!important;top:0!important;left:0!import
 nav.cifnav *{box-sizing:border-box}
 nav.cifnav a,nav.cifnav button{font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
 nav.cifnav .cn-l{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
-nav.cifnav .cn-l img{height:32px;width:32px;object-fit:contain;display:block}
+nav.cifnav .cn-l img{height:40px;width:40px;object-fit:contain;display:block}
 nav.cifnav .cn-b{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#c8902a;white-space:nowrap}
 nav.cifnav .cn-menu{display:flex;flex:1;align-items:center;justify-content:space-between;gap:14px;min-width:0}
 nav.cifnav .cn-m{display:flex;align-items:center;justify-content:center;gap:2px;flex:1}
