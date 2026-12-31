@@ -32,7 +32,8 @@
       '<div class="cifg-in"><h2 id="cifg-h"><b>18 holes.</b>One broken system.<br>Can you beat it?</h2>' +
       '<p>Putt past red tape, gatekeepers and sponsor sand. Answer right and the ball stays down. Answer wrong and you’re back at the tee.</p>' +
       '<div class="cifg-act"><a class="cifg-go" href="' + GAME + '">' + CTA + '</a><button type="button" class="cifg-no" data-x>Maybe later</button></div>' +
-      '<small>Free · No sign-up · Plays on your phone</small></div>' +
+      '<small>Free · No sign-up · Plays on your phone</small>' +
+      '<div class="cifg-more"><a href="webinar.html"><b>Free live webinar</b>Tue &amp; Thu, 8 PM Eastern</a><a href="command-center.html"><b>Free tools</b>Letters, complaints, contacts</a></div></div>' +
       '<div class="cifg-green"><canvas aria-hidden="true"></canvas><div class="cifg-hint">Sink this putt to walk onto the course. Drag the ball back and let go.</div></div></div>';
     document.body.appendChild(dlg);
     dlg.addEventListener('click', function (e) { if (e.target.closest('[data-x]')) close(); });

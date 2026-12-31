@@ -1340,6 +1340,9 @@
   .yb-card.won .n i { color: var(--gold-400); } .yb-card.won p { color: #f0f4f8; }
   .yb-src { font-size: 13.5px !important; } .yb-src a { color: #ffe3a0; }
   .yb-foot { margin-top: 22px; font-size: 14px; line-height: 1.55; color: #b4c0cf; } .yb-foot a { color: #ffe3a0; }
+  .nx { margin-top: 0; } .nx .yb-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .nx a { text-decoration: none; } .nx a:hover { border-color: var(--gold-400); } .nx strong { margin-top: auto; padding-top: 6px; color: #ffe3a0; font-size: 15px; }
+  .fin-tools { margin: 14px 0 0; font-size: 14.5px; line-height: 1.6; } .fin-tools a { color: #ffe3a0; }
   body.embed-mode .yb, body.embed-mode .ts-home { display: none; }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
@@ -1505,6 +1508,16 @@
   <p class="yb-foot">Facts were checked against their sources on December 31, 2026. Spot something out of date? <a href="../contact.html">Tell us</a>. This game is education, not medical or legal advice. Talk with your care team about your own care.</p>
 </section>
 
+<section class="yb nx" aria-labelledby="nxHead">
+  <div class="yb-head"><div><h2 id="nxHead">Take it off the course</h2><p>You know the obstacles now. These are the free tools for getting past the real ones.</p></div></div>
+  <div class="yb-grid">
+    <a class="yb-card won" href="../webinar.html"><h3>The Cold Window</h3><p>Our free live webinar, every Tuesday and Thursday at 8 PM Eastern. Bring your questions and leave with your own action plan.</p><strong>Save your seat →</strong></a>
+    <a class="yb-card" href="../situation-room.html"><h3>The Situation Room</h3><p>Describe what happened. Get the rule that applies, the agency to call, and a complaint letter to file.</p><strong>Describe your situation →</strong></a>
+    <a class="yb-card" href="../command-center.html"><h3>Command Center</h3><p>Every tool in one place: complaint letters, federal contacts and policy alerts.</p><strong>See all the tools →</strong></a>
+    <a class="yb-card" href="../projects.html"><h3>The Toolkit</h3><p>Guides and toolkits for patients and care partners, ready to use.</p><strong>Open the toolkit →</strong></a>
+  </div>
+</section>
+
 <!-- Title Screen -->
 <div class="title-screen" id="titleScreen" role="dialog" aria-modal="true" aria-labelledby="titleHeading">
   <canvas id="titleScene" aria-hidden="true"></canvas><div class="ts-shade"></div>
@@ -1642,6 +1655,7 @@
         <span style="font-family:var(--mono);font-size:11px;color:var(--muted)" id="webinarUrlLabel">coldischemia.foundation/webinar.html</span>
       </div>
     </div>
+    <p class="fin-tools">Need help with a real one? Use the free tools: <a href="https://www.coldischemia.foundation/situation-room.html" target="_blank" rel="noopener">The Situation Room</a> · <a href="https://www.coldischemia.foundation/command-center.html" target="_blank" rel="noopener">Command Center</a> · <a href="https://www.coldischemia.foundation/projects.html" target="_blank" rel="noopener">The Toolkit</a></p>
   </div>
 </div>
 
